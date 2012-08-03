@@ -1,0 +1,1 @@
+This specification is up for discussion. As a starting point, we are working with the more advanced sharing concept found in [this video](https://vimeo.com/39095681). (needs formal straw-man proposal)
