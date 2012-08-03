@@ -1,0 +1,1 @@
+“Snowy” will focus on making the network more robust to shutdown. The ideal is to implement a Peer-to-Peer network, but without a compelling network design we may have to default to integrating VPN providers, and other similar technologies.
