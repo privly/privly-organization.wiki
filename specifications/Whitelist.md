@@ -12,6 +12,6 @@ White listing puts domains on the default automatic injection list. Users will b
 
 ### Defaults to Passive Injection
 
-Any URL containing "privlyInject1" will be placed into [[passive mode|PassiveMode]]
+Any URL containing `[[privlyInject1|URL-Specification]]` will be placed into [[passive mode|PassiveMode]]
 
-[See Also: Why a Privly Server](http://www.privly.org/content/why-privly-server)
+[See Also: Why a Privly Server](http://www.privly.org/content/why-privly-server) and [[Host Domain Settings|Host-Domain-Settings]]
