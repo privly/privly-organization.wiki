@@ -1,4 +1,4 @@
-### Specifications
+### [[Specifications|Specifications]]
 * [[URL Specification|URL-Specification]]
 * [[Viewing and Posting Applications|Viewing-and-Posting-Applications]]
 * [[iframe resizing|iframe-resizing]]
@@ -7,3 +7,5 @@
 * [[Whitelisting|Whitelist]]
 * [[Group Encryption|Group-Encryption]]
 * [[Peer-to-Peer|Peer-To-Peer]]
+
+### [[Version List|Version-List]]
