@@ -1,4 +1,4 @@
-The Privly host guidelines will ultimately be adopted by the Privly board, but we should discuss and generate a community recommendation before that time. 
+The Privly host guidelines will ultimately be adopted by the Privly Foundation board of directors, but we should discuss and generate a community recommendation before that time. 
 
 ### Hosting Jurisdictions
 
