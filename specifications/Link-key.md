@@ -1,1 +1,0 @@
-We need a formal specification of the encryption strategy found in [[ZeroBin]], as currently implemented in the Firefox Extension.

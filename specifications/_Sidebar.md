@@ -2,7 +2,6 @@
 * [[URL Specification|URL-Specification]]
 * [[Viewing and Posting Applications|Viewing-and-Posting-Applications]]
 * [[iframe resizing|iframe-resizing]]
-* [[Link Keys|Link-Key]]
 * [[Identity System|Identity-System]]
 * [[Whitelisting|Whitelist]]
 * [[Group Encryption|Group-Encryption]]
