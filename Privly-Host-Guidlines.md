@@ -30,6 +30,14 @@ Require SSL.
 * Paid hosting?
 * Advertising?
 
+### Capitalization
+
+How much should the organization risk financially if they violate these guidelines?
+
+### Terms of Service
+
+Can they modify the standard Privly Terms of Service?
+
 ### Server Logging
 
 What logs can the server maintain?
