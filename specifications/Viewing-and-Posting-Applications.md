@@ -39,3 +39,5 @@ Example Posting Application Event:
     element.dispatchEvent(evt);
 
 When we integrate the compiled encryption library, the posting applications will have full API access to the user's public and private key. Most users will only use the pre-packaged applications, but they will have the option of using posting applications hosted on remote servers.
+
+See Also: [[List of Current Injectable Applications|Injectable-Applications]]
