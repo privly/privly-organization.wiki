@@ -8,11 +8,11 @@ The injected iframe, like all HTML iframes, is a complete application. It has it
 
 ### Remotely Served Application
 
-Remotely served applications are iframes whose source is served from a remote web server. They will have no access to the user's private or public key.
+Remotely served applications are iframes whose source is served from a remote web server. They will have no access to the user's private or public key. For more information, see: [Injectable Applications|Injectable-Applications]
 
 ### Locally Served Application
 
-Locally served applications are ones packaged into the distribution of each extension. Future versions will support downloadable applications independent of the Privly extension distribution. These [[local applications|Local-Applications]] will have full access to the compiled encryption library API. 
+Locally served applications are ones packaged into the distribution of each extension. Future versions will support downloadable applications independent of the Privly extension distribution. TThey will have access to the user's private or public key. For more information, see: [Injectable Applications|Injectable-Applications]
 
 ## Posting from the Extension
 
