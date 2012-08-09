@@ -1,0 +1,9 @@
+These specifications discuss and outline functionality common to the Privly ecosystem. They are open for comment and modification.
+
+* [[URL Specification|URL-Specification]]: What URL functionality the extensions will recognize before injecting the referenced content.
+* [[Viewing and Posting Applications|Viewing-and-Posting-Applications]]: 
+* [[iframe resizing|iframe-resizing]]: The communication channel between the host page and the extension.
+* [[Identity System|Identity-System]]: How web servers will know who you are for authorizing content.
+* [[Whitelisting|Whitelist]]: User controls for determining who they trust.
+* [[Group Encryption|Group-Encryption]]: More secure sharing concepts.
+* [[Peer-to-Peer|Peer-To-Peer]]: Making the system difficult to shutdown.
