@@ -1,4 +1,4 @@
-When Privly injects content into a host page in place of a Privly-type hyperlink, the resulting content is displayed within a web application. This page contains a list of finished or in-development applications. Two types of applications may be injected into host pages:
+When Privly injects content into a host page in place of a Privly-type hyperlink, the resulting content is displayed within a web application. This page contains a list of finished or in-development applications. Expanding the injectable application offerings is the major effort of [[Horned]]. Two types of applications may be injected into host pages:
 
 ## Unprivileged
 
