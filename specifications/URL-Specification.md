@@ -1,4 +1,4 @@
-Straw-man Proposal for Version 1, "[[Barn Owl|Barn]]," URL format
+Working Draft for Version 1, "[[Barn Owl|Barn]]," URL format
 
 ### Domains:
 

@@ -1,1 +1,1 @@
-“Snowy” will focus on making the network more robust to shutdown. The ideal is to implement a Peer-to-Peer network, but without a compelling network design we may have to default to integrating VPN providers, and other similar technologies.
+“Snowy” will focus on technologies to distribute the hosting of linked content to multiple providers or a Peer-to-Peer network. The idea is to make it difficult for free speech to be shutdown by IP filtering, or DDOS attacks.

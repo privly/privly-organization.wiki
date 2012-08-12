@@ -1,1 +1,1 @@
-“Horn” will focus on active applications running on the browser. Examples include chat and forums which will be embeddable in other applications on the web.
+“Horn” will focus on [injectable applications](Injectable-Applications).

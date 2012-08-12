@@ -1,1 +1,1 @@
-“Mask” will focus on enabling people to control which domains they trust to run in active mode. [see also](http://www.privly.org/content/why-privly-server). 
+“Mask” will focus on enabling people to control which domains they trust to run in active mode using a [whitelist](whitelist) approach. [see also](http://www.privly.org/content/why-privly-server). 
