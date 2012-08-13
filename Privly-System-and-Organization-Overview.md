@@ -4,9 +4,9 @@ Annual Report Snapshot: 8/12/12
 
 ## About
 
-Privly is a protocol and suite of applications for controlling personal data shared via any site on the web. For more information on what Privly is, visit [priv.ly](https://priv.ly/pages/about).
+Privly is a protocol and suite of applications for controlling personal data shared via any site on the web. For more information on what Privly is, visit [priv.ly/pages/about](https://priv.ly/pages/about).
 
-This document is intended to give a high level overview of the Privly implementation and organization. The [current version](https://github.com/privly/privly-organization/wiki/Project-Status) of this document will be maintained on the Privly wiki.
+This document is intended to give a high level overview of the Privly implementation and organization. The [current version](https://github.com/privly/privly-organization/wiki/Privly-System-and-Organization-Overview) of this document will be maintained on the Privly wiki.
 
 Sections of this document include information on:
 
@@ -52,10 +52,10 @@ The greatest challenge of the system is properly integrating with any site on th
 The core concepts of Privly can be broken into two components:
 
 1. **Link Discovery and Injection**  
-First the extension must detect specially formatted links indicating the linked content should be injected into the host page. By reversing the logic of the link, Privly is able to "fail gracefully." If the link is not injected properly, placed behind a URL shortener, or viewed without an extension, the user is able to click on the link to view the content.
+First the extension must detect [specially formatted links](URL-Specification) indicating the linked content should be injected into the host page. By reversing the logic of the link, Privly is able to "fail gracefully." If the link is not injected properly, placed behind a URL shortener, or viewed without an extension, the user is able to click on the link to view the content.
 
 1. **Injectable Applications**  
-When the Privly extension detects the Privly-type link, the extension will replace the link on the host page with an iframe. The iframe will contain an [injected application](Injectable-Applications), which will run a complete web applications within host pages. Due to Browsers' Same Origin Policy, the injected application will not be accessible by the host page. Privly will develop several applications for injection into the web page. Known [injected applications](Injectable-Applications) will have access to the user's compiled encryption library API, which will be packaged into the extensions.
+When the Privly extension detects the Privly-type link, the extension will replace the link on the host page with an iframe. The iframe will contain an [injected application](Injectable-Applications), which will run a complete web applications within host pages. Due to Browsers' Same Origin Policy, the injected application will not be accessible by the host page. Privly will develop several applications for injection into the web page. Known [injected applications](Injectable-Applications) will be packaged into the extensions and have access to the user's compiled encryption library API.
 
 
 ### Current Functionality
@@ -67,13 +67,13 @@ Privly is still pre-release. The Firefox version is the most functional and prov
 * A button in the browser's control area will turn extension functionality on and off
 * We packaged the [ZeroBin](ZeroBin) application for user testing. ZeroBin encrypts the content in the browser using Javascript before sending it to the remote server for storage. The decryption key is then added to the anchor of the URL before it is inserted into the host page. The anchor is never shared with the remote server, so it is never able to read the decrypted text. In order to read the content, users must have both the link, and the ciphertext. WARNING: until we start Alpha testing, the ciphertext will be given to anyone holding the link.
 
-Note: User accounts are not currently required on the system since we are currently doing integration testing. Once we begin Alpha testing, users will have accounts on the content server. All new content is currently destroyed every 24 hours.
+Note: User accounts are not currently required on the system. Once we begin Alpha testing, users will have accounts on the content server. All new content is currently destroyed every 24 hours. For more information on the integration testing functionality, watch [this video](https://vimeo.com/46737325).
 
 ### Technical Timeline
 
 We have a considerable amount of development remaining on several platforms. In order to test and release each feature in a timely manner, we have broken up the system into manageable pieces. Since Privly is a concept which has never been widely tested, we expect the staged rollout of Privly will be instructive for setting future priorities.
 
-We are using Owl Names for the first 10 versions of Privly. The first three versions of Privly are currently under development. Each extension can reach a release at different times, however, we will not begin development of [Eagle](Eagle) until all the extensions reach (Burrow)[Burrowing]. 
+We are using Owl Names for the first 10 versions of Privly. The first three versions of Privly are currently under development. Each extension can reach a release at different times, however, we will not begin development of [Eagle](Eagle) until all the extensions reach [Burrow](Burrowing). 
 
 **Version 0** - [Caged Owl](Caged)  
 Makes it easier for users to do integration testing
@@ -117,13 +117,13 @@ Supports encrypted non-text content
 **Version 10** - [Tawny Owl](Tawny)  
 Adds an encrypted semantic datastore for users to grant and manage access on trusted websites
 
-Each Privly version will be released "when it's ready." We can tell you the functionality associated with [[caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox, Opera, and Chrome versions.
+Each Privly version will be released "when it's ready." We can tell you the functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox, Opera, and Chrome versions.
 
 Note: We cannot control the testing, update, and distribution of Privly on platforms like SurfEasy. In the case of SurfEasy, we can easily port a mature Firefox extension to their platform when it is ready (if they accept it onto their platform).
 
 ### Openness of the Protocol
 
-Privly already works with any content server's domain, however, if the domain is not trusted by the extension, it is not automatically injected into the page (it will inject after you click the link). Allowing any domain to automatically inject content is detrimental to security, privacy, and usability. However, all users will have full control of their list of trusted domains. Privly will only provide defaults in the form of Exemplary Service Providers (see below).
+Privly already works with any content server's domain, however, if the domain is not trusted by the extension, it is not automatically injected into the page (it will inject after you click the link). Allowing any domain to automatically inject content is detrimental to security, privacy, and usability. However, all users will have full control of their list of trusted domains (see: [[Masked]]). Privly will only provide defaults in the form of [Exemplary Service Providers](#Exemplars).
 
 Another concern with openness and security, is which web applications will have full API access to user's cryptography keys. Starting with a [few basic applications](Injectable-Applications), Privly will accept applications to run directly from the extension. These reviewed applications will never execute remote code, and thus verifiably be worthy of access to the cryptography API. Applications which don't require access to the cryptography API will be allowed to run remotely-served code.
 
@@ -156,7 +156,7 @@ In software development there are two types of testing: developer and user testi
 
 Privly, and browser extensions in general, lack a cohesive regression testing framework. Privly has two formal testing resources
 
-1. test.privly.org: The Privly testing domain is built for the quick inspection of browser extension functionality. After visiting the various test pages, you can tell whether the Privly-type links were properly detected and injected into the host page. As we discover integration issues with host websites, we are characterizing the problems with a page on test.privly.org.
+1. [test.privly.org](http://test.privly.org): The Privly testing domain is built for the quick inspection of browser extension functionality. After visiting the various test pages, you can tell whether the Privly-type links were properly detected and injected into the host page. As we discover integration issues with host websites, we are characterizing the problems with a page on test.privly.org.
 
 1. privly-web tests: The reference implementation for Privly Content servers uses the built in Ruby on Rails testing suite. The testing script, executed by the `rake test` command, is run before every deployment. The original code base was not developed with test cases, but all new commits require full test coverage.
 
@@ -168,7 +168,7 @@ Since Privly is intended to work on any website, we need users to start submitti
 
 ### Community
 
-Most new open source projects benefit from the experience of developers working on similar projects. As a novel concept, Privly requires significant concept communication before people can effectively contribute to the project. Privly is a relatively small development community, but the potential payoff of attracting new developers necessitates a greater focus on communication than development.
+Most new open source projects benefit from the experience of developers who worked on similar projects. While many projects cover components of Privly, few have approached Privly's use case. The absence of widely accepted and developed Privly-type systems means Privly needs significant concept communication before people can effectively contribute to the project. Privly is a relatively small development community, but the potential payoff of attracting new developers necessitates a greater focus on communication than development.
 
 The current Privly development community (people who have contributed code, graphics, organization, or system administration) are:
 
