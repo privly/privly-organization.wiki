@@ -20,7 +20,7 @@ Sections of this document include information on:
 ### Founding Status
 The Privly Foundation is a pending US 501 (c) 3, tax-exempt organization, whose public purpose is to develop and protect the Privly project, as well as educate the general public about Privly and internet privacy.
 
-The Privly board and developers are committed to using donor funds to effectively build Privly. We are disclosing the current expenditures on [Privly.org](http://www.privly.org/content/kickstarter-funds). The [donor roll](https://priv.ly/pages/donors) is now permanently in the source code for Privly.
+The Privly board and developers are committed to using donor funds to effectively build Privly. We are disclosing the current expenditures on [Privly.org](http://www.privly.org/content/kickstarter-funds). The [donor roll](https://priv.ly/pages/donate) is now permanently in the source code for Privly.
 
 ### Board of Directors
 
