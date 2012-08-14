@@ -18,13 +18,13 @@ Sections of this document include information on:
 ## <a id="Foundation"></a>Privly Foundation
 
 ### Founding Status
-The Privly Foundation is a pending US 501 (c) 3, non-profit corporation, whose public purpose is to develop and protect the Privly project, as well as educate the general public about Privly and internet privacy.
+The Privly Foundation is a pending US 501 (c) 3, tax-exempt organization, whose public purpose is to develop and protect the Privly project, as well as educate the general public about Privly and internet privacy.
 
 The Privly board and developers are committed to using donor funds to effectively build Privly. We are disclosing the current expenditures on [Privly.org](http://www.privly.org/content/kickstarter-funds). The [donor roll](https://priv.ly/pages/donors) is now permanently in the source code for Privly.
 
 ### Board of Directors
 
-The inaugural Privly Foundation board meeting will take place in September. At that time, we will transfer the source code to the Privly Foundation's license. The founding board members are listed below:
+The inaugural Privly Foundation board meeting will take place in September. At that time, we will transfer [Privly's license](https://github.com/privly/privly-firefox/blob/master/MIT-LICENSE) to the Privly Foundation. The founding board members are listed below:
 
 **[Sean McGregor](http://www.linkedin.com/in/seanbmcgregor)** - *Ph.D. Student in Computer Science at Oregon State University*
 
@@ -78,20 +78,11 @@ We are using Owl Names for the first 10 versions of Privly. The first three vers
 **Version 0** - [Caged Owl](Caged)  
 Makes it easier for users to do integration testing
 
-* [Chrome](https://github.com/privly/privly-chrome) - Finalizing - No "Caged" Alpha Release
-* [Opera](https://github.com/privly/privly-opera) - Finalizing - No "Caged" Alpha Release
-* [Safari](https://github.com/privly/privly-safari) - Development stalled (no maintainer)
-* [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
-
 **Version 1** - [Barn Owl](Barn)  
 Provides basic security through encrypted content based on the hyperlink
 
-* [Firefox](https://github.com/privly/privly-firefox) - In Development - Alpha Released September 1st
-
 **Version 2** - [Burrowing Owl](Burrowing)  
 Adds functionality to the reference implementation content server
-
-* [Reference Implementation Content Server](https://github.com/privly/privly-web) - In Development - Alpha Released September 1st
 
 **Version 3** - [Eagle Owl](Eagle)  
 Integrates the compiled encryption library
@@ -117,7 +108,17 @@ Supports encrypted non-text content
 **Version 10** - [Tawny Owl](Tawny)  
 Adds an encrypted semantic datastore for users to grant and manage access on trusted websites
 
-Each Privly version will be released "when it's ready." We can tell you the functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox, Opera, and Chrome versions.
+**Version Status**  
+* [Reference Implementation Content Server](https://github.com/privly/privly-web) - [Burrowing Owl](Burrowing) In Development - Alpha Released September 1st
+* [Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) in Development - Alpha Released September 1st
+* [Chrome](https://github.com/privly/privly-chrome) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - Alpha Released September 1st
+* [Opera](https://github.com/privly/privly-opera) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - No Release Target Yet
+* [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
+* [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
+
+Each Privly version will be released "when it's ready." We can tell you the functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox and Chrome versions. Versions for other platforms, like mobile, will begin development at [[Eagle]].
+
+The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
 
 Note: We cannot control the testing, update, and distribution of Privly on platforms like SurfEasy. In the case of SurfEasy, we can easily port a mature Firefox extension to their platform when it is ready (if they accept it onto their platform).
 
