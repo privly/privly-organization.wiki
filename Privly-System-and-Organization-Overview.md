@@ -116,6 +116,8 @@ Adds an encrypted semantic datastore for users to grant and manage access on tru
 * [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
 * [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
 
+The completed functionality for each platform will be maintained on [this spreadsheet](https://docs.google.com/a/seanbmcgregor.com/spreadsheet/ccc?key=0AvBKqKFYNf7mdHJONzRJX3Y5ajRuWEN4NU5sRHUxZUE#gid=0).
+
 Each Privly version will be released "when it's ready." The functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time, we will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox and Chrome versions. Versions for other platforms, like mobile, will begin development at [[Eagle]].
 
 The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
