@@ -10,21 +10,21 @@ This document is intended to give a high level overview of the Privly implementa
 
 Sections of this document include information on:
 
-* [the Privly Foundation](#Foundation)
-* [the Development Effort](#Development)
+* [Privly Foundation](#Foundation)
+* [Development Effort](#Development)
 * [Exemplar Service Providers](#Exemplars)
 * [Lessons for Open Source Kickstarters](#Lessons)
 
 ## <a id="Foundation"></a>Privly Foundation
 
 ### Founding Status
-The Privly Foundation is a pending US 501 (c) 3, tax-exempt organization, whose public purpose is to develop and protect the Privly project, as well as educate the general public about Privly and internet privacy.
+The Privly Foundation is a pending US 501 (c) 3, tax-exempt organization, whose purpose is to develop and protect the Privly project, as well as educate the general public about Privly and internet privacy.
 
 The Privly board and developers are committed to using donor funds to effectively build Privly. We are disclosing the current expenditures on [Privly.org](http://www.privly.org/content/kickstarter-funds). The [donor roll](https://priv.ly/pages/donate) is now permanently in the source code for Privly.
 
 ### Board of Directors
 
-The inaugural Privly Foundation board meeting will take place in September. At that time, we will transfer [Privly's license](https://github.com/privly/privly-firefox/blob/master/MIT-LICENSE) to the Privly Foundation. The founding board members are listed below:
+The inaugural Privly Foundation board meeting will take place in September 2012. At that time, we will transfer [Privly's license](https://github.com/privly/privly-firefox/blob/master/MIT-LICENSE) to the Privly Foundation. The founding board members are listed below:
 
 **[Sean McGregor](http://www.linkedin.com/in/seanbmcgregor)** - *Ph.D. Student in Computer Science at Oregon State University*
 
@@ -32,9 +32,9 @@ Sean McGregor is the creator and lead developer for the Privly project. A native
 
 **[Carlos Jensen](http://www.linkedin.com/pub/carlos-jensen/0/145/356)** - *Associate Professor of Computer Science at Oregon State University*
 
-Carlos Jensen is an Associate Professor in the School of Electrical Engineering and Computer Science (EECS) at Oregon State University (OSU). He received his BS. degree in Computer Science from the State University of New York (SUNY) Brockport, and a Ph.D. in Computer Science from the Georgia Institute of Technology in 2005, where he was a member of the Graphics, Visualization and Usability Center (GVU).
+Carlos Jensen is an Associate Professor in the School of Electrical Engineering and Computer Science (EECS) at Oregon State University (OSU). He received his B.S. degree in Computer Science from the State University of New York (SUNY) Brockport, and a Ph.D. in Computer Science from the Georgia Institute of Technology in 2005, where he was a member of the Graphics, Visualization and Usability Center (GVU).
 
-His areas of research are in Usable Privacy and Security (HCISec), with particular focus on making online decisions about privacy and security understandable and meaningful to users.
+His areas of research are in Usable Privacy and Security (HCISec), with a particular focus on making online decisions about privacy and security understandable and meaningful to users. He also does research related to open source communities.
 
 **[Leslie Hawthorn](http://www.linkedin.com/pub/leslie-hawthorn/0/231/624)** - *Community Action and Impact at Red Hat*
 
@@ -45,7 +45,7 @@ An internationally known community manager, speaker and author, [Leslie Hawthorn
 
 ### Technical Vision
 
-Privly's mission is to build protocols for the secure sharing of data via any site on the web. Privly's core protocol provides for the injection of protected content into any web page without giving that page access.
+Privly's mission is to build protocols for the secure sharing of data via any site on the web. Privly's core protocol provides for the injection of protected content into any web page without giving that page access to the content.
 
 The greatest challenge of the system is properly integrating with any site on the web. Such a broad application area requires an experimental approach to the specification. To that end, we are developing Privly functionality incrementally on a Firefox extension, before pushing it to official Privly implementations on other platforms.
 
@@ -55,19 +55,19 @@ The core concepts of Privly can be broken into two components:
 First the extension must detect [specially formatted links](URL-Specification) indicating the linked content should be injected into the host page. By reversing the logic of the link, Privly is able to "fail gracefully." If the link is not injected properly, placed behind a URL shortener, or viewed without an extension, the user is able to click on the link to view the content.
 
 1. **Injectable Applications**  
-When the Privly extension detects the Privly-type link, the extension will replace the link on the host page with an iframe. The iframe will contain an [injected application](Injectable-Applications), which will run a complete web applications within host pages. Due to Browsers' Same Origin Policy, the injected application will not be accessible by the host page. Privly will develop several applications for injection into the web page. Known [injected applications](Injectable-Applications) will be packaged into the extensions and have access to the user's compiled encryption library API.
+When the Privly extension detects the Privly-type link, the extension will replace the link on the host page with an iframe. The iframe will contain an [injected application](Injectable-Applications), which will run a complete web application within host pages. Due to Browsers' Same Origin Policy **(need reference)**, the injected application will not be accessible by the host page. Privly will develop several applications for injection into the web page. Known [injected applications](Injectable-Applications) will be packaged into the extensions and have access to the user's compiled encryption library API.
 
 
 ### Current Functionality
 
-Privly is still pre-release. The Firefox version is the most functional and provides the following functionality for user testing: 
+Privly is in pre-release. The Firefox version is the most functional and provides the following functionality for user testing: 
 
 * Anyone can create a link according to the [URL Specification](URL-Specification). Basically, a link marked with #privlyInject1 will be flagged for the extension to inject into the web page.
 * Right clicking a form element will bring up a posting menu
 * A button in the browser's control area will turn extension functionality on and off
-* We packaged the [ZeroBin](ZeroBin) application for user testing. ZeroBin encrypts the content in the browser using Javascript before sending it to the remote server for storage. The decryption key is then added to the anchor of the URL before it is inserted into the host page. The anchor is never shared with the remote server, so it is never able to read the decrypted text. In order to read the content, users must have both the link, and the ciphertext. WARNING: until we start Alpha testing, the ciphertext will be given to anyone holding the link.
+* We packaged the [ZeroBin](ZeroBin) application for user testing. ZeroBin encrypts the content in the browser using Javascript before sending it to the remote server for storage. The decryption key is then added to the anchor of the URL before it is inserted into the host page. The anchor is never shared with the remote server, so it is never able to read the decrypted text. In order to read the content, users must have both the link, and the ciphertext. **WARNING**: until we start Alpha testing, the ciphertext will be given to anyone holding the link.
 
-Note: User accounts are not currently required on the system. Once we begin Alpha testing, users will have accounts on the content server. All new content is currently destroyed every 24 hours. For more information on the integration testing functionality, watch [this video](https://vimeo.com/46737325).
+**Note**: User accounts are not currently required on the system. Once we begin Alpha testing, users will have accounts on the content server. All new content is currently destroyed every 24 hours. For more information on the integration testing functionality, watch [this video](https://vimeo.com/46737325).
 
 ### Technical Timeline
 
@@ -94,7 +94,7 @@ Focuses on [injectable application](Injectable-Applications) development
 Develops functionality for users to manage who they trust
 
 **Version 6** - [Pygmy Owl](Pygmy)  
-Focused on developing more advanced uses of the compiled encryption library
+Focuses on developing more advanced uses of the compiled encryption library
 
 **Version 7** - [Screech Owl](Screech)  
 Makes Privly content look like the page surrounding it
@@ -116,7 +116,7 @@ Adds an encrypted semantic datastore for users to grant and manage access on tru
 * [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
 * [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
 
-Each Privly version will be released "when it's ready." We can tell you the functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox and Chrome versions. Versions for other platforms, like mobile, will begin development at [[Eagle]].
+Each Privly version will be released "when it's ready." The functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome by September 1st. At that time, we will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox and Chrome versions. Versions for other platforms, like mobile, will begin development at [[Eagle]].
 
 The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
 
@@ -151,11 +151,11 @@ Privly has documentation in three different locations (we know, that's a lot, he
 
 ### Testing
 
-In software development there are two types of testing: developer and user testing. Developer tests are programs which test other programs, and user testing are people who test programs. If you are not a developer, you can skip to the user testing section.
+In software development there are at least two types of testing: developer and user testing. Developer tests are programs which test other programs, and user testing are people who test programs. If you are not a developer, you can skip to the user testing section.
 
 #### Developer Testing
 
-Privly, and browser extensions in general, lack a cohesive regression testing framework. Privly has two formal testing resources
+Privly, and browser extensions in general, lack a cohesive regression testing framework. Privly has two formal testing resources:
 
 1. [test.privly.org](http://test.privly.org): The Privly testing domain is built for the quick inspection of browser extension functionality. After visiting the various test pages, you can tell whether the Privly-type links were properly detected and injected into the host page. As we discover integration issues with host websites, we are characterizing the problems with a page on test.privly.org.
 
@@ -181,7 +181,7 @@ The current Privly development community (people who have contributed code, grap
 
 #### Communication
 
-Privly has several locations for project related communications
+Privly has several locations for project related communications:
 
 * Mailing Lists
  * [Developers Mailing List](http://groups.google.com/group/privly)
@@ -202,7 +202,7 @@ Privly has several locations for project related communications
 
 ### Localization (Translating)
 
-None of the Privly software has reached "string freeze," which is the point in development where we have written all the final english text for the software. The first version of Privly to reach string freeze will likely be [[Burrowing]].
+None of the Privly software has reached "string freeze," which is the point in development where we have written all the final english text for the software. The first version of Privly to reach string freeze will likely be [[Burrowing]]. During the development of Burrowing, we can work on a plan for localization, so upon the release of Burrowing, we can start localization.
 
 ## <a id="Exemplars"></a>Exemplar Service Providers
 
@@ -213,6 +213,7 @@ Privly founder, Sean McGregor founded Privacy Providers Inc., to serve as an ini
 ## <a id="Lessons"></a>Lessons for Open Source Kickstarters
 Kickstarting an open source project is not common, so we figured people could learn from our mistakes.
 
-* We tried to "roll our own" community infrastructure via Drupal, but we had to abandon the effort. Only mature projects have the strength to ask potential contributors to join new communities. Development community infrastructure provided by GitHub, should stay on GitHub. Build community infrastructure only when you are hurting for it.
+* We tried to "roll our own" community infrastructure via Drupal (meaning we tried to create a "Team Center" for Privly sub-team updates), but we had to abandon the effort. Only mature projects have the strength to ask potential contributors to join new communities. Development community infrastructure provided by GitHub, should stay on GitHub. Build community infrastructure only when you are hurting for it.
 * We did not clearly define the organizations we were proposing to build for Privly. Without a published organizational plan, people will assume their coding contributions will not be protected.
 * If you are proposing a multiyear effort, where functionality will be rolled out in waves, either only tell people about the initial release's functionality, or give yourself a lot of "breathing room." Put delivery dates far in the future, even if part of the product (stickers, shirts, etc) will be done within a few months.  
+* Post regular updates to Kickstarter, so your backers can keep informed about your progress. If you don't talk about your progress, they will assume you are doing nothing.
