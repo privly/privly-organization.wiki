@@ -2,16 +2,6 @@
 
 ### Version Requirements
 
-* User [[Authentication]] (multiple servers)
 * [[Context-posting form|UserInterface]]
-* [[JSON only injection|ExtensionSideApplications]] (no remote iframes)
 * [[Client Side Javascript Encryption/Decryption|ZeroBin]]
 * Supports Non-Privly Injection ([[passive mode|Modes]])
-* [[Client Side Markdown Parser|MarkupLanguages]]
-
-Documentation Todo:
-
-* [[link-Keys Specification|LinkKey]]
-
-
-
