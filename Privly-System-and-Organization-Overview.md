@@ -50,7 +50,7 @@ The greatest challenge of the system is properly integrating with any site on th
 The core concepts of Privly can be broken into two components:
 
 1. **Link Discovery and Injection**  
-First the extension must detect [specially formatted links](URL-Specification) indicating the linked content should be injected into the host page. By reversing the logic of the link, Privly is able to "fail gracefully." If the link is not injected properly, placed behind a URL shortener, or viewed without an extension, the user is able to click on the link to view the content.
+First the extension must detect [specially formatted links](URL-Specification) indicating the linked content should be injected into the host page. By reversing the logic of the link, Privly is able to "fail gracefully." If the link is not injected properly, is placed behind a URL shortener, or is viewed without an extension, the user is able to click on the link to view the content.
 
 1. **Injectable Applications**  
 When the Privly extension detects the Privly-type link, the extension will replace the link on the host page with an iframe. The iframe will contain an [injected application](Injectable-Applications), which will run a complete web application within host pages. Due to Browsers' [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy), the injected application will not be accessible by the host page. Privly will develop several applications for injection into the web page. Known [injected applications](Injectable-Applications) will be packaged into the extensions and have access to the user's compiled encryption library API.
