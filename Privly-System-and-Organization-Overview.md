@@ -1,7 +1,5 @@
 # Privly System and Organization Overview
 
-Annual Report Snapshot: 8/12/12
-
 ## About
 
 Privly is a protocol and suite of applications for controlling personal data shared via any site on the web. For more information on what Privly is, visit [priv.ly/pages/about](https://priv.ly/pages/about).
