@@ -107,9 +107,9 @@ Supports encrypted non-text content
 Adds an encrypted semantic datastore for users to grant and manage access on trusted websites
 
 **Version Status**  
-* [Reference Implementation Content Server](https://github.com/privly/privly-web) - [Burrowing Owl](Burrowing) In Development - Alpha Released September 1st
-* [Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) in Development - Alpha Released September 1st
-* [Chrome](https://github.com/privly/privly-chrome) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - Alpha Released September 1st
+* [Reference Implementation Content Server](https://github.com/privly/privly-web) - [Burrowing Owl](Burrowing) In Development - Alpha Released September
+* [Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) in Development - Alpha Released September
+* [Chrome](https://github.com/privly/privly-chrome) - Developing [Burrowing](Burrowing) - Alpha Released September
 * [Opera](https://github.com/privly/privly-opera) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - No Release Target Yet
 * [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
 * [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
