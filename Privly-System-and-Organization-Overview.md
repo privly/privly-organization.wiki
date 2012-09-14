@@ -177,7 +177,7 @@ The current Privly development community (people who have contributed code, grap
 
 ***Contributors:*** Hanno Wagner (System Administration), Tyler Dugoni (Graphics), Jared Howe (User Docs)
 
-***Past Contributors:*** Jesse Pollak (Commits to Safari and Firefox), Charles Martin (Commits to Firefox)
+***Past Contributors:*** Jesse Pollak (Commits to Safari and Privly-Web), Charles Martin (Commits to Firefox)
 
 #### Communication
 
