@@ -208,8 +208,6 @@ None of the Privly software has reached "string freeze," which is the point in d
 
 Exemplar service providers host data in accordance with the forthcoming [Privly Host Guidelines](https://github.com/privly/privly-organization/wiki/Privly-Host-Guidlines). Since Privly is still pre-release, there are not yet any Exemplar Providers. 
 
-Privly founder, Sean McGregor founded Privacy Providers Inc., to serve as an initial host and consultant for the Privly network. The organization is pending acceptance during the September board meeting of the Privly Foundation.
-
 ## <a id="Lessons"></a>Lessons for Open Source Kickstarters
 Kickstarting an open source project is not common, so we figured people could learn from our mistakes.
 
