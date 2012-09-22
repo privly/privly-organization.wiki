@@ -30,6 +30,4 @@ Anyone can download and host a Privly content server, but until we release [[Mas
 
 Developers can add additional domains to their whitelist by following [this guide](Manually-Adding-Domains-to-the-Whitelist).
 
-Users will be added to the Privly Foundation hosted servers in the following preference order:
-
 The next phase of Privly development is to develop the compiled encryption library API for [[Injectable Applications]]. When the API is rolled out and tested, Privly will be released in Beta.
