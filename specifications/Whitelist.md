@@ -9,12 +9,10 @@ Every domain will operate under one of three "Trust Levels." Descriptions of eac
 Full-Trust hosts abide by the [[Privly Host Guidlines|Privly-Host-Guidlines]]. User's can remove domains from this tier of trust, but they cannot add domains not found on the default whitelist. The current defaults include:
 * priv.ly
 * dev.privly.org
-* privly.org
-* privly.com
-* dev.privly.com
-* localhost:3000
 * localhost
-* (note) We should add a few throwaway URLs for the testing process to avoid blacklisting the primary domains.
+* privlyalpha.org
+* privlybeta.org
+* localhost:3000
 
 **Some Trust**
 
