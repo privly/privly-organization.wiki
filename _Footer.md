@@ -1,3 +1,10 @@
-[Development Home](http://www.privly.org) - [Repository List](https://github.com/privly)
-
-These documents are under active development and discussion. Our development mailing list is: [http://groups.google.com/group/privly](http://groups.google.com/group/privly)
+[Foundation Home](http://www.privly.org)  
+[Repository List](https://github.com/privly)  
+[Development Mailing List](http://groups.google.com/group/privly)  
+[Testing Mailing List](http://groups.google.com/group/privly-test)  
+[Announcement Mailing List](http://groups.google.com/group/privly-announce)  
+[Central Wiki](https://github.com/privly/privly-organization/wiki)  
+[Submit a Bug](http://www.privly.org/content/bug-report)  
+[IRC](http://www.privly.org/content/irc)  
+[Download Extension](https://priv.ly/pages/download)  
+These documents are under active development and discussion.
