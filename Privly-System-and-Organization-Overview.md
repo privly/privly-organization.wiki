@@ -22,7 +22,7 @@ The Privly board and developers are committed to using donor funds to effectivel
 
 ### Board of Directors
 
-The inaugural Privly Foundation board meeting will take place in September 2012. At that time, we will transfer [Privly's license](https://github.com/privly/privly-firefox/blob/master/MIT-LICENSE) to the Privly Foundation. The founding board members are listed below:
+The inaugural Privly Foundation board meeting took place on September 18th, 2012 in Portland Oregon. The founding board members are listed below:
 
 **[Sean McGregor](http://www.linkedin.com/in/seanbmcgregor)** - *Ph.D. Student in Computer Science at Oregon State University*
 
