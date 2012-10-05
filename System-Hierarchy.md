@@ -27,13 +27,17 @@ Browser extensions typically have permissions to message any web page opened in 
 
 We are using Mozilla's [NSS Library](http://www.mozilla.org/projects/security/pki/nss/) to provide a set of cryptographic primitives for injectable applications. The extension will act as gatekeeper to the library, which will pass permissioned requests on to the compiled cryptography library. The initial version will support a subset of the operations capable of NSS, until Privly matures as a software and organizational solution to content privacy. We are likely going to start with basic [public and private key API](Encryption-API), but through the use of injectable applications, advanced sharing and security concepts become a possibility.
 <center>
+
 <pre>
+
       ________________________ Inject Content Script ______________________                                       
      \/                                                                   |                                       
  ____________                     ___________                       ______|____                       ___________ 
 |            |  >--Inject App --> |         | >--Crypto Request--> |           | >--Crypto Request--> |          |
 |  Host Page |                    | Inj.App |                      | Extension |                      | Compiled |
-|            |  <--iframe size--< |         | <-- Crypto Result--< |           | <-- Crypto Result--< | Library  |
+|            |  &lt;--iframe size--&lt; |         | &lt;-- Crypto Result--&lt; |           | &lt;-- Crypto Result--&lt; | Library  |
 |____________|                    |_________|                      |___________|                      |__________|
+
 </pre>
+
 </center>
