@@ -1,4 +1,5 @@
 ### [[Specifications|Specifications]]
+* [[Encryption API|Encryption-API]]
 * [[URL Specification|URL-Specification]]
 * [[Viewing and Posting Applications|Viewing-and-Posting-Applications]]
 * [[iframe resizing|iframe-resizing]]

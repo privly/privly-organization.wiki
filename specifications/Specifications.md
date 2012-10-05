@@ -1,5 +1,6 @@
 These specifications discuss and outline functionality common to the Privly ecosystem. They are open for comment and modification.
 
+* [[Encryption API|Encryption-API]]: What cryptographic operations the library is guaranteed to support.
 * [[URL Specification|URL-Specification]]: What URL functionality the extensions will recognize before injecting the referenced content.
 * [[Viewing and Posting Applications|Viewing-and-Posting-Applications]]: Running active applications in a protected context.
 * [[iframe resizing|iframe-resizing]]: The communication channel between the host page and the injected applications.
