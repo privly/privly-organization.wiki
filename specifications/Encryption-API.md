@@ -22,6 +22,18 @@ The compiled library will provide the following operations. Additional operation
 
 >> This method is used to generate a new key pair. The public and private keys are separated by a colon.
 
+> **generateNewSymmetricKey**(): returns string `symmetrickey`
+
+>> This method is used to generate a new symmetric key.
+
+> **symmetricKeyEncrypt**(string `key`, string `cleartext`): returns string `ciphertext`
+
+>> This method is used to encrypt content based on a supplied symmetric key.
+
+> **symmetricKeyDecrypt**(string `key`, string `ciphertext`): returns string `cleartext`
+
+>> This method is used to decrypt content based on a supplied symmetric key.
+
 TODO: Define user session management, key import/export, key locker-ing. We can start without these operations and use the stateless calls, but they will be critical for the trust infrastructure moving forward. Once we define and implement the key management functionality, we will expose these function calls:
 
 > **currentUserPublicKey**(): returns string `key`
@@ -34,13 +46,17 @@ TODO: Define user session management, key import/export, key locker-ing. We can 
 
 ## Extension API ##
 
-Every browser has its own permission and sandboxing system, but they at least have a method of passing messages from applications to the extension level. API requests sent by non-permissioned/non-injectable applications will be ignored. The extension API will support a single function (many browsers only support message passing of a single string):
+Every browser has its own permission and sandboxing system, but they at least have a method of passing messages from injected applications to the extension level. API requests sent by non-permissioned/non-injectable applications will be ignored. The extension API will support a single function (many browsers only support message passing of a single string):
 
 **privlyAPI**(string `command:command_body`): returns string `status:return_body`
 
-> This function dispatches requests to the compiled API based on the permissions of the injectable application sending the request. A status of 0 indicates success, whereas nonzero statuses indicate a failure state. The recognized commands will be:
+> This function is called by an injectable application. It dispatches requests to the compiled API based on the permissions of the injectable application sending the request. A return status of 0 indicates success, whereas nonzero statuses indicate a failure state.
+
+This function will be responsible for permissioning requests to the compiled library, and returning results from the compiled library's API.
 
 ## Command:command_body pairs
+
+Command and command_body pairs are sent to the extension from the injectable applications via the `privlyAPI` message function as a single string. The command and command_body pairs are represented by a single string to support the message passing interface between browsers and extensions.
 
 > **asymmetricEncryptString:key:cleartext** returns string `0:key:cleartext:ciphertext`
 
@@ -53,3 +69,15 @@ Every browser has its own permission and sandboxing system, but they at least ha
 > **generateNewKeyPair** returns string `0:public_key:private_key`
 
 >> This method returns a newly generated public and private key, which may subsequently be used for encryption operations. This command has no command_body.
+
+> **symmetricEncryptString:key:cleartext** returns string `0:key:cleartext:ciphertext`
+
+>> This method will encrypt content with a symmetric key. `symmetricEncryptString` forms the command, and the strings `key` and `cleartext` take the values of a symmetric key string, and any string, respectively.
+
+> **symmetricDecryptString:key:ciphertext** returns string `0:key:ciphertext:cleartext`
+
+>> This method will decrypt content with a symmetric key. `symmetricDecryptString` forms the command, and the strings `key` and `ciphertext` take the values of a symmetric key string, and any string, respectively.
+
+> **generateNewKey** returns string `0:key`
+
+>> This method returns a newly generated symmetric key, which may subsequently be used for encryption operations. This command has no command_body.

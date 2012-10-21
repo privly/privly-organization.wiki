@@ -6,7 +6,6 @@
 * [[iframe resizing|iframe-resizing]]
 * [[Identity System|Identity-System]]
 * [[Whitelisting|Whitelist]]
-* [[Group Encryption|Group-Encryption]]
 * [[Peer-to-Peer|Peer-To-Peer]]
 
 ## [[System Hierarchy|System-Hierarchy]]

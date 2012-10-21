@@ -1,8 +1,67 @@
-***Status:*** Under development
+# Status and Overview
 
-Posts are the [[injectable application|Injectable-Applications]] endpoint developed for the Proof-of-Concept of Privly. Posts do not implement any content cryptography. The current effort for posts is to refactor it into an application we can eventually serve directly from the extension. At that time we will be able to move the Posts endpoint to the [[Privileged Track|Injectable-Applications]].
+Status: **Under development**  
+Posts are the [[injectable application|Injectable-Applications]] endpoint developed for the Proof-of-Concept of Privly. Posts do not implement any content cryptography. The current effort for posts is to refactor it into an application we can eventually serve directly from the extension.
 
 Posts were developed as a Ruby on Rails application. We need to refactor:
 
 * Package all the templates and scripts together into a static application (no templating) and make it indifferent to where the content is stored
 * Render the posted Markdown on the client
+
+## Which Systems Have Access to What
+
+ We list which components have access to particular pieces of information below:
+
+* Content Server (Privly or similar party)
+ * Cleartext
+ * Link
+* Host Page
+ * Link
+* [[Injectable Application]] - Posting
+ * Cleartext
+ * Link
+* [[Injectable Application]] - Reading, non-permissioned
+ * Link
+* [[Injectable Application]] - Reading, permissioned
+ * Cleartext
+ * Link
+* Extension
+ * Cleartext
+ * Link
+* Encryption Library
+ * Nothing
+
+## Posting Process
+
+This is the high level process for posting content by the content server.
+
+1. (User Action) The user types the content into the [[Posting Application]], selects which identities they want to share with, and submits the form.
+1. The content server then returns a URL for the content, which is placed into the host page
+
+### Cryptography API Function Calls
+
+* None
+
+### HTTPS Requests
+
+The following network requests will be made by the application:
+
+* Get user sharing lists and CSRF token
+* Post Content and sharing list
+
+## Viewing Process
+
+This is the high level process for decrypting content by users who have permission to view the content.
+
+1. Request the content
+
+### Cryptography API Function Calls
+
+* None
+ 
+### HTTPS Requests
+
+The following network requests will be made by the application:
+
+* Get Content
+* Post an Update to Content
