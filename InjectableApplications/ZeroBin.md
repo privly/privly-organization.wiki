@@ -19,13 +19,13 @@ For More Information:
  * Ciphertext
 * Host Page
  * Link Key
-* [[Injectable Application]] - Posting
+* [Injectable Application](Injectable Applications) - Posting
  * Cleartext
  * Link Key
  * Ciphertext
-* [[Injectable Application]] - Reading, non-permissioned
+* [Injectable Application](Injectable Applications) - Reading, non-permissioned
  * Link Key
-* [[Injectable Application]] - Reading, permissioned
+* [Injectable Application](Injectable Applications) - Reading, permissioned
  * Cleartext
  * Ciphertext
  * Link Key

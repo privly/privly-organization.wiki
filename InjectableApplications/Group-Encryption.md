@@ -17,16 +17,16 @@ As a starting point, we are working with the more advanced sharing concept found
  * Public keys
 * Host Page
  * Link Key
-* [[Injectable Application]] - Posting
+* [Injectable Application](Injectable Applications) - Posting
  * Cleartext
  * Ciphertext
  * Link Key
  * Encrypted Content Key
  * Twice Encrypted Content Key
  * Public Keys
-* [[Injectable Application]] - Reading, non-permissioned
+* [Injectable Application](Injectable Applications) - Reading, non-permissioned
  * Link Key (if they discovered the link on the host page)
-* [[Injectable Application]] - Reading, permissioned
+* [Injectable Application](Injectable Applications) - Reading, permissioned
  * Cleartext
  * Link Key (if they discovered the link on the host page)
  * Ciphertext

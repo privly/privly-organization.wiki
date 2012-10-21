@@ -17,12 +17,12 @@ Posts were developed as a Ruby on Rails application. We need to refactor:
  * Link
 * Host Page
  * Link
-* [[Injectable Application]] - Posting
+* [Injectable Application](Injectable Applications) - Posting
  * Cleartext
  * Link
-* [[Injectable Application]] - Reading, non-permissioned
+* [Injectable Application](Injectable Applications) - Reading, non-permissioned
  * Link
-* [[Injectable Application]] - Reading, permissioned
+* [Injectable Application](Injectable Applications) - Reading, permissioned
  * Cleartext
  * Link
 * Extension
