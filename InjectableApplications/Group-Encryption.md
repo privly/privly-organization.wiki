@@ -34,10 +34,10 @@ As a starting point, we are working with the more advanced sharing concept found
  * Encrypted Content Key
  * Content Key
 * Extension
- * Everything Accessible by the [[Injectable Application]], and nothing more
+ * Everything Accessible by the [Injectable Application](Injectable Applications), and nothing more
 * Encryption Library
  * Private Key
- * Everything Accessible by the [[Injectable Application]]
+ * Everything Accessible by the [Injectable Application](Injectable Applications)
 
 Note that the private key is never transferred outside the library for these operation, and the symmetric keys are one time use. If the cleartext is in javascript, it does not matter that the symmetric keys are in Javascript.
 
