@@ -1,4 +1,6 @@
-# Posting Process
+# Posting Application
+Status: **testing**  
+This specification is being tested in the Firefox and Chrome extensions.
 
 A posting application is an application that generates a new [Privly URL](URL-Specification). [[Injectable Application|Injectable-Applications]] often do the work of generating their link and displaying it within the page, but in some cases it is useful to separate the application for generating a new link from the applications intended to view the content.
 
