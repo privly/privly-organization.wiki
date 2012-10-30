@@ -4,4 +4,4 @@
 
 * [[Context-posting form|UserInterface]]
 * [[Client Side Javascript Encryption/Decryption|ZeroBin]]
-* Supports Non-Privly Injection ([[passive mode|Modes]])
+* Supports Non-Privly Injection ([[passive mode|Link-Operation-Modes]])
