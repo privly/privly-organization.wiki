@@ -12,7 +12,7 @@ We are going with an Owl theme for the first 10 release names.
 * **Version 3** - [Eagle Owl](Eagle) - "Eagle" marks the integration of a compiled encryption library.
 * **Version 4** - [Horned Owl](Horned) - “Horn” will focus on active applications running on the browser.
 * **Version 5** - [Masked Owl](Masked) - “Mask” will focus on enabling people to control which domains they trust to run in active mode.
-* **Version 6** - [Pygmy Owl](Pygmy) - “Pygmy” marks the return of developing the encryption capabilities of the extension.
+* **Version 6** - [Pygmy Owl](Pygmy) - “Pygmy” marks the return of developing the encryption capabilities of the extension, including the identity system.
 * **Version 7** - [Screech Owl](Screech) - “Screech” is primarily aimed at making content look good wherever it is displayed.
 * **Version 8** - [Snowy Owl](Snowy) - “Snowy” will focus on making the network more robust to shutdown.
 * **Version 9** - [Spotted Owl](Spotted) - “Spotted” will begin support for encrypted non-text content.
