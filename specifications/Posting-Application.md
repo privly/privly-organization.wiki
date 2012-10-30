@@ -52,7 +52,7 @@ The extension will then be able to optionally answer back with a message contain
     var secretMessage = "The random identifier sent by the posting application";
     var currentContent = "The content found in the form element receiving the final URL";
     var postingApplicationWindow = "The window object for the current posting application window";
-    postingApplicationWindow.postMessage(secretMessage + ":" + currentContent);
+    postingApplicationWindow.postMessage(secretMessage + currentContent);
     
 Here the content is prefixed by the secret message contained in the event sent by the posting application. 
 
