@@ -19,20 +19,4 @@ _Anchor and Server Parameters:_
 * privlyPassive: Forces the link into passive mode 
 * privlyExclude: Force the link to not be replaced or put into passive mode
 
-### DEPRECATED VERSION
-
-The following information is here for reference purposes only. The current Privly URL format is a hard coded URL matching one of these patterns:
-* priv.ly/posts/(numeric identifier)
-* dev.privly.org/posts/(numeric identifier)
-* privly.org/posts/(numeric identifier)
-* privly.com/posts/(numeric identifier)
-* dev.privly.com/posts/(numeric identifier)
-* localhost:3000/posts/(numeric identifier)
-It also supports the passive mode injection of unofficial links with the anchor "#INJECTCONTENT0". 
-
-The extension also respects several optional parameters on the URL:
-* burntAfter: specifies a time in seconds in the Unix epoch until the content is likely destroyed on the remote server. Destruction of the content should result in a change of message, but not a request to the remote server for the content
-* burntMessage: Display this message if the content was burnt, as ndicated by the burnAfter parameter.
-* passiveMessage: Display this message when the extension is in passive mode.
-* passive: Forces the link into passive mode exclude: Force the link to not be replaced or put into passive mode
 
