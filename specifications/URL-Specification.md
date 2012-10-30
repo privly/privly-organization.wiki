@@ -2,7 +2,7 @@ Working Draft for Version 1, "[[Barn Owl|Barn]]," URL format
 
 ### Domains:
 
-Privly will support any domain, but initially we will have a short default [[whitelist|Whitelist]] for automatic injection:
+Privly will support any domain, but initially we will have a short default [[whitelist|Whitelist]] for automatic injection. The whitelist combined with the user preferences will set the link's [mode of operation](link-operation-modes).
 
 ### Parameters
 The URL format for [[Barn]] places parameter strings in the URL anchor as well as the server parameters. Parameters in the anchor text are never sent to the remote server, whereas server parameters are. Some host sites and URL shorteners do not respect anchors as well as the server parameters, so we should support both until we know the consequences of moving parameters exclusively to the anchor. In cases where the parameter is specified as both a server parameter and an anchor parameter, the anchor parameter is ignored.
