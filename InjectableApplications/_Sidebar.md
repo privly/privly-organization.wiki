@@ -1,6 +1,6 @@
 ### [[Injectable Applications|Injectable-Applications]]
 * [[ZeroBin]]
-* [[Posts]]
+* [Plain Posts](Posts)
 * [[Group Encryption|Group-Encryption]]
 
 ## [[System Hierarchy|System-Hierarchy]]

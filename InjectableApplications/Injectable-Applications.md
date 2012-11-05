@@ -2,7 +2,7 @@
 
 When Privly injects content into a host page in place of a Privly-type hyperlink, the resulting content is displayed within a web application. This page contains a list of finished or in-development applications. Expanding the injectable application offerings is the major effort of [[Horned]]. For more information on the implementation of these applications, read: [[Viewing and Posting Applications|Viewing-and-Posting-Applications]]. The current list of injectable applications are:
 
-* [[Posts]]: [Privly-Web's](https://github.com/privly/privly-web) Proof-of-Concept endpoint
+* [Plain Posts](Posts): Unencrypted posting
 * [[ZeroBin]]: Link-key encryption
 * [[Group Encryption]]: Strong-encryption for groups of users
 
