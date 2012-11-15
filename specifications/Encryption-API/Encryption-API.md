@@ -2,7 +2,7 @@
 
 ***Working Draft:*** This has not yet been implemented
 
-The encryption API combines two layered APIs to form the cryptographic backbone of Privly. One API negotiates communication between the extension and the compiled library. The other API negotiates communication between [injectable applications](Injectable-Applications) and the extension.
+The encryption API combines two layered APIs to form the cryptographic backbone of Privly. [One API](Compiled-Library-API) negotiates communication between the extension and the compiled library. [The other](Extension-API) API negotiates communication between [injectable applications](Injectable-Applications) and the extension.
 
 [Injectable applications](Injectable-Applications) are granted access to the encryption API based on the permissions defined by the user, and how much Privly developers trust the injectable application to protect the cryptographic content and keys. Initially applications will either have complete or no access to the API based on the [Whitelist](Whitelist) status of the domain delivering the content, but we will layer on more controls as the system matures.
 
