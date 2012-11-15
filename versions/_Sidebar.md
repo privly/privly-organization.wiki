@@ -11,7 +11,7 @@
 * Version 9 - [[Spotted Owl|Spotted]]
 * Version 10 - [[Tawny Owl|Tawny]]
 
-## [[System Hierarchy|System-Hierarchy]]
+### [[System Hierarchy|System-Hierarchy]]
 
 ### [[Specifications|Specifications]]
 

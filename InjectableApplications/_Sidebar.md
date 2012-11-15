@@ -3,7 +3,7 @@
 * [Plain Posts](Posts)
 * [[Group Encryption|Group-Encryption]]
 
-## [[System Hierarchy|System-Hierarchy]]
+### [[System Hierarchy|System-Hierarchy]]
 
 ### [[Specifications|Specifications]]
 

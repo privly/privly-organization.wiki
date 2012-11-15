@@ -1,3 +1,6 @@
+Status: **developing**  
+There is currently only a single hard-coded full-trust white list. We are adding support for the "some trust" list now.
+
 Whitelisting in Privly assigns a trust level to [[Privly-type links|URL-Specification]]. Given that user concern for tracking is dependent on the host site (users tracking users on Facebook is worse than on nytimes.com), how Privly runs will be dependent on both the Privly link's host, and the host site's domain.
 
 ## Trust Levels (For Privly-Type Content Hosts)

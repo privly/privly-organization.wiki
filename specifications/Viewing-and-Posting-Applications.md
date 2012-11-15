@@ -12,8 +12,8 @@ Remotely served applications are iframes whose source is served from a remote we
 
 ### Locally Served Application
 
-Locally served applications are ones packaged into the distribution of each extension. Future versions will support downloadable applications independent of the Privly extension distribution. TThey will have access to the user's private or public key. For more information, see: [Injectable Applications|Injectable-Applications]
+Locally served applications are ones packaged into the distribution of each extension. Future versions will support downloadable applications independent of the Privly extension distribution. TThey will have access to the user's private or public key. For more information, see: [Injectable Applications](Injectable-Applications)
 
 ## Posting from the Extension
 
-Any application can potentially generate a [[Privly-type link|URL-Specification]]. [This](Posting-Applications) section outlines how to build a posting application for integration with the Privly family of extensions.
+Any application can potentially generate a [[Privly-type link|URL-Specification]]. [This](Posting-Application) section outlines how to build a posting application for integration with the Privly family of extensions.

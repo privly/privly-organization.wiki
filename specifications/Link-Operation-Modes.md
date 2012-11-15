@@ -1,4 +1,5 @@
-***Implementing:*** This specification is implemented in the Chrome and Firefox extensions.
+Status: ***Implementing:***  
+This specification is implemented in the Chrome and Firefox extensions.
 
 Definitions:
 
