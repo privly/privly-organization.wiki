@@ -2,7 +2,7 @@
 * [[Encryption API|Encryption-API]]
 * [[URL Specification|URL-Specification]]
 * [[Posting Applications|Posting-Application]]
-* [[Extension Posting-App Communication|Communication-Channel]]
+* [[Communication Channel|Communication-Channel]]
 * [[iframe resizing|iframe-resizing]]
 * [[Identity System|Identity-System]]
 * [[Link Operation Modes|Link-Operation-Modes]]
