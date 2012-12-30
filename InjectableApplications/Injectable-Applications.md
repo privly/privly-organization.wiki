@@ -39,4 +39,4 @@ This list of design concerns for injectable applications.
 
 # See Also
 
-[[Viewing and Posting Applications]], [[Posting Application]]
+[[Posting Application]]
