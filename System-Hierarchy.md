@@ -3,6 +3,7 @@
 Building secure applications on top of web browsers requires significant "separation of concerns." Following the inspiration of extension sandboxing and [Unhosted Web Apps](http://unhosted.org/), Privly is working with several layers of permissions in building the system. The ordering of "trust," from lowest to highest is:
 
 1. Host pages, like Gmail and Facebook. We modify host pages through [Content Scripts](https://addons.mozilla.org/en-US/developers/docs/sdk/1.5/dev-guide/addon-development/web-content.html), which are assumed to be as trustworthy as the pages in which they run.
+1. Content servers, which host the content.
 1. [Injectable Applications](Injectable-Applications), which are the applications we inject into web pages. Think of these as our "little world" inside host pages. The [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy) protects these applications from the scripting environment of host web pages.
 1. The extension, which has access to all the host pages and injectable applications via message passing, but they don't operate in the same scripting environment as either.
 1. The cryptography library, which will only communicate with the extension via an API.
@@ -10,6 +11,12 @@ Building secure applications on top of web browsers requires significant "separa
 ## Host Page
 
 The host page could be any web application on the internet. Consequently, the host page is not given any trust. All messages and events from the host pages are ignored by the extension. The primary point of interaction with the host page is to inject the [Content Scripts](https://addons.mozilla.org/en-US/developers/docs/sdk/1.5/dev-guide/addon-development/web-content.html) [privly.js](https://github.com/privly/privly-firefox/blob/master/chrome/content/privly.js). The content script handles searching host pages for the [injectable URL](URL-Specification), and then creates the iframe for the injectable application. The injectable application will then ask the host page to resize the iframe to match the height of its content.
+
+## Content Server
+
+The content servers contain content intended for injectable applications. In general they should present data-only endpoints, but in cases where users do not have the extension installed, they should present a fallback web application.
+
+Any server could potentially host Privly content. The [reference implementation](https://github.com/privly/privly-web) content server adds authorization and authentication functionality, but a [static server](http://seanbmcgregor.com/privly/2012/12/21/Setting-Jekyll-Up-For-Privly/) could host Privly content.
 
 ## Injectable Applications
 
@@ -37,7 +44,14 @@ We are using Mozilla's [NSS Library](http://www.mozilla.org/projects/security/pk
 |  Host Page |                    | Inj.App |                      | Extension |                      | Compiled |
 |            |  &lt;--iframe size--&lt; |         | &lt;-- Crypto Result--&lt; |           | &lt;-- Crypto Result--&lt; | Library  |
 |____________|                    |_________|                      |___________|                      |__________|
-
+                                    |     /\                                                                      
+                          Content Req.    Ciphertext                                                              
+                                   \/      |                                                                      
+                                  ____________                                                                    
+                                 |            |                                                                   
+                                 |  Content   |                                                                   
+                                 |  Server    |                                                                   
+                                 |____________|                                                                   
 </pre>
 
 </center>
