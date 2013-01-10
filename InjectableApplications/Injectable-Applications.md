@@ -8,13 +8,6 @@ When Privly injects content into a host page in place of a Privly-type hyperlink
 
 # Style Guide
 
-## Cryptographic Philosophy
-
-1. Private keys are not exported unencrypted from the cryptography library.
-1. Keys applied to more than one injectable link should be encrypted by public keys before being transfer from content servers to the browsers. The encryption of the content keys should usually be performed by the user creating the content behind the link.
-1. Keys applied to more than one injectable link should not be decrypted within Javascript. Javascript is not a safe environment to process protected information which has implications beyond the immediate content being displayed. 
-1. Cryptographic operations involving an **encrypted** key that is applied to more than one injectable link require library compositions (more than one cryptography operation performed in the library in sequence before returning the result to Javascript). Contact the library developers if you have a proposed API composition you want added to the library.
-
 ## Rules
 
 Injectable applications need to abide by the (non-exhaustive) list of rules below in order to be added to the extensions and listed as "safe" for the cryptographic API.
@@ -23,6 +16,13 @@ Injectable applications need to abide by the (non-exhaustive) list of rules belo
 * The applications are currently hosted remotely by Privly, but we are going to package them directly into the extensions (or their checksums) once they reach maturity. The applications must be capable of running without template rendering. Build your applications to use data, not rendered templates. These concepts draw significant inspiration from [Unhosted](http://unhosted.org/).
 * [Injectable Applications](Injectable-Applications) should identify themselves with a tooltip to indicate that they are not a natural element of the page in which they are embedded. Users need to know when the content they are viewing is not a natural element of the page.
 * You must be able to click on the application to view the application without being inside a host page. This is how users can determine the origin of content.
+
+## Cryptographic Philosophy
+
+1. Private keys are not exported unencrypted from the cryptography library.
+1. Keys applied to more than one injectable link should be encrypted by public keys before being transfer from content servers to the browsers. The encryption of the content keys should usually be performed by the user creating the content behind the link.
+1. Keys applied to more than one injectable link should not be decrypted within Javascript. Javascript is not a safe environment to process protected information which has implications beyond the immediate content being displayed. 
+1. Cryptographic operations involving an **encrypted** key that is applied to more than one injectable link require library compositions (more than one cryptography operation performed in the library in sequence before returning the result to Javascript). Contact the library developers if you have a proposed API composition you want added to the library.
 
 ## Good Design
 
