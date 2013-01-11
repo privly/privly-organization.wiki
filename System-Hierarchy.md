@@ -2,7 +2,7 @@
 
 Building secure applications on top of web browsers requires significant "separation of concerns." Following the inspiration of extension sandboxing and [Unhosted Web Apps](http://unhosted.org/), Privly is working with several layers of permissions in building the system. The ordering of "trust," from lowest to highest is:
 
-1. Host pages, like Gmail and Facebook. We modify host pages through [Content Scripts](https://addons.mozilla.org/en-US/developers/docs/sdk/1.5/dev-guide/addon-development/web-content.html), which are assumed to be as trustworthy as the pages in which they run.
+1. Host pages, like Gmail and Facebook. We modify host pages through [Content Scripts](https://addons.mozilla.org/en-US/developers/docs/sdk/1.12/dev-guide/guides/content-scripts/index.html), which are assumed to be as trustworthy as the pages in which they run.
 1. Content servers, which host the content.
 1. [Injectable Applications](Injectable-Applications), which are the applications we inject into web pages. Think of these as our "little world" inside host pages. The [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy) protects these applications from the scripting environment of host web pages.
 1. The extension, which has access to all the host pages and injectable applications via message passing, but they don't operate in the same scripting environment as either.
