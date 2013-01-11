@@ -233,7 +233,7 @@ No known threats when the application is packaged with the extension.
 
 ### See Also
 
-[Plain Post Reading Threat Model](Plain Post Reading Threat Model)
+[Plain Posts Reading Threat Model](Plain Posts Reading Threat Model)
 
 ## 5. Vulnerabilities
 *No vulnerabilities have been formally identified. Please contribute to this section!*
