@@ -18,19 +18,19 @@ The cryptography plugin will expose the operations of [Mozilla's NSS library](ht
 
 ## Extensions
 
-**[Firefox](https://github.com/privly/privly-firefox)**: [Burrowing](Burrowing) Alpha.
+**[Firefox](https://github.com/privly/privly-firefox)**: [[Burrowing]] Alpha.
 
-**[Chrome](https://github.com/privly/privly-chrome)**: [Burrowing](Burrowing) Alpha.
+**[Chrome](https://github.com/privly/privly-chrome)**: [[Burrowing]] Alpha.
 
-**[Opera](https://github.com/privly/privly-opera)**: [Burrowing](Burrowing) pre-Alpha.
+**[Opera](https://github.com/privly/privly-opera)**: [[Burrowing]] pre-Alpha.
 
-**[Safari](https://github.com/privly/privly-safari)**: [Caged](Caged) pre-Alpha with no maintainers.
+**[Safari](https://github.com/privly/privly-safari)**: [[Caged]] pre-Alpha with no maintainers.
 
 **[Internet Explorer](https://github.com/privly/privly-ie)**: The repository has no current maintainers.
 
 ## Content Servers
 
-**[Ruby on Rails](https://github.com/privly/privly-web)**: [Burrowing](Burrowing) Alpha.
+**[Ruby on Rails](https://github.com/privly/privly-web)**: [[Burrowing]] Alpha.
 
 ## Injectable Applications
 
@@ -42,9 +42,8 @@ The [Plain Post Threat Model](Plain-Posts-Threat-Model) is also under developmen
 
 ### ZeroBin Injectable Application
 
-[ZeroBins](ZeroBin) need a formal [Threat Model](ZeroBin-Threat-Model), but since it layers JavaScript Cryptography on top of the [Plain Post Threat Model](Plain-Posts-Threat-Model), this threat model will not be a focus until the Plain Post model is completed.
+[[ZeroBins|ZeroBin]] need a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the Plain Post model is completed.
 
 ### Group Encryption Injectable Application
 
 The [[Group Encryption]] specification is under development, but no code has been written.
-
