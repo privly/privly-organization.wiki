@@ -258,7 +258,7 @@ Same as Point (B).
 
 ### See Also
 
-[Plain Post Reading Threat Model](Plain Post Reading Threat Model)
+[Plain Posts Reading Threat Model](Plain Posts Reading Threat Model)
 
 ## 5. Vulnerabilities
 *No vulnerabilities have been formally identified. Please contribute to this section!*
