@@ -33,8 +33,26 @@ Browser extensions typically have permissions to message any web page opened in 
 ## The Cryptography Library
 
 We are using Mozilla's [NSS Library](http://www.mozilla.org/projects/security/pki/nss/) to provide a set of cryptographic primitives for injectable applications. The extension will act as gatekeeper to the library, which will pass permissioned requests on to the compiled cryptography library. The initial version will support a subset of the operations capable of NSS, until Privly matures as a software and organizational solution to content privacy. We are likely going to start with basic [public and private key API](Encryption-API), but through the use of injectable applications, advanced sharing and security concepts become a possibility.
-<center>
 
+## Diagrams
+
+The following diagrams show the general activities carried out in the reading and posting processes. Injectable applications will follow these steps exactly as shown below. For specific examples, look at the [[injectable applications]].
+
+**Encountering Content**
+
+This process is for injecting content directly into host pages.
+
+1. The extension injects a content script into the host page.
+1. The content script finds a Privly-type link and injects it into the host page.
+1. The injectable application requests the content from the content server.
+1. The content server returns the content to the injectable application.
+1. The injectable application requests cryptographic operations from the extension.
+1. The extension passes the cryptographic request onto the compiled library.
+1. The compiled library returns the cryptographic result to the extension.
+1. The extension passes the cryptographic result to the injectable application.
+1. The injectable application tells the host page the height of the application's content
+
+<center>
 <pre>
 
       ________________________ Inject Content Script ______________________                                       
@@ -53,5 +71,45 @@ We are using Mozilla's [NSS Library](http://www.mozilla.org/projects/security/pk
                                  |  Server    |                                                                   
                                  |____________|                                                                   
 </pre>
-
 </center>
+
+**Posting New Content**
+
+This process is for generating a new Privly-type link directly from the extension.
+
+1. The user initiates the posting process and types content into the injectable application.
+1. The injectable application makes cryptographic requests to the extension.
+1. The extension passes the cryptographic request onto the compiled library.
+1. The compiled library returns the ciphertext to the extension.
+1. The extension passes the ciphertext to the injectable application.
+1. The injectable application sends the ciphertext to the content server.
+1. The content server returns the content URL to the injectable application.
+1. The injectable application passes the content URL onto the extension.
+1. The extension places the content URL into the host page.
+
+<center>
+<pre>
+ ____________                       ____________________________________________                       ___________
+|            |                      |                                          | >--Crypto Request--> |          |
+|  Host Page |                      |                Extension                 |                      | Compiled |
+|            |  &lt;---Content URL---&lt; |                                          | &lt;-- Ciphertext ----&lt; | Library  |
+|____________|                      |__________________________________________|                      |__________|
+                                       /\                |            /\                                          
+                                Crypto Request     Ciphertext        Content URL                                  
+                                        |               \/            |                                           
+ ____________                       ____________________________________________                                  
+|            |                      |                                           |                                 
+|   User     |  >--User Content---> |              Injectable App               |                                 
+|            |                      |                                           |                                 
+|____________|                      |___________________________________________|                                 
+                                            |                       /\                                            
+                                        Ciphertext              Content URL                                       
+                                            \/                       |                                            
+                                    ____________________________________________                                  
+                                    |                                           |                                 
+                                    |              Content Server               |                                 
+                                    |                                           |                                 
+                                    |___________________________________________|                                 
+</pre>
+</center>
+
