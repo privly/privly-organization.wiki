@@ -29,13 +29,13 @@ These threat models are stripped down to the core concern of separating content 
 Adding Javascript cryptography on top of the core system adds guarantees to the [Plain Post Threat Model](Plain Posts Posting Threat Model). This class of injectable application does not reuse keys between different content URLs, which mitigates the concerns of JavaScript cryptography.
 
 * [ZeroBin](ZeroBin):  
-[Posting Threat Model](ZeroBin Posting Threat Model) - Development pending completion of the [[Plain Posts Posting Threat Model]]  
-[Reading Threat Model](ZeroBin Reading Threat Model) - Development pending completion of the [[Plain Posts Reading Threat Model]]
+[[Posting Threat Model|ZeroBin Posting Threat Model]] - Development pending completion of the [[Plain Posts Posting Threat Model]]  
+[[Reading Threat Model|ZeroBin Reading Threat Model]] - Development pending completion of the [[Plain Posts Reading Threat Model]]
 
 ### Compiled Library Cryptography
 
 The compiled encryption library adds the ability to process content with reusable keys by placing a secure computing environment outside JavaScript. The compiled encryption library will be packaged into the extensions when we have a finished injectable application making use of its cryptographic primitives.
 
 * [Group Encryption](Group Encryption):  
-[Posting Threat Model](Group Encryption Threat Model) - Development pending completion of the [[ZeroBin Posting Threat Model]]  
-[Reading Threat Model](Group Encryption Reading Threat Model) - Development pending completion of the [[ZeroBin Reading Threat Model]]
+[[Posting Threat Model|Group Encryption Threat Model]] - Development pending completion of the [[ZeroBin Posting Threat Model]]  
+[[Reading Threat Model|Group Encryption Reading Threat Model]] - Development pending completion of the [[ZeroBin Reading Threat Model]]
