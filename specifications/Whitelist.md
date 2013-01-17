@@ -31,7 +31,7 @@ Every host site will be configurable according to these settings:
 
 1. Inject Full Trust links only, all others are placed into passive mode
 1. Inject Full Trust and Some Trust links, all others are placed in passive mode
-1. Inject none, put all links in [[Passive Mode|Modes-Of-Operation]]
+1. Inject none, put all links in [[Passive Mode|Link-Operation-Modes]]
 1. Deactivate Privly
 
 Sites will all default to setting (2). Settings will be stored in the host site's cookie store, which will prevent the extension from storing a browsing history.
@@ -40,4 +40,4 @@ The operation mode toggle button will switch between modes (2) and (4), and chan
 
 Users will be able to manage their whitelists beginning in [[Masked Owl|Masked]]. 
 
-[See Also: [Why the Privly Server?](http://www.privly.org/content/why-privly-server)) and [[Modes of Operation|Modes-Of-Operation]]
+See Also: [Why the Privly Server?](http://www.privly.org/content/why-privly-server) and [[Link Operation Modes]]
