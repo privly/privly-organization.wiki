@@ -3,7 +3,13 @@
 Status: **testing**  
 This specification is being tested in the Firefox and Chrome extensions.
 
-A posting application is an application that generates a new [Privly URL](URL-Specification). [[Injectable Application|Injectable-Applications]] often do the work of generating their link and displaying it within the page, but in some cases it is useful to separate the application for generating a new link from the applications intended to view the content.
+A posting application is a web application that generates a new [Privly URL](URL-Specification) for posting to the host page. Generally this involves opening a Privly application that will send ciphertext to a content server, which then returns a content URL for pasting on the host page.
+
+Please note the distinction between posting a new link, and viewing content already on the host page. When you post a new link, the host page receives a text string of the [[Privly URL|URL-Specification]]. Future visits to the host page will result in the submitted URL being injected into place to view the content.
+
+Current posting applications are generally developed for specific [[Injectable Application|Injectable-Applications]], but any web application could potentially receive Privly URLs from a content server.
+
+## Process
 
 A user will be able to specify any posting application by giving the extension the application's address. The extension will come with several pre-packaged posting applications which are served directly from the extensions. The high-level process for posting a new [[Privly-type link|URL-Specification]] is:
 
@@ -14,7 +20,9 @@ A user will be able to specify any posting application by giving the extension t
 1. The extension closes the posting application's window
 
 
-## Sending the URL to the Extension <a id="URLEvent"></a>
+## Code Samples
+
+### Sending the URL to the Extension <a id="URLEvent"></a>
 
 When the posting application creates a new link, the application will fire an event containing the URL for the extension to add to the host page.
 
