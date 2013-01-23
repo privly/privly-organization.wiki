@@ -8,7 +8,11 @@ The compiled library is currently stateless so the injectable applications will 
 
 For information on how injectable applications can request these cryptographic operations, read about the [Extension API](Extension-API).
 
-The compiled library will provide the following operations. Additional operations will be exposed in subsequent versions.
+***
+
+# Please Note
+
+These operations serve as notes for Privly developers. Access to the cryptographic API is provided from the ground up. First you should propose an [[injectable application|Injectable-Applications]] making use of functionality in [NSS](http://www.mozilla.org/projects/security/pki/nss/) and we will work to provide new API calls into the library.
 
 **AsymmetricEncryptString**(string `key`, string `cleartext`): returns string `ciphertext`  
 This method will encrypt the string with what is commonly known as a public key. The key may or may not be publicly known because it is supplied by the injectable-application as a string.
@@ -27,15 +31,3 @@ This method is used to encrypt content based on a supplied symmetric key.
 
 **SymmetricKeyDecrypt**(string `key`, string `ciphertext`): returns string `cleartext`  
 This method is used to decrypt content based on a supplied symmetric key.
-
-## Future Versions ##
-
-We plan to expose additional operations in this API in the future, including at least the next two operations.
-
-**currentUserPublicKey**(): returns string `key`  
-This method returns the public key associated with the current user.
-
-**decryptWithPrivateKey**(string `ciphertext`): returns string `cleartext`  
-This method will decrypt the content with the private key associated with the current user.
-
-See also: [Encryption API](Encryption-API) and [Extension API](Extension-API)

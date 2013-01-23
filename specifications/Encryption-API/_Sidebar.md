@@ -1,7 +1,7 @@
 ### [[Specifications|Specifications]]
 * [[Encryption API|Encryption-API]]
- * [Compiled library API](Compiled-Library-API)
- * [Extension API](Extension-API)
+ * [[Compiled library API|Compiled-Library-API]]
+ * [[Extension API|Injectable-Application-and-Extension-API]]
 * [[URL Specification|URL-Specification]]
 * [[Posting Applications|Posting-Application]]
 * [[Extension Posting-App Communication|Extension-Posting-App-Communication]]

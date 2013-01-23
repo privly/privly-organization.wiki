@@ -2,9 +2,13 @@
 
 ***Working Draft:*** This has not yet been implemented
 
-The extension API is exposed to the [injectable application](Injectable-Applications) by a convoluted mechanism involving firing 
+The extension API is exposed to the [injectable application](Injectable-Applications) by a convoluted mechanism involving firing DOM events, and the extension responds to the DOM events by posting a message to the application.
 
-by capturing DOM events, and the extension responds to the DOM events by posting a message to the application.
+***
+
+# Please Note
+
+These operations serve as notes for Privly developers. Access to the cryptographic API is provided from the ground up. First you should propose an [[injectable application|Injectable-Applications]] making use of functionality in [NSS](http://www.mozilla.org/projects/security/pki/nss/) and we will work to provide new API calls into the library.
 
 ### Injectable Application Requesting Cryptographic Operations ###
 
