@@ -1,5 +1,3 @@
-# Encryption API #
-
 ***Working Draft:*** This has not yet been implemented
 
 The encryption API combines two layered APIs to form the cryptographic backbone of Privly. [[One API|Compiled-Library-API]] negotiates communication between the extension and the compiled library. [[The other|Injectable-Application-and-Extension-API]] API negotiates communication between [[injectable applications]] and the extension.

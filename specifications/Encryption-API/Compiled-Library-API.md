@@ -1,5 +1,3 @@
-## Compiled Library API ##
-
 ***Working Draft:*** This has not yet been implemented
 
 The compiled library API allows the extension Javascript code to access the compiled library's cryptographic primitives. Only the extension will be able to make calls to the library, [Injectable Applications](Injectable-Applications) will make requests to the compiled library only by requesting the operations from the extension. The library will be built with Mozilla's [NSS](http://www.mozilla.org/projects/security/pki/nss/) library.

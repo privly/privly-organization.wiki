@@ -1,5 +1,3 @@
-## Extension API ##
-
 ***Working Draft:*** This has not yet been implemented
 
 The extension API is exposed to the [injectable application](Injectable-Applications) by a convoluted mechanism involving firing DOM events, and the extension responds to the DOM events by posting a message to the application.
