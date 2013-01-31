@@ -1,11 +1,17 @@
 Status: **testing**  
+
 Working Draft for Version 2, "[[Horned Owl|Horned]]," URL format.
+
+### Revision History
+
+* Version 1.1 (**Current**): Removed parameters specific to [[injectable applications]].  
+* Version 1.0: First draft.
 
 ## Revision History
 
 This draft is currently being implemented in the Google Chrome Extension and it uses more advanced system concepts such as message passing between different layers of the [[system hierarchy]]. The old specification is now considered deprecated, but this specification is a superset of the old specification, so everything should continue working.
 
-* Working Draft for Version 2, "[[Horned Owl|Horned]]," URL format: Introduces Injectable Application Selection
+* Working Draft for Version 4, "[[Horned Owl|Horned]]," URL format: Introduces Injectable Application Selection
 * Working Draft for Version 1, "[[Barn Owl|Barn]]," URL format: Basic URL format
 
 ***
