@@ -7,6 +7,38 @@ The goal of group encryption application is to share information with a selected
 
 As a starting point, we are working with the more advanced sharing concept found in [this video](https://vimeo.com/39095681).
 
+***
+
+## URL Format
+
+For more details on the URL format, see the [[URL Specification]].
+
+### Identifiers
+
+These strings assign the `privlyInjectableApplication` parameter with the name of the referenced injectable application.
+
+* GroupEncryption
+
+### Anchor Parameters
+
+These parameters cannot be placed on the parameter string since that would result in their being transmitted to the remote server.
+
+* privlyLinkKey: This key is used to decrypt the ciphertext. It may also be placed in the server parameters, but doing so is discouraged since it provides the parameter to the remote server.
+
+### Anchor and Server Parameters
+
+These parameters can be on either the parameter string or the hash text.
+
+* privlyDataURL: The injected web application fetches the ciphertext from this URL. When the application is injected by an extension, the content found at this URL will be messaged to this application from the extension.
+
+### Extension Parameters
+
+These parameters are added by the extension.
+
+* privlyOriginalURL: This parameter gives the original URL of the application. Privly-type extensions often have to change the source URL to point to local storage on the extension, but the extension still needs to provide the original parameters to the application. This parameter is only used internally in the extensions.
+
+***
+
 ## Which Systems Have Access to What
 
  We list which components have access to particular pieces of information below:
@@ -41,6 +73,8 @@ As a starting point, we are working with the more advanced sharing concept found
 
 Note that the private key is never transferred outside the library for these operation, and the symmetric keys are one time use. If the cleartext is in javascript, it does not matter that the symmetric keys are in Javascript.
 
+***
+
 ## Posting Process (Encryption)
 
 This is the high level process for encrypting content by the user generating content.
@@ -67,6 +101,8 @@ The following network requests will be made by the application:
 * Get user sharing lists and CSRF token
 * Post Encrypted Content and Twice Encrypted Content Key
 
+***
+
 ## Viewing Process (Decryption)
 
 This is the high level process for decrypting content by users who have permission to view the content.
@@ -87,6 +123,8 @@ This is the high level process for decrypting content by users who have permissi
 The following network requests will be made by the application:
 
 * Get Encrypted Content and Twice Encrypted Content Key
+
+***
 
 ## Cryptographic Specification
 

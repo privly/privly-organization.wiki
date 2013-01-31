@@ -11,6 +11,39 @@ For More Information:
 * [The Privly Fork of ZeroBin](https://github.com/privly/ZeroBin)
 * [The Original Documentation of ZeroBin](http://sebsauvage.net/wiki/doku.php?id=php:zerobin)
 
+***
+
+## URL Format
+
+For more details on the URL format, see the [[URL Specification]].
+
+### Identifiers
+
+These strings assign the `privlyInjectableApplication` parameter with the name of the referenced injectable application.
+
+* ZeroBin
+
+### Anchor Parameters
+
+These parameters cannot be placed on the parameter string since that would result in their being transmitted to the remote server.
+
+* privlyLinkKey: This key is used to decrypt the ciphertext. It may also be placed in the server parameters, but doing so is discouraged since it provides the parameter to the remote server.
+
+### Anchor and Server Parameters
+
+These parameters can be on either the parameter string or the hash text.
+
+* privlyDataURL: The injected web application fetches the ciphertext from this URL. When the application is injected by an extension, the content found at this URL will be messaged to this application from the extension.
+* (deprecated) privlyCiphertextURL: This is the former name of the privlyDataURL.
+
+### Extension Parameters
+
+These parameters are added by the extension.
+
+* privlyOriginalURL: This parameter gives the original URL of the application. Privly-type extensions often have to change the source URL to point to local storage on the extension, but the extension still needs to provide the original parameters to the application. This parameter is only used internally in the extensions.
+
+***
+
 ## Which Systems Have Access to What
 
  We list which components have access to particular pieces of information below:
@@ -36,6 +69,8 @@ For More Information:
 * Encryption Library
  * Nothing
 
+***
+
 ## Posting Process (Encryption)
 
 This is the high level process for posting content by the content server.
@@ -55,6 +90,8 @@ The following network requests will be made by the application:
 
 * Get user sharing lists and CSRF token
 * Post Ciphertext and sharing list
+
+***
 
 ## Viewing Process (Decryption)
 
