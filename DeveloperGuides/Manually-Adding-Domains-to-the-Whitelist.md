@@ -1,3 +1,11 @@
+The current version of the Chrome extension currently provides support for whitelisting domains in the user interface, but you have to manually add domains in the Firefox Extension.
+
+## Chrome
+
+Open the options window of the extension, and add CSV entries according to the directions.
+
+## Firefox
+
 If you want to play with your own content server before we finish [[Masked]], this is the guide for you. Each of the extensions comes with a content script called privly.js. This Javascript file contains a regular expression: 
 
     privlyReferencesRegex: new RegExp(
