@@ -1,4 +1,5 @@
 ### [[Developer Guides|Developer-Guides]]
+* [[Manually adding domains to the whitelist]]
 * [[Building Injectable Applications|Building-An-Injectable-Application]]
 * [[Hosting Content For Privly Links|Making-A-Privly-Content-Server]]
 
