@@ -90,16 +90,16 @@ This process is for generating a new Privly-type link directly from the extensio
 <center>
 <pre>
  ____________                       ____________________________________________                       ___________
-|            |                      |                                          | >--Crypto Request--> |          |
+|            |                      |                                          | >--- Plaintext ----> |          |
 |  Host Page |                      |                Extension                 |                      | Compiled |
 |            |  &lt;---Content URL---&lt; |                                          | &lt;-- Ciphertext ----&lt; | Library  |
 |____________|                      |__________________________________________|                      |__________|
                                        /\                |            /\                                          
-                                Crypto Request     Ciphertext        Content URL                                  
+                                    Plaintext      Ciphertext        Content URL                                  
                                         |               \/            |                                           
  ____________                       ____________________________________________                                  
 |            |                      |                                           |                                 
-|   User     |  >--User Content---> |              Injectable App               |                                 
+|   User     |  >---Plaintext-----> |              Injectable App               |                                 
 |            |                      |                                           |                                 
 |____________|                      |___________________________________________|                                 
                                             |                       /\                                            
