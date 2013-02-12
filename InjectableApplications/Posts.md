@@ -22,9 +22,7 @@ These strings assign the `privlyInjectableApplication` parameter with the name o
 
 ### Anchor Parameters
 
-These parameters cannot be placed on the parameter string since that would result in their being transmitted to the remote server.
-
-* privlyLinkKey: This key is used to decrypt the ciphertext. It may also be placed in the server parameters, but doing so is discouraged since it provides the parameter to the remote server.
+The PlainPost injectable application does not have any parameters that the content server should not have access to. Consequently, there are no parameters exclusive to the anchor text.
 
 ### Anchor and Server Parameters
 
