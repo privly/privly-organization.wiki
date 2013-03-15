@@ -7,11 +7,11 @@ Extension developers should know the specifics of both the [Compiled library API
 <pre>
             Injectable Application                Compiled Library 
               and Extension API                        API
- ___________                       ___________                       ___________ 
+ ___________                       ___________                       ___________
 |         | >--Crypto Request--> |           | >--Crypto Request--> |          |
 | Inj.App |                      | Extension |                      | Compiled |
 |         | &lt;-- Crypto Result--&lt; |           | &lt;-- Crypto Result--&lt; | Library  |
-|_________|                      |___________|                      |__________|                                                            
+|_________|                      |___________|                      |__________|
 </pre>
 
 # Please Note
