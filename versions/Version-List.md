@@ -17,3 +17,11 @@ We are going with an Owl theme for the first 10 release names.
 * **Version 8** - [Snowy Owl](Snowy) - “Snowy” will focus on making the network more robust to shutdown.
 * **Version 9** - [Spotted Owl](Spotted) - “Spotted” will begin support for encrypted non-text content.
 * **Version 10** - [Tawny Owl](Tawny) - “Tawny” aims to enrich web applications with sandboxed personal information.
+
+## Extension Statuses ##
+
+[Google Chrome](https://github.com/privly/privly-chrome) - [Eagle Owl](Eagle) will be released in Alpha by the end of March
+[Mozilla Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) was released in closed Alpha. Development has stalled pending a solution to [this problem](http://stackoverflow.com/questions/14518567/secret-message-passing-from-xul-overlay-to-content-script-in-iframe)
+[Opera](https://github.com/privly/privly-opera) - Is currently in the [[Caged]] stage of development
+
+For more repositories, see the [repository list](https://github.com/privly).
