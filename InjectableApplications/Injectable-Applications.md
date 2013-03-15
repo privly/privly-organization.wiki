@@ -20,7 +20,7 @@ Injectable applications need to abide by the (non-exhaustive) list of rules belo
 ## Cryptographic Philosophy
 
 1. Private keys are not exported unencrypted from the cryptography library.
-1. Keys applied to more than one injectable link should be encrypted by public keys before being transfer from content servers to the browsers. The encryption of the content keys should usually be performed by the user creating the content behind the link.
+1. Keys applied to more than one injectable link should be encrypted by public keys before being transferred from content servers to the browsers. The encryption of the content keys should usually be performed by the user creating the content behind the link.
 1. Keys applied to more than one injectable link should not be decrypted within Javascript. Javascript is not a safe environment to process protected information which has implications beyond the immediate content being displayed. 
 1. Cryptographic operations involving an **encrypted** key that is applied to more than one injectable link require library compositions (more than one cryptography operation performed in the library in sequence before returning the result to Javascript). Contact the library developers if you have a proposed API composition you want added to the library.
 

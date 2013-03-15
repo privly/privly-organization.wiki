@@ -58,9 +58,9 @@ This process is for injecting content directly into host pages.
       ________________________ Inject Content Script ______________________                                       
      \/                                                                   |                                       
  ____________                     ___________                       ______|____                       ___________ 
-|            |  >--Inject App --> |         | >--Crypto Request--> |           | >--Crypto Request--> |          |
+|            |  >--Inject App --> |         | >--- Ciphertext ---> |           | >--- Ciphertext ---> |          |
 |  Host Page |                    | Inj.App |                      | Extension |                      | Compiled |
-|            |  &lt;--iframe size--&lt; |         | &lt;-- Crypto Result--&lt; |           | &lt;-- Crypto Result--&lt; | Library  |
+|            |  &lt;--iframe size--&lt; |         | &lt;--- Plaintext ----&lt; |           | &lt;---- Plaintext----&lt; | Library  |
 |____________|                    |_________|                      |___________|                      |__________|
                                     |     /\                                                                      
                           Content Req.    Ciphertext                                                              
@@ -90,16 +90,16 @@ This process is for generating a new Privly-type link directly from the extensio
 <center>
 <pre>
  ____________                       ____________________________________________                       ___________
-|            |                      |                                          | >--Crypto Request--> |          |
+|            |                      |                                          | >--- Plaintext ----> |          |
 |  Host Page |                      |                Extension                 |                      | Compiled |
 |            |  &lt;---Content URL---&lt; |                                          | &lt;-- Ciphertext ----&lt; | Library  |
 |____________|                      |__________________________________________|                      |__________|
                                        /\                |            /\                                          
-                                Crypto Request     Ciphertext        Content URL                                  
+                                    Plaintext      Ciphertext        Content URL                                  
                                         |               \/            |                                           
  ____________                       ____________________________________________                                  
 |            |                      |                                           |                                 
-|   User     |  >--User Content---> |              Injectable App               |                                 
+|   User     |  >---Plaintext-----> |              Injectable App               |                                 
 |            |                      |                                           |                                 
 |____________|                      |___________________________________________|                                 
                                             |                       /\                                            
