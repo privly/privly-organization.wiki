@@ -2,7 +2,7 @@
 
 ## Non-Cryptography Apps ##
 
-* [[PlainPost|Post]]
+* [[PlainPost|Posts]]
 * [[AnyPost]]: Split the sanitized HTML injectable app from the [[PlainPost]] app.
 
 ## JavaScript Cryptography Apps ##
