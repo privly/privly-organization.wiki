@@ -23,9 +23,9 @@ Finally, we have two very good resources on our Privly Foundation who will prove
 The Privly Foundation is ...
 
 It has 3 board members:
-* Sean McGregor
-* Carlos Jensen
-* Leslie Hawthorn
+* [Sean McGregor][Sean]
+* [Carlos Jensen][Carlos]
+* [Leslie Hawthorn][Leslie]
 
 **Privly Foundation Projects**
 
@@ -71,3 +71,9 @@ See Privly's GSOC [[Mentor Responsibilities]] for more information.
 [GSOCMentoringGuide]: http://en.flossmanuals.net/GSoCMentoring/ "GSOC Mentoring Guide"
 [DevelopmentMailingList]: http://groups.google.com/group/privly "Privly Development Mailing List"
 [PrivlyOrg]: http://privly.org "Privly Foundation Home Site"
+
+[Sean]: http://www.linkedin.com/in/seanbmcgregor "Sean McGregor"
+[Jen]: http://www.linkedin.com/profile/view?id=51003889 "Jen Davidson"
+[Sanchit]: http://www.linkedin.com/profile/view?id=42046530 "Sanchit Karve"
+[Leslie]: http://hawthornlandings.org/about-2/ "Leslie Hawthorn"
+[Carlos]: http://eecs.oregonstate.edu/people/jensen "Carlos Jensen"
