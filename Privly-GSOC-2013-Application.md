@@ -34,13 +34,25 @@ privly@googlegroups.com
 irc.freenode.net #privly
 
 ### What criteria did you use to select your mentors for this year's program? Please be as specific as possible. 
+We are recruiting experienced Privly contributors - both developers and domain experts, to serve as mentors this year. We will assign two mentors to every project - a primary technical mentor (an experienced Privly developer) and a backup who may be a domain expert or another technical resource - which helps balance the time commitment required to be able to effectively contribute.
+
+### What is your plan for dealing with disappearing students?
+We have been learning from Sahana, a previously successful GSOC mentoring organization. We share a board member with Sahana, and we hope that their insight will help Privly to be a successful mentoring organization. Therefore, our answers are similar to theirs, as their application is under the Creative Commons License. 
+
+We will be sure to document the expectations for the students prior to their involvement in GSOC. We will require that students check in with us via IRC/email/mailing list 1 time per week. Therefore, we should know early on if we are losing touch with them, or if they need more guidance/help. Our sincere goal is to prevent student disappearance by keeping contact with them regularly, and providing welcoming, helpful guidance to help students catch up with their work. 
+
+In the event that we do not hear from students, we will email them personally to try to re-engage them. If after 2 weeks of hearing nothing, we will send them a warning of their failure to meet our requirements for participation in GSOC. Additionally, we will look to the GSOC program office for guidance on how to contact the student.  
 
 ### What is your plan for dealing with disappearing mentors?
+One of our main mentor is the lead developer of Privly. He is also a board member. It is highly unlikely that he will disappear. Our other mentor is a committed Privly developer. If we on-board any new mentors, we will ensure that they are aware of our expectations prior to mentoring. Furthermore, each project/student will have 2 mentors (a main mentor to provide technical advice and on-boarding help), and a backup mentor to provide domain specific advice). This will ensure some amount of redundancy, to 
+
+Along with weekly updates from students, we will require weekly updates from mentors. Therefore, similar to students, we will be able to detect any lack of participation at an early stage. Each of our mentors has a passion for the project, and for helping students succeed. In the event that we do not hear from mentors, the lead developer and myself will ensure that the students are supported through the duration of GSOC. If need be, we will on-board new mentors and allow for our other board members to have a more central role in mentoring. 
 
 ### What steps will you take to encourage students to interact with your project's community before and during the program? 
 
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
+[confidential]
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
