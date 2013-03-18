@@ -49,10 +49,17 @@ One of our main mentor is the lead developer of Privly. He is also a board membe
 Along with weekly updates from students, we will require weekly updates from mentors. Therefore, similar to students, we will be able to detect any lack of participation at an early stage. Each of our mentors has a passion for the project, and for helping students succeed. In the event that we do not hear from mentors, the lead developer and myself will ensure that the students are supported through the duration of GSOC. If need be, we will on-board new mentors and allow for our other board members to have a more central role in mentoring. 
 
 ### What steps will you take to encourage students to interact with your project's community before and during the program? 
+Before GSOC, we ask that students submit a bug report to Privly. We will work them to find a bug report, and learn how their existing skills could be applied to our project. 
+
+During GSOC, we will keep in touch with the students via IRC/mailing list/emails. We will require one weekly formal update from the students, but we expect to have much more frequent interaction with them. Many of our developers "camp" on IRC, so we are in almost constant contact with those who are on the IRC channel. 
+
+Currently with Privly, we block out weekly multiple hour work-sessions, where developers (mentors) give their full and undivided attention to working on Privly, answering questions, and planning for the next week. We plan to continue this routine during GSOC. The students can join us during this work session via IRC.
 
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
+We will continue to invite the students to our weekly Privly work-sessions. Also, our projects should be feasible to complete in the summer, but they are part of a larger component. They will be able to apply the skills they learned during GSOC to continue work after the summer. As an organization welcoming to newcomers, we hope to encourage continuing participation, and for previous GSOC-ers to become mentors for GSOC-ers in years to come. 
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 [confidential]
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
+[confidential]
