@@ -9,3 +9,6 @@
 [Download Extension](https://priv.ly/pages/download)
 
 Credit: This Google Summer of Code content is licensed under the [CC Attribution-Noncommercial-Share Alike 3.0 Unported][cc] license furnished by the [Sahana Software Foundation][Sahana].
+
+[Sahana]: http://sahanafoundation.org/ "Sahana website"
+[cc]: http://creativecommons.org/licenses/by-nc-sa/3.0/  "CC Attribution-Noncommercial-Share Alike 3.0 Unported"
