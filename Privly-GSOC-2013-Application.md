@@ -10,19 +10,20 @@ Privly
 http://privly.org
 
 ### Main organization license
+MIT License
 
 ### Veteran/New
 New
 
 ### Backup Admin
 
-### If you chose "vetern" in the dropbown above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year
+### If you chose "veteran" in the dropbown above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+N/A
 
 ### If you chose "new" in the dropdown above, have you applied in the past? If so, for what year(s)?
 We have not applied in the past. 
 
 ### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
-
 ### What is the URL for your Ideas list? 
 https://github.com/privly/privly-organization/wiki/Ideas
 
