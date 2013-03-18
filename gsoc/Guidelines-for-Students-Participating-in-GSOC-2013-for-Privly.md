@@ -8,12 +8,12 @@
 
 **Coding**
 
-It is expected that students will read and follow the developer guidelines for the project that they are working with.
+It is expected that students will read and follow the developer guidelines [we should link to developer guidelines here] for the project that they are working with.
 
 **Communication**
 
 * It is expected that students will report to the main Privly discussion list (privly@googlegroups.com) at the beginning of the project to introduce themselves and their project to the rest of the Privly community.
-* It is expected that students will report to the main Privly discussion list at a minimum once every other week providing a summary of current activities with pointers to their work in the code and on the wiki.
+* It is expected that students will report to the main Privly discussion list at a minimum once every [other] week providing a summary of current activities with pointers to their work in the code and on the wiki.
 * It is also advisable to keep all development related discussions on the developer's mailing lists (see below) so that other developers can provide feedback & suggestions on the ideas being worked out and for future archival purposes.
 * GSOC-related discussions should be prefaced with ”GSOC” in the subject line.
 
