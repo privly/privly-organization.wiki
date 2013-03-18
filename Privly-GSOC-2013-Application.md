@@ -40,6 +40,6 @@ irc.freenode.net #privly
 
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
-## Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
+### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
