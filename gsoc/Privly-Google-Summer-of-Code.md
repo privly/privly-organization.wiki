@@ -8,7 +8,15 @@ Instructions on how to participate in the [Google Summer of Code][GSOCCentral] a
 
 **Why Privly for the Google Summer of Code?**
 
-Todo
+Privly's mission is related to taking back our Internet privacy. As undergraduates, our potential GSOC students are most likely using social media as part of their everyday interactions. Our organization will not only give them valuable experience with open source software, it will also raise awareness about Internet privacy. 
+
+Additionally, Privly is started and run by graduate students in computer science. Therefore, we are "near-peers" for the undergraduates. This means that we'll be able to give them advice and mentoring about applying to graduate schools, and how to use their Privly experience as an asset to apply for future internships and universities. Since, we were just undergraduates 5 years ago, we still remember what it's like to be an undergraduate student, and we will be able to relate to (and provide mentoring for) their troubles, concerns, and goals. 
+
+Privly is tackling many large issues that could be research projects for graduate students, as we are creating a novel solution for Internet privacy.
+
+Finally, we have two very good resources on our Privly Foundation who will prove to be invaluable to the GSOC participants. 
+* Carlos Jensen is a professor in human-computer interaction and has a passion for Internet privacy. He is committed to helping our undergraduates succeed. 
+* Leslie Hawthorn is a well-known community manager with RedHat. She also used to be the GSOC program manager. She has the skills, network, and passion for helping our undergraduates to succeed as well.
 
 **About the Privly Foundation**
 
@@ -18,7 +26,7 @@ todo
 
 todo
 
-**How to connect with the Sahana community**
+**How to connect with the Privly community**
 
 The best way to reach our community and designated mentors for support and questions is through our IRC channel, #privly on irc.freenode.net. For those without a chat client, freenode has a web-based chat page. Please send any questions you may have and please identify yourself as a GSOC particpant and you will be warmly received (if not, please let us know). We invite all students to please subscribe to our [main development mailing list][DevelopmentMailingList].
 
