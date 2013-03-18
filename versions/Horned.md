@@ -4,6 +4,7 @@
 
 * [[PlainPost|Posts]]
 * [[AnyPost]]: Split the sanitized HTML injectable app from the [[PlainPost]] app.
+* [[IRC]]: Add an IRC web client application that joins rooms specific to the URL. This app will stress the message passing capabilities of the system.
 
 ## JavaScript Cryptography Apps ##
 
