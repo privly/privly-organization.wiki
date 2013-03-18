@@ -15,7 +15,7 @@ It is expected that students will read and follow the developer guidelines [we s
 * It is expected that students will report to the main Privly discussion list (privly@googlegroups.com) at the beginning of the project to introduce themselves and their project to the rest of the Privly community.
 * It is expected that students will report to the main Privly discussion list at a minimum once every [other] week providing a summary of current activities with pointers to their work in the code and on the wiki.
 * It is also advisable to keep all development related discussions on the developer's mailing lists (see below) so that other developers can provide feedback & suggestions on the ideas being worked out and for future archival purposes.
-* GSOC-related discussions should be prefaced with ''GSOC” in the subject line.
+* GSOC-related discussions should be prefaced with "GSOC" in the subject line.
 
 **IRC Channels**
 We maintain and monitor the #privly IRC channel on freenode. Freenode provides a [web interface](http://webchat.freenode.net), but students are encouraged to use a client that can continually idle on IRC.
