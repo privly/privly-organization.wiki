@@ -24,6 +24,8 @@ N/A
 We have not applied in the past. 
 
 ### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
+We are applying to participate because we think that GSOC is a great way to increase Privly's developer-based while providing newcomers with a welcoming project with which to have a new experience. We hope to gain skills with mentoring as well as new developers for our organization.
+
 ### What is the URL for your Ideas list? 
 https://github.com/privly/privly-organization/wiki/Ideas
 
