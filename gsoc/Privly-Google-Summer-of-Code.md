@@ -8,28 +8,35 @@ Instructions on how to participate in the [Google Summer of Code][GSOCCentral] a
 
 **Why Privly for the Google Summer of Code?**
 
-Privly's mission is related to taking back our Internet privacy. You probably use social media (like Facebook or Twitter) as part of your everyday interactions. Our organization will not only give you valuable experience with open source software, it will also raise your awareness about Internet privacy, and how to protect yourself from having your personal data mined by other software organizations. 
+Our organization will not only give you valuable experience with open source software, it will also raise your awareness about Internet privacy, and the technologies we can build together to reclaim it. 
 
-Additionally, Privly is started and run by graduate students in computer science. Therefore, we are "near-peers" for you. We can mentor you about applying to graduate school, and we will help you use your Privly experience as fodder for other internship and university applications. Since, we were just undergraduates 5 years ago, we still remember what it's like to be an undergraduate student, and we will be able to relate to (and provide mentoring for) you! 
+Additionally, Privly is started and run by doctoral students in computer science. Therefore, we are "near-peers" for you. We can mentor you about applying to graduate school, and we will help you use your Privly experience as fodder for other internship and university applications. Since, we were just undergraduates 5 years ago, we still remember what it's like to be an undergraduate student, and we will be able to relate to (and provide mentoring for) you! 
 
-Privly is tackling many large issues that could be research projects for graduate students, as we are creating a novel solution for Internet privacy.
+Privly is tackling many large issues that could be research projects for students, as we build novel solution for Internet privacy.
 
 Finally, we have two very good resources on our Privly Foundation who will prove to be invaluable to you. 
+
 * Carlos Jensen is a professor in human-computer interaction and has a passion for Internet privacy. He is committed to helping our undergraduates succeed. 
-* Leslie Hawthorn is a well-known community manager with RedHat. She also used to be the GSOC program manager. She has the skills, network, and passion for helping our undergraduates to succeed as well.
+* Leslie Hawthorn is a well-known community manager with RedHat. She also used to be the GSOC program manager. She has the skills, network, and passion for helping our students succeed.
 
 **About the Privly Foundation**
 
-The Privly Foundation is ...
+The founding purpose of the Privly Foundation is to empower the Privly community to participate in and contribute to privacy software projects by fostering awareness of privacy issues and building a community of mutual support around Privly development. The Privly foundation was founded following a successful [crowdfunding][Kickstarter] round in 2012. 
 
-It has 3 board members:
-* [Sean McGregor][Sean]
-* [Carlos Jensen][Carlos]
-* [Leslie Hawthorn][Leslie]
+Privly has 3 founding board members:
+
+[Sean McGregor][Sean] is the creator and lead developer for the Privly project. A native of the United States, McGregor is a PhD student in computer science at Oregon State University. In 2008, McGregor earned a Bachelor of Arts from Claremont McKenna College, with studies in computer science, environmental policy, government, and economics.
+
+[Leslie Hawthorn][Leslie] has over 10 years experience in high tech project management, marketing and public relations. In March 2012 she joined Red Hat, Inc., where she is responsible for Community Action & Impact on the company’s Open Source and Standards team. Prior to Red Hat, she served as Outreach Manager at Oregon State University’s Open Source Lab and as a Program Manager for Google’s Open Source Team, where she managed the Google Summer of Code Program, created the contest now known as Google Code In and launched the company’s Open Source Developer Blog.
+
+[Carlos Jensen][Carlos] is an Associate Professor in the School of Electrical Engineering and Computer Science (EECS) at Oregon State University (OSU). He received his B.S. degree in Computer Science from the State University of New York (SUNY) Brockport, and a Ph.D. in Computer Science from the Georgia Institute of Technology in 2005, where he was a member of the Graphics, Visualization and Usability Center (GVU). His research includes work on Usable Privacy and Security (HCISec), with a particular focus on making online decisions about privacy and security understandable and meaningful to users. He also does research related to open source communities.
+
 
 **Privly Foundation Projects**
 
+Core development focuses on the [Chrome][Chrome] and [Firefox][Firefox] browser extensions and the Rails-based [content server][Web], however these are "reference implementations" for a general approach referred to as "application injection." With application injection, content is viewed in the context of web sites like Facebook without giving the web site operator access to the content's scripting environment. The result is a seamless integration of secure content and unaffiliated web applications.
 
+The emphasis of Privly's GSOC [[ideas|Ideas]] are to build the Chrome extension and related infrastructure to support more advanced privacy and security applications. [OTR][OTR], [PGP][PGP], and non-security applications like IRC could all be implemented on the Privly stack and are available for a GSOC project.
 
 **How to connect with the Privly community**
 
@@ -41,7 +48,7 @@ For more information: Contact Privly's Google Summer of Code Program Administrat
 
 **Project Ideas**
 
-Privly Foundation GSOC [[Ideas Page|Ideas]]
+Privly Foundation GSOC [[Ideas Page|Ideas]].
 
 **Student Guidelines**
 
@@ -77,3 +84,13 @@ See Privly's GSOC [[Mentor Responsibilities]] for more information.
 [Sanchit]: http://www.linkedin.com/profile/view?id=42046530 "Sanchit Karve"
 [Leslie]: http://hawthornlandings.org/about-2/ "Leslie Hawthorn"
 [Carlos]: http://eecs.oregonstate.edu/people/jensen "Carlos Jensen"
+
+[Chrome]: https://github.com/privly/privly-chrome "Chrome Repository"
+[Firefox]: https://github.com/privly/privly-chrome "Firefox Repository"
+[Web]: https://github.com/privly/privly-web "Privly-Web Repository"
+[All]: https://github.com/privly "All repositories"
+
+[Kickstarter]: http://www.kickstarter.com/projects/229630898/protect-your-content-anywhere-on-the-web-privly "Kickstarter funding"
+
+[OTR]: http://www.cypherpunks.ca/otr/ "Off-the-Record"
+[PGP]: http://en.wikipedia.org/wiki/Pretty_Good_Privacy "Pretty Good Privacy"
