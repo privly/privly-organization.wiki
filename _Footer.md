@@ -8,3 +8,5 @@
 [IRC](http://www.privly.org/content/irc)  
 [Download Extension](https://priv.ly/pages/download)  
 These documents are under active development and discussion.
+
+Credit: This Google Summer of Code content is licensed under the CC Attribution-Noncommercial-Share Alike 3.0 Unported license furnished by the Sahana Software Foundation.
