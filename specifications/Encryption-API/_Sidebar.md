@@ -3,6 +3,7 @@
  * [[Compiled library API|Compiled-Library-API]]
  * [[Extension API|Injectable-Application-and-Extension-API]]
 * [[URL Specification|URL-Specification]]
+* [[Host Page API]]
 * [[Posting Applications|Posting-Application]]
 * [[Extension Posting-App Communication|Extension-Posting-App-Communication]]
 * [[iframe resizing|iframe-resizing]]
