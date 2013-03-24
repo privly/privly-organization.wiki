@@ -1,11 +1,11 @@
-## [[Privly GSOC Home|Privly-Google-Summer-of-Code]]
+### [[System Hierarchy|System-Hierarchy]]
 
-## [[Privly GSOC 2013 Mentoring Organization Application|Privly-GSOC-2013-Application]]
+### [[Injectable Applications|Injectable-Applications]]
 
-## [[Ideas Page|Ideas]]
+### [[Specifications|Specifications]]
 
-## [[Guidelines for Students Participating in GSOC 2013|Guidelines for Students Participating in GSOC 2013 for Privly]]
+### [Version List](Version-List)
 
-## [[Mentor Responsibilities]]
+### [[Developer Guides|Developer-Guides]]
 
-## [[Individual GSOC Project Page Template]]
+### [[Security]]
