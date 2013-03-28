@@ -6,6 +6,8 @@ Privly
 
 ### Organization description
 
+The Privly Foundation is a US non-profit dedicated to empowering the Privly community to participate in and contribute to online privacy projects. Privly's core software began with research at Oregon State University with a method of securely displaying content in the context of untrusted websites. The Privly foundation was founded following a successful crowdfunding round in 2012.
+
 ### Organization home page url
 http://privly.org
 

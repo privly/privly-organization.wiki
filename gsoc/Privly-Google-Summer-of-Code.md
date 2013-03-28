@@ -16,8 +16,8 @@ Privly is tackling many large issues that could be research projects for student
 
 Finally, we have two very good resources on our Privly Foundation who will prove to be invaluable to you. 
 
-* Carlos Jensen is a professor in human-computer interaction and has a passion for Internet privacy. He is committed to helping our undergraduates succeed. 
-* Leslie Hawthorn is a well-known community manager with RedHat. She also used to be the GSOC program manager. She has the skills, network, and passion for helping our students succeed.
+* [Leslie Hawthorn][Leslie] is a well-known community manager with RedHat. She also used to be the GSOC program manager. She has the skills, network, and passion for helping our students succeed.
+* [Carlos Jensen][Carlos] is a professor in human-computer interaction and has a passion for Internet privacy. He is committed to helping our undergraduates succeed. 
 
 **About the Privly Foundation**
 
