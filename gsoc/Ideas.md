@@ -24,7 +24,7 @@ We prefer you contact mentors on [IRC][IRC], but you may discuss the project on 
 [Jen Davidson][Jen] is Privly's community manager and is working to build out the testing infrastructure for the project. She is a great person to ask about testing, or to find out who you should talk to about a problem. jenerator on irc.freenode.net and community@privly.org by email.
 
 **Resources**  
-Two of the Privly foundations board members will also be available for consultation during the summer.
+Two of the Privly foundations board members will also be available for consultation during the summer.  
 [Leslie Hawthorn][Leslie]  
 [Carlos Jensen][Carlos]  
 
@@ -72,7 +72,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Platform** | [Google Chrome][Chrome]
 **Mentors** | [Sean][Sean], [Sanchit][Sanchit]
 **Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
-**Brief description** | Privly currently does not make use of public key cryptography. For this project you will build basic key management functionality for the Chrome extension's compiled PKI library, as well as a very basic [PGP][PGP] [[injectable application|injectable application]]. For GSOC this project has a strong emphasis on incremental delivery.
+**Brief description** | Privly currently does not make use of public key cryptography. For this project you will build basic key management functionality for the Chrome extension's compiled PKI library, as well as a very basic [PGP][PGP] [[injectable application|Injectable applications]]. For GSOC this project has a strong emphasis on incremental delivery.
 **Skills needed** | Experience with C, JavaScript, and browser extensions.
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [Google's Native Client Architecture](https://developers.google.com/native-client/)
@@ -84,7 +84,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
 **Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
-**Brief description** | IRC or another chat service can be implemented as an [[injectable application|injectable application]] on the Privly stack.
+**Brief description** | IRC or another chat service can be implemented as an [[injectable application|injectable applications]] on the Privly stack.
 **Skills needed** | JavaScript experience.
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [qwebirc](http://webchat.freenode.net/)
