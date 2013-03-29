@@ -2,7 +2,7 @@
 
 ## About
 
-Privly is a protocol and suite of applications for controlling personal data shared via any site on the web. For more information on what Privly is, visit [priv.ly/pages/about](https://priv.ly/pages/about).
+Privly is a protocol and suite of applications for controlling personal data shared via any site on the web. For consumer-focused information on what Privly is, visit [priv.ly/pages/about](https://priv.ly/pages/about).
 
 This document is intended to give a high level overview of the Privly implementation and organization. The [current version](https://github.com/privly/privly-organization/wiki/Privly-System-and-Organization-Overview) of this document will be maintained on the Privly wiki.
 
