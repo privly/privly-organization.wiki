@@ -45,7 +45,7 @@ An internationally known community manager, speaker and author, [Leslie Hawthorn
 
 Privly's mission is to build protocols for the secure sharing of data via any site on the web. Privly's core protocol provides for the injection of protected content into any web page without giving that page access to the content.
 
-The greatest challenge of the system is properly integrating with any site on the web. Such a broad application area requires an experimental approach to the specification. To that end, we are developing Privly functionality incrementally on a Firefox extension, before pushing it to official Privly implementations on other platforms.
+The greatest challenge of the system is properly integrating with any site on the web. Such a broad application area requires an experimental approach to the specification. To that end, we are developing Privly functionality incrementally on a Google Chrome extension, before pushing it to official Privly implementations on other platforms.
 
 The core concepts of Privly can be broken into two components:
 
@@ -58,7 +58,7 @@ When the Privly extension detects the Privly-type link, the extension will repla
 
 ### Current Functionality
 
-Privly is in pre-release. The Firefox version is the most functional and provides the following functionality for user testing: 
+Privly is in pre-release. The Chrome version is the most functional and provides the following functionality for user testing: 
 
 * Anyone can create a link according to the [URL Specification](URL-Specification). Basically, a link marked with #privlyInject1 will be flagged for the extension to inject into the web page.
 * Right clicking a form element will bring up a posting menu
@@ -109,16 +109,14 @@ Adds an encrypted semantic datastore for users to grant and manage access on tru
 **Version Status**  
 * [Reference Implementation Content Server](https://github.com/privly/privly-web) - [Burrowing Owl](Burrowing) In Development - Alpha Released September
 * [Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) in Development - Alpha Released September
-* [Chrome](https://github.com/privly/privly-chrome) - Developing [Burrowing](Burrowing) - Alpha Released September
+* [Chrome](https://github.com/privly/privly-chrome) - Developing [[Horn]] - Alpha Release in April
 * [Opera](https://github.com/privly/privly-opera) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - No Release Target Yet
 * [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
 * [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
 
 The completed functionality for each platform will be maintained on [this spreadsheet](https://docs.google.com/a/seanbmcgregor.com/spreadsheet/ccc?key=0AvBKqKFYNf7mdHJONzRJX3Y5ajRuWEN4NU5sRHUxZUE#gid=0).
 
-Each Privly version will be released "when it's ready." The functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] should be released in Alpha for Firefox and Chrome in September. At that time, we will go through a documentation and refinement cycle, and work to bring the Opera, Safari, and Internet Explorer versions up to the current functionality of the Firefox and Chrome versions. Versions for other platforms, like mobile, will begin development at [[Eagle]].
-
-The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
+Each Privly version will be released "when it's ready." The functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] were released in Alpha for Firefox and Chrome in September. The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
 
 Note: We cannot control the testing, update, and distribution of Privly on platforms like SurfEasy. In the case of SurfEasy, we can easily port a mature Firefox extension to their platform when it is ready (if they accept it onto their platform).
 
@@ -173,9 +171,9 @@ Most new open source projects benefit from the experience of developers who work
 
 The current Privly development community (people who have contributed code, graphics, organization, or system administration) are:
 
-***Maintainers:*** Sean McGregor (Firefox, Chrome, Content Server), Jen Davidson (Privly.org), Balaji Athreya (Firefox), Sanchit Karve (Opera), Jesse Markowitz (Privly.org), Jesse Hostetler (library)
+***Maintainers:*** Sean McGregor (Firefox, Chrome, Content Server), Jen Davidson (Privly.org), Balaji Athreya (Firefox), Sanchit Karve (Opera), Jesse Hostetler (library)
 
-***Contributors:*** Hanno Wagner (System Administration), Tyler Dugoni (Graphics), Jared Howe (User Docs)
+***Contributors:*** Hanno Wagner (System Administration), Tyler Dugoni (Graphics), Jared Howe (User Docs), Jesse Markowitz (Privly.org)
 
 ***Past Contributors:*** Jesse Pollak (Commits to Safari and Privly-Web), Charles Martin (Commits to Firefox)
 
