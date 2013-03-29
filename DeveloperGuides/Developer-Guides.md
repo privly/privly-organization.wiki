@@ -4,7 +4,7 @@ Privly has several kinds of developers:
 
 **Content Server Developers:** People who work on server side development primarily work on building authorization and authentication mechanisms for content stored on any backend. The applications viewable on web pages are untemplated Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend.
 
-**Injectable Application Developers:** An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript, and HTML.
+**Injectable Application Developers:** An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML.
 
 **Extension Developers:** Extension developers build applications to facilitate the communication channel between the injectable application and the compiled encryption library. Extension developers work primarily in Javascript.
 
