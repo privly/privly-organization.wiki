@@ -20,7 +20,7 @@ We are going with an Owl theme for the first 10 release names.
 
 ## Extension Statuses ##
 
-[Google Chrome](https://github.com/privly/privly-chrome) - [Eagle Owl](Eagle) will be released in Alpha by the end of March  
+[Google Chrome](https://github.com/privly/privly-chrome) - [Horned Owl](Horned) is currently under development.  
 [Mozilla Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) was released in closed Alpha. Development has stalled pending a solution to [this problem](http://stackoverflow.com/questions/14518567/secret-message-passing-from-xul-overlay-to-content-script-in-iframe)  
 [Opera](https://github.com/privly/privly-opera) - Is currently in the [[Caged]] stage of development  
 
