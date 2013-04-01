@@ -10,8 +10,6 @@ Sections of this document include information on:
 
 * [Privly Foundation](#Foundation)
 * [Development Effort](#Development)
-* [Exemplar Service Providers](#Exemplars)
-* [Lessons for Open Source Kickstarters](#Lessons)
 
 ## <a id="Foundation"></a>Privly Foundation
 
@@ -58,14 +56,18 @@ When the Privly extension detects the Privly-type link, the extension will repla
 
 ### Current Functionality
 
-Privly is in pre-release. The Chrome version is the most functional and provides the following functionality for user testing: 
+Several Privly packages are in Alpha. The Chrome version is the most functional and provides the following functionality for user testing: 
 
-* Anyone can create a link according to the [URL Specification](URL-Specification). Basically, a link marked with #privlyInject1 will be flagged for the extension to inject into the web page.
-* Right clicking a form element will bring up a posting menu
-* A button in the browser's control area will turn extension functionality on and off
-* We packaged the [ZeroBin](ZeroBin) application for user testing. ZeroBin encrypts the content in the browser using Javascript before sending it to the remote server for storage. The decryption key is then added to the anchor of the URL before it is inserted into the host page. The anchor is never shared with the remote server, so it is never able to read the decrypted text. In order to read the content, users must have both the link, and the ciphertext. **WARNING**: until we start Alpha testing, the ciphertext will be given to anyone holding the link.
-
-**Note**: User accounts are not currently required on the system. Once we begin Alpha testing, users will have accounts on the content server. All new content is currently destroyed every 24 hours. For more information on the integration testing functionality, watch [this video](https://vimeo.com/46737325).
+* **Contextual Posting:** Posting to any website by right-clicking a form element.
+* **Locally stored applications:** The Chrome extension runs no remote-code.
+  * **PlainPost Application:** The [[PlainPost|Posts]] application supports content injection of web pages from **any** source domain. Note: the injected web pages do not include external media and code.
+  * **ZeroBin Application:** The [[ZeroBin]] application encrypts content with a key unique to the hyperlink. Anyone with access to both the host page and the content server will be able to decrypt the content. Anyone without access to the server will be unable to decrypt the content.
+* **Security glyph:** Every Chrome extension places a unique security glyph above Privly content when you hover over it.
+* **Options Page:** The extension now has an options page that allows you to select content servers, add to a domain whitelist, and run automated code tests. 
+* **User-defined Whitelists:** Users can now add domains to their "whitelist." This means any domain you trust to deliver content will be able to add a layer of privacy on top of your browsing experience.
+* **Augmented Browsing Toggle:** When you turn off Privly, the web page you are viewing will be restored to the un-augmented view.
+* **Message Interface to Compiled Code:** See the nacl branch of the repository.
+* **Testing Library:** The Jasmine testing library is integrated with the extension.
 
 ### Technical Timeline
 
@@ -106,10 +108,11 @@ Supports encrypted non-text content
 **Version 10** - [Tawny Owl](Tawny)  
 Adds an encrypted semantic datastore for users to grant and manage access on trusted websites
 
-**Version Status**  
+**Version Status**
+
 * [Reference Implementation Content Server](https://github.com/privly/privly-web) - [Burrowing Owl](Burrowing) In Development - Alpha Released September
+* [Chrome](https://github.com/privly/privly-chrome) - Developing [[Horn]] - [Eagle Owl](Eagle) Alpha Released in April
 * [Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) in Development - Alpha Released September
-* [Chrome](https://github.com/privly/privly-chrome) - Developing [[Horn]] - Alpha Release in April
 * [Opera](https://github.com/privly/privly-opera) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - No Release Target Yet
 * [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
 * [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
@@ -118,34 +121,25 @@ The completed functionality for each platform will be maintained on [this spread
 
 Each Privly version will be released "when it's ready." The functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] were released in Alpha for Firefox and Chrome in September. The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
 
-Note: We cannot control the testing, update, and distribution of Privly on platforms like SurfEasy. In the case of SurfEasy, we can easily port a mature Firefox extension to their platform when it is ready (if they accept it onto their platform).
-
 ### Openness of the Protocol
 
-Privly already works with any content server's domain, however, if the domain is not trusted by the extension, it is not automatically injected into the page (it will inject after you click the link). Allowing any domain to automatically inject content is detrimental to security, privacy, and usability. However, all users will have full control of their list of trusted domains (see: [[Masked]]). Privly will only provide defaults in the form of [Exemplary Service Providers](#Exemplars).
+Privly already works with any content server's domain, however, if the domain is not trusted by the extension, it is not automatically injected into the page (it will inject after you click the link). All users will have full control of their list of trusted domains (see: [[Masked]]).
 
-Another concern with openness and security, is which web applications will have full API access to user's cryptography keys. Starting with a [few basic applications](Injectable-Applications), Privly will accept applications to run directly from the extension. These reviewed applications will never execute remote code, and thus verifiably be worthy of access to the cryptography API. Applications which don't require access to the cryptography API will be allowed to run remotely-served code.
+Another concern with openness and security is which web applications will have full API access to user's cryptography keys. Starting with a [few basic applications](Injectable-Applications), Privly will accept applications to run directly from the extension. These reviewed applications will never execute remote code, and thus verifiably be worthy of access to the cryptography library.
 
 ### Documentation
 
 Privly has documentation in three different locations (we know, that's a lot, hear us out).
 
 1. [privly.org](www.privly.org)- Privly.org is the stable and official home of Privly. Users, testers, and developers wanting a high-level overview of Privly should go here. It contains:
- * User guides
  * Development Blog
  * Finalized and adopted specifications
  * Tester information
  * Privly Foundation organization information
 
 1. [Github Wiki](https://github.com/privly/privly-organization/wiki)- The wiki permits anyone to contribute and improve content. Since anyone can change the wiki, you should regard its content with a higher level of skepticism than [www.privly.org](http://www.privly.org). The wiki contains:
- * Working Draft Specifications
  * Developer Information
-
-1. [doc.privly.org](http://doc.privly.org)- The documentation site contains auto-generated HTML docs based on the source-comments of the Privly applications. Look at the docs here if you want to explore the inner workings of the Privly family of applications.
- * Firefox JSDocs
- * Chrome JSDocs
- * Opera JSDocs
- * (Forthcoming) Privly Content Server Docs 
+ * Working Draft Specifications
 
 ### Testing
 
@@ -153,17 +147,17 @@ In software development there are at least two types of testing: developer and u
 
 #### Developer Testing
 
-Privly, and browser extensions in general, lack a cohesive regression testing framework. Privly has two formal testing resources:
+Privly, and browser extensions in general, lack a cohesive regression testing framework. Privly has three formal testing resources:
 
 1. [test.privly.org](http://test.privly.org): The Privly testing domain is built for the quick inspection of browser extension functionality. After visiting the various test pages, you can tell whether the Privly-type links were properly detected and injected into the host page. As we discover integration issues with host websites, we are characterizing the problems with a page on test.privly.org.
+
+1. Extension Tests: The Jasmine JavaScript testing library is being integrated into the browser extensions. The Chrome extension currently has the library integrated.
 
 1. privly-web tests: The reference implementation for Privly Content servers uses the built in Ruby on Rails testing suite. The testing script, executed by the `rake test` command, is run before every deployment. The original code base was not developed with test cases, but all new commits require full test coverage.
 
 #### User Testing
 
-At the start of August we rolled out the first round of testing for anyone joining the [testing mailing list](http://groups.google.com/group/privly-test). The functionality of the current version, outlined in [this video](https://vimeo.com/46737325), provides content encryption according to a "password" attached to the link. Anyone with the link will be able to decrypt the linked content, but the storage server (Privly), never has access to the key. We shared this subset of Privly functionality with users so we can start "integration testing." Privly integration testing is a process for discovering where Privly does not properly integrate with the internet.
-
-Since Privly is intended to work on any website, we need users to start submitting integration [bug reports](http://www.privly.org/content/bug-report) as soon as possible.
+At the start of August we rolled out the first round of testing for anyone joining the [testing mailing list](http://groups.google.com/group/privly-test). Since Privly is intended to work on any website, we continually need [bug reports](http://www.privly.org/content/bug-report) for user experience across the web.
 
 ### Community
 
@@ -175,7 +169,7 @@ The current Privly development community (people who have contributed code, grap
 
 ***Contributors:*** Hanno Wagner (System Administration), Tyler Dugoni (Graphics), Jared Howe (User Docs), Jesse Markowitz (Privly.org)
 
-***Past Contributors:*** Jesse Pollak (Commits to Safari and Privly-Web), Charles Martin (Commits to Firefox)
+***Past Contributors:*** Jesse Pollak (Commits to Safari and Privly-Web), Charles Martin (Commits to Firefox), Swetal Patel (Organization)
 
 #### Communication
 
@@ -201,15 +195,3 @@ Privly has several locations for project related communications:
 ### Localization (Translating)
 
 None of the Privly software has reached "string freeze," which is the point in development where we have written all the final english text for the software. The first version of Privly to reach string freeze will likely be [[Burrowing]]. During the development of Burrowing, we can work on a plan for localization, so upon the release of Burrowing, we can start localization.
-
-## <a id="Exemplars"></a>Exemplar Service Providers
-
-Exemplar service providers host data in accordance with the forthcoming [Privly Host Guidelines](https://github.com/privly/privly-organization/wiki/Privly-Host-Guidlines). Since Privly is still pre-release, there are not yet any Exemplar Providers. 
-
-## <a id="Lessons"></a>Lessons for Open Source Kickstarters
-Kickstarting an open source project is not common, so we figured people could learn from our mistakes.
-
-* We tried to "roll our own" community infrastructure via Drupal (meaning we tried to create a "Team Center" for Privly sub-team updates), but we had to abandon the effort. Only mature projects have the strength to ask potential contributors to join new communities. Development community infrastructure provided by GitHub, should stay on GitHub. Build community infrastructure only when you are hurting for it.
-* We did not clearly define the organizations we were proposing to build for Privly. Without a published organizational plan, people will assume their coding contributions will not be protected.
-* If you are proposing a multiyear effort, where functionality will be rolled out in waves, either only tell people about the initial release's functionality, or give yourself a lot of "breathing room." Put delivery dates far in the future, even if part of the product (stickers, shirts, etc) will be done within a few months.  
-* Post regular updates to Kickstarter, so your backers can keep informed about your progress. If you don't talk about your progress, they will assume you are doing nothing.
