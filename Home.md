@@ -18,9 +18,9 @@ The cryptography plugin will expose the operations of [Mozilla's NSS library](ht
 
 ## Extensions
 
-**[Firefox](https://github.com/privly/privly-firefox)**: [[Burrowing]] Alpha.
+**[Chrome](https://github.com/privly/privly-chrome)**: [[Horned]] Alpha.
 
-**[Chrome](https://github.com/privly/privly-chrome)**: [[Burrowing]] Alpha.
+**[Firefox](https://github.com/privly/privly-firefox)**: [[Burrowing]] Alpha.
 
 **[Opera](https://github.com/privly/privly-opera)**: [[Burrowing]] pre-Alpha.
 
@@ -36,13 +36,11 @@ The cryptography plugin will expose the operations of [Mozilla's NSS library](ht
 
 ### Plain Post Injectable Application
 
-[Plain Posts](Posts) are being refactored into a static application so it can be incorporated directly into the extensions. See issues [70](https://github.com/privly/privly-web/issues/70) and [76](https://github.com/privly/privly-web/issues/76) in the [Rails Content Server](https://github.com/privly/privly-web).
-
-The [Plain Post Threat Model](Plain-Posts-Threat-Model) is also under development.
+PlainPosts are currently integrated directly into the rails content server and the Chrome extension. The [Plain Post Threat Model](Plain-Posts-Threat-Model) is also under development.
 
 ### ZeroBin Injectable Application
 
-[[ZeroBins|ZeroBin]] need a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the Plain Post model is completed.
+[[ZeroBins|ZeroBin]] need a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the PlainPost model is completed.
 
 ### Group Encryption Injectable Application
 
