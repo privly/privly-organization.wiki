@@ -12,7 +12,7 @@ PLAN
 
 ## Code ##
 Link to specifications/requirements/blueprints on Ideas  
-Link to code branches on LP  
+Link to code on GitHub  
 
 ## Progress ##  
 Link to project plan / timeline  
