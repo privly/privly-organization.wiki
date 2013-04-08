@@ -8,7 +8,7 @@
 
 **Coding**
 
-It is expected that students will read and follow the developer guidelines [we should link to developer guidelines here] for the project that they are working with.
+It is expected that students will read and follow the [developer guidelines](http://drupal.org/coding-standards) for the project that they are working with.
 
 **Communication**
 
