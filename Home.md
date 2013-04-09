@@ -12,10 +12,6 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 # Development Statuses
 
-## Cryptography Plugin
-
-The cryptography plugin will expose the operations of [Mozilla's NSS library](http://www.mozilla.org/projects/security/pki/nss/) to [permissioned JavaScript](Injectable Applications). The plugin is currently awaiting a complete specification and threat model for an [injectable application](Injectable Applications) using the library, most notably the [[Group Encryption]] application.
-
 ## Extensions
 
 **[Chrome](https://github.com/privly/privly-chrome)**: [[Horned]] Alpha.
@@ -45,3 +41,7 @@ PlainPosts are currently integrated directly into the rails content server and t
 ### Group Encryption Injectable Application
 
 The [[Group Encryption]] specification is under development, but no code has been written.
+
+## Cryptography Plugin
+
+The cryptography plugin will expose the operations of [Mozilla's NSS library](http://www.mozilla.org/projects/security/pki/nss/) to [permissioned JavaScript](Injectable Applications). The plugin is currently awaiting a complete specification and threat model for an [injectable application](Injectable Applications) using the library, most notably the [[Group Encryption]] application.
