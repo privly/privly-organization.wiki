@@ -146,7 +146,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
 **Brief description** | Build the framework upon which we can monitor which test are passing or failing across platforms. A consistent testing framework that integrates tests from the [host page tests][Test], extension tests, and [content server][Web] would greatly speed development by preventing regressions.
 **Skills needed** | Experience integrating repositories and web applications.
-**Blueprints** | Task specific blueprint coming soon.
+**Blueprints** | [Blueprint](https://privlyalpha.org/posts/709?burntAfter=1367971200&privlyBurntAfter=1367971200&privlyInject1=true&privlyInjectableApplication=PlainPost&random_token=39f78130c4#privlyInject1=true&p=p)
 **Other resources** | 
 
 ## Template ##
@@ -190,4 +190,3 @@ Two of the Privly foundations board members will also be available for consultat
 
 [OTR]: http://www.cypherpunks.ca/otr/ "Off-the-Record"
 [PGP]: http://en.wikipedia.org/wiki/Pretty_Good_Privacy "Pretty Good Privacy"
-
