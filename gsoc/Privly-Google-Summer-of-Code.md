@@ -1,4 +1,4 @@
-The Privly Foundation would like to welcome everyone to the Privly Google Summer of Code. We are hopeful to be a mentoring organization in 2013.
+The Privly Foundation would like to welcome everyone to the Privly Google Summer of Code 2013.
 
 ## Information for Students ##
 
