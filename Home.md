@@ -1,5 +1,7 @@
 Welcome to the central Privly Wiki. This wiki is for Privly information of concern to all the Privly repositories.
 
+**For more information on Google Summer of Code, go to the [[GSOC section|Privly-Google-Summer-of-Code]].**
+
 # Sections
 
 For a high-level overview, read the [[System and Organization Overview|Privly-System-and-Organization-Overview]].
