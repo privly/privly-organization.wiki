@@ -35,7 +35,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
 **Resources** | [Sanchit][Sanchit], [Leslie][Leslie], [Carlos][Carlos]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly allows for the distribution of injectable applications, but applications currently require review and explicit packaging by Privly before they can be incorporated into the Privly application stack. This project aims to simplify the application publishing process. An ambitious project would model injectable application distribution on the Greasemonkey extension, but a more reasonable objective for a season's work would be to develop Privly's shared JavaScript libraries so that applications can easily combine different feature sets in applications.  
 **Skills needed** | Work on this project is limited to students with extensive JavaScript experience.  
 **Blueprints** | Task specific blueprint coming soon.
@@ -47,7 +47,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Android][Android] or [iOS][IOS]
 **Mentors** | [Sanchit][Sanchit], [Sean][Sean]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss. [This thread](https://groups.google.com/forum/?fromgroups=#!topic/privly/7sJSG-7RYII) is already discussing it.
 **Brief description** | Privly does not have an official mobile version. Options for this idea are to extend an existing mobile browser, or to build a full Privly mobile application for generating and posting new content to various web communities.
 **Skills needed** | Experience with the relevant mobile platform.
 **Blueprints** | Task specific blueprint coming soon.
@@ -59,7 +59,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Rails Application][Web]
 **Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | The Rails-based web application provides authentication and authorization for any injectable application's content. Current identity systems (you can authorize users on each piece of content based on whether they have these identities) include: Privly verified email, Privly verified domain, and IP address. For this idea you can abstract the "identity provider" approach to make it easier to add additional identity types, like Facebook friend, Diaspora aspect, Google circle, GeoIP location, public/private key, and password. An very strong proposal (although not required) will include a plan for turning the functionality into a Ruby Gem.
 **Skills needed** | Experience with Rails.
 **Blueprints** | Task specific blueprint coming soon.
@@ -71,7 +71,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | [OTR][OTR] is an encrypted chat specification that can be implemented as an [[injectable application|Injectable Applications]] on the Privly stack. In this project you will build a new cross-platform application based on existing JavaScript OTR libraries.
 **Skills needed** | Strong JavaScript experience.
 **Blueprints** | Task specific blueprint coming soon.
@@ -83,7 +83,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Google Chrome][Chrome]
 **Mentors** | [Sean][Sean], [Sanchit][Sanchit]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly currently does not make use of public key cryptography. For this project you will build basic key management functionality for the Chrome extension's compiled PKI library, as well as a very basic [PGP][PGP] [[injectable application|Injectable applications]]. For GSOC this project has a strong emphasis on incremental delivery since implementing all the requirements of PGP (key manager and good private key handling) during a single summer will only be possible if you have significant relevant experience.
 **Skills needed** | Experience with C, JavaScript, and browser extensions.
 **Blueprints** | Task specific blueprint coming soon.
@@ -95,7 +95,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | IRC or another chat service can be implemented as an [[injectable application|injectable applications]] on the Privly stack.
 **Skills needed** | JavaScript experience.
 **Blueprints** | Task specific blueprint coming soon.
@@ -107,7 +107,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Chrome][Chrome] and [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Developing standard applications across browser extensions is generally difficult due to the eccentricities of the extension frameworks. Only people experienced with cross-browser extension development should adopt this project.
 **Skills needed** | Browser extension development experience.
 **Blueprints** | Task specific blueprint coming soon.
@@ -119,7 +119,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | An injectable application may expose a message-based API to the host page it is embedded into. This idea focuses on enabling the host page to appropriately influence the operation of the application.
 **Skills needed** | JavaScript and documentation
 **Blueprints** | Task specific blueprint coming soon.
@@ -131,7 +131,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | Drupal
 **Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Drupal could be extended to act as a content server for advanced Privly injectable applications. The necessary ingredients are: 1. It must host [[injectable applications]] as fallbacks for when the user's browser does not have the extension, and 2. it must support a JSON endpoint for the injectable application's data. A good implementation plan will be incremental. First you should add support for the [[PlainPost|Posts]] app, then the [[ZeroBin]] app.
 **Skills needed** | Drupal module development experience.
 **Blueprints** | Task specific blueprint coming soon.
@@ -143,7 +143,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | [Opera][Opera] or [Safari][Safari]
 **Mentors** | [Sanchit][Sanchit], [Sean][Sean]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | The Opera and the Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Task specific blueprint coming soon. The Opera extension is far more mature than the Safari extension.
@@ -155,7 +155,7 @@ Two of the Privly foundations board members will also be available for consultat
 ----|------|----
 **Platform** | Any
 **Mentors** | [Sean][Sean], [Sanchit][Sanchit]
-**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Build the framework upon which we can monitor which test are passing or failing across platforms. A consistent testing framework that integrates tests from the [host page tests][Test], extension tests, and [content server][Web] would greatly speed development by preventing regressions.
 **Skills needed** | Experience integrating repositories and web applications.
 **Blueprints** | [Blueprint](https://privlyalpha.org/posts/709?burntAfter=1367971200&privlyBurntAfter=1367971200&privlyInject1=true&privlyInjectableApplication=PlainPost&random_token=39f78130c4#privlyInject1=true&p=p)
