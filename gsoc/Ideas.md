@@ -53,6 +53,18 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | 
 
+### Develop Identity and Sharing System ###
+
+ |  | 
+----|------|----
+**Platform** | [Rails Application][Web]
+**Mentors** | [Sean][Sean], [Jen][Jen]
+**Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
+**Brief description** | The Rails-based web application provides authentication and authorization for any injectable application's content. Current identity systems (you can authorize users on each piece of content based on whether they have these identities) include: Privly verified email, Privly verified domain, and IP address. For this idea you can abstract the "identity provider" approach to make it easier to add additional identity types, like Facebook friend, Diaspora aspect, Google circle, GeoIP location, public/private key, and password. An very strong proposal (although not required) will include a plan for turning the functionality into a Ruby Gem.
+**Skills needed** | Experience with Rails.
+**Blueprints** | Task specific blueprint coming soon.
+**Other resources** | Request a developer account on privlyalpha.org to play with the current functionality.
+
 ### Implement an OTR Injectable Application ###
 
  |  | 
@@ -72,7 +84,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Platform** | [Google Chrome][Chrome]
 **Mentors** | [Sean][Sean], [Sanchit][Sanchit]
 **Preferred communication** | Contact smcgregor on [IRC][IRC] to discuss.
-**Brief description** | Privly currently does not make use of public key cryptography. For this project you will build basic key management functionality for the Chrome extension's compiled PKI library, as well as a very basic [PGP][PGP] [[injectable application|Injectable applications]]. For GSOC this project has a strong emphasis on incremental delivery.
+**Brief description** | Privly currently does not make use of public key cryptography. For this project you will build basic key management functionality for the Chrome extension's compiled PKI library, as well as a very basic [PGP][PGP] [[injectable application|Injectable applications]]. For GSOC this project has a strong emphasis on incremental delivery since implementing all the requirements of PGP (key manager and good private key handling) during a single summer will only be possible if you have significant relevant experience.
 **Skills needed** | Experience with C, JavaScript, and browser extensions.
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [Google's Native Client Architecture](https://developers.google.com/native-client/)
