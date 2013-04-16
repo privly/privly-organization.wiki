@@ -4,15 +4,15 @@ The Privly foundation is building a first-of-its-kind [[privacy application stac
 
 Privly's core development areas can be broken into the following broad categories, but many ideas will be at the intersection of two or more of these development areas.
 
-**Infrastructure Developers:** People who work on infrastructure work on critical development needs. These can be wide ranging in nature.
+**Infrastructure Developers:** People who work on infrastructure work on critical development needs. These can be wide ranging in nature. An example includes the ["Build Status System"](#idea11) idea.
 
-**Content Server Developers:** People who work on server side development primarily work on building authorization and authentication mechanisms for content stored on any backend. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced .
+**Content Server Developers:** People who work on server side development primarily work on building authorization and authentication mechanisms for content stored on any backend. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced content server is the [reference implementation content server][Web]. Current ideas include [Developing the Identity and Sharing System](#idea3) and [Building a Drupal Module](#idea9).
 
-**Injectable Application Developers:** An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML.
+**Injectable Application Developers:** An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Write Injectable Application Package Manager](#idea1), [Implement an OTR Injectable Application](#idea4), [Build PGP Injectable Application](#idea5), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8).
 
-**Extension Developers:** Extension developers build Privly's User Interface and [[Communication Channel]] on top of web browsers. Extension developers work primarily in Javascript.
+**Extension Developers:** Extension developers build Privly's User Interface and [[Communication Channel]] on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [Develop Mobile Version of Privly](#idea2), [Build PGP Injectable Application](#idea5), [Build Abstracted Message Library for Browser Extensions](#idea7), and [Add locally served injectable application support to the Opera or Safari Extension](#idea10).
 
-**Encryption Library Developers:** Cryptography library development centers on building an API into the library and ensuring its integrity. Encryption library developers work primarily in C and C++.
+**Encryption Library Developers:** Cryptography library development centers on building an API into the library and ensuring its integrity. Encryption library developers work primarily in C and C++. An example includes [Build a PGP Injectable Application](#idea5)
 
 ## Mentors and Resources ##
 
@@ -28,7 +28,7 @@ Two of the Privly foundations board members will also be available for consultat
 [Leslie Hawthorn][Leslie]  
 [Carlos Jensen][Carlos]  
 
-### Write Injectable Application Package Manager ###
+### Write Injectable Application Package Manager <a id="idea1"></a> ###
 
  |  | 
 ----|------|----
@@ -41,7 +41,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [Greasemonkey](https://github.com/greasemonkey/greasemonkey/)
 
-### Develop Mobile Version of Privly ###
+### Develop Mobile Version of Privly <a id="idea2"></a> ###
 
  |  | 
 ----|------|----
@@ -53,7 +53,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | 
 
-### Develop Identity and Sharing System ###
+### Develop Identity and Sharing System <a id="idea3"></a> ###
 
  |  | 
 ----|------|----
@@ -65,7 +65,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | Request a developer account on privlyalpha.org to play with the current functionality.
 
-### Implement an OTR Injectable Application ###
+### Implement an OTR Injectable Application <a id="idea4"></a> ###
 
  |  | 
 ----|------|----
@@ -77,7 +77,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [CryptoCat](https://github.com/cryptocat/cryptocat)
 
-### Build PGP Injectable Application ###
+### Build PGP Injectable Application <a id="idea5"></a> ###
 
  |  | 
 ----|------|----
@@ -89,7 +89,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [Google's Native Client Architecture](https://developers.google.com/native-client/)
 
-### Implement a Chat Injectable Application ###
+### Implement a Chat Injectable Application <a id="idea6"></a> ###
 
  |  | 
 ----|------|----
@@ -101,7 +101,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | [qwebirc](http://webchat.freenode.net/)
 
-### Build Abstracted Message Library for Browser Extensions ###
+### Build Abstracted Message Library for Browser Extensions <a id="idea7"></a> ###
 
  |  | 
 ----|------|----
@@ -113,7 +113,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | 
 
-### Develop Injectable App API for Host Pages (formatting, content length, etc) ###
+### Develop Injectable App API for Host Pages (formatting, content length, etc) <a id="idea8"></a> ###
 
  |  | 
 ----|------|----
@@ -125,7 +125,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** |
 
-### Build Drupal Module ###
+### Build Drupal Module <a id="idea9"></a> ###
 
  |  | 
 ----|------|----
@@ -137,7 +137,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | todo
 
-### Add locally served injectable application support to the Opera or Safari Extension ###
+### Add locally served injectable application support to the Opera or Safari Extension <a id="idea10"></a> ###
 
  |  | 
 ----|------|----
@@ -149,7 +149,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Blueprints** | Task specific blueprint coming soon. The Opera extension is far more mature than the Safari extension.
 **Other resources** |
 
-### "Build Status System" ###
+### "Build Status System" <a id="idea11"></a> ###
 
  |  | 
 ----|------|----
