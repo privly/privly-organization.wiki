@@ -62,7 +62,7 @@ Two of the Privly foundations board members will also be available for consultat
 **Preferred communication** | Email the [development mailing list][DevList] discuss. You can reply to [this thread](https://groups.google.com/forum/?fromgroups=#!topic/privly/p9v0wCmHcVU)
 **Brief description** | The Rails-based web application provides authentication and authorization for any injectable application's content. Current identity systems (you can authorize users on each piece of content based on whether they have these identities) include: Privly verified email, Privly verified domain, and IP address. For this idea you can abstract the "identity provider" approach to make it easier to add additional identity types, like Facebook friend, Diaspora aspect, Google circle, GeoIP location, public/private key, and password. An very strong proposal (although not required) will include a plan for turning the functionality into a Ruby Gem.
 **Skills needed** | Experience with Rails.
-**Blueprints** | Task specific blueprint coming soon.
+**Blueprints** | [More in depth description](https://privlyalpha.org/posts/774?burntAfter=1369094400&privlyBurntAfter=1369094400&privlyInject1=true&privlyInjectableApplication=PlainPost&random_token=ef06d4b77b#privlyInject1=true&p=p)
 **Other resources** | Request a developer account on privlyalpha.org to play with the current functionality.
 
 ### Implement an OTR Injectable Application <a id="idea4"></a> ###
