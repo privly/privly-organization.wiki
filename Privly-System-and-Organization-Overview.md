@@ -41,9 +41,11 @@ An internationally known community manager, speaker and author, [Leslie Hawthorn
 
 ### Technical Vision
 
-Privly's mission is to build protocols for the secure sharing of data via any site on the web. Privly's core protocol provides for the injection of protected content into any web page without giving that page access to the content.
+Every website has its own navigation structure, layout, and audience, but when you strip away these unique attributes of websites, you are left with data-- chats, emails, photos-- that can be treated uniformly across all websites. Operations on these data like encryption and signing, can be performed with indifference to their context and their contents.
 
-The greatest challenge of the system is properly integrating with any site on the web. Such a broad application area requires an experimental approach to the specification. To that end, we are developing Privly functionality incrementally on a Google Chrome extension, before pushing it to official Privly implementations on other platforms.
+Privly uses data indifference to create the notion of ``Injectable Applications,'' which are full web applications that are injected into the context of other web application. Since these applications are scoped to data and not layout, their properties are simplified and usable across the web.
+
+Privly works within browser extensions by scanning web pages for specially formatted hyperlinks. When the extension detects the hyperlink, it ``injects'' the link into an iframe that is served locally from the browser extension. Since the injected application is a full web application, the app could potentially support any web-implementable feature, including APIs between the host page and the injected application.
 
 The core concepts of Privly can be broken into two components:
 
