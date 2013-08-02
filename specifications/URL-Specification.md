@@ -1,12 +1,11 @@
 Status: **testing**  
 
-Working Draft for Version 2, "[[Horned Owl|Horned]]," URL format.
+Working Draft for Version 4, "[[Horned Owl|Horned]]," URL format.
 
 ### Revision History
 
-This draft is currently being implemented in the Google Chrome Extension and it uses more advanced system concepts such as message passing between different layers of the [[system hierarchy]]. The old specification is now considered deprecated, but this specification is a superset of the old specification, so everything should continue working.
-
-* Working Draft for Version 4, "[[Horned Owl|Horned]]," URL format: Introduces Injectable Application Selection
+* Working Draft for Version 4.1, "[[Horned Owl|Horned]]," Removes passive mode and passive messages
+* Working Draft for Version 4, "[[Horned Owl|Horned]]," Introduces Injectable Application Selection
 * Working Draft for Version 1, "[[Barn Owl|Barn]]," URL format: Basic URL format
 
 ***
@@ -31,10 +30,7 @@ The content script parameters give additional instructions to the content script
 
 * `privlyInject1` (Required): Indicates the link is capable of being injected.
 * `privlyBurntAfter`: specifies a time in seconds in the Unix epoch until the content is likely destroyed on the remote server. Destruction of the content should result in a change of message, but not a request to the remote server for the content
-* `privlyBurntMessage`: Display this message if the content was burnt, as ndicated by the burnAfter parameter.
-* `privlyPassiveMessage`: Display this message when the extension is in passive mode.
-* `privlyPassive`: Forces the link into passive mode 
-* `privlyExclude`: Force the link to not be replaced or put into passive mode
+* `privlyExclude`: Force the link to not be injected
 
 ### Extension Parameters
 

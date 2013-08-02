@@ -1,5 +1,13 @@
-Status: ***Implementing:***  
-This specification is implemented in the Chrome and Firefox extensions.
+Status: ***Deprecated:***  
+This specification is being removed from the browser extensions.
+
+Links are injected if they contain `privlyInject1` somewhere in the href and the server is on the whitelist. Otherwise, the link is not injected. The host page can also prevent a link from being injected by turning off injection on an anchor with `data-privly-exclude=true` as an attribute, or globally by setting the same attribute on the body tag.
+
+Prior versions allowed for links to give messages that are displayed, but don't require a full [[Injectable Application|Injectable Applications]]. This functionality increased cognitive load for the users, so it is being removed.
+
+Future versions will support more robust directives on injectable regions.
+
+# Deprecated #
 
 Definitions:
 
