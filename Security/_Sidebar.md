@@ -11,3 +11,6 @@
 ### [[Developer Guides|Developer-Guides]]
 
 ### [[Security]]
+
+### [[Google Summer of Code|Privly-Google-Summer-of-Code]]
+

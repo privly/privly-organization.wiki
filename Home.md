@@ -1,7 +1,5 @@
 Welcome to the central Privly Wiki. This wiki is for Privly information of concern to all the Privly repositories.
 
-**For more information on Google Summer of Code, go to the [[GSOC section|Privly-Google-Summer-of-Code]].**
-
 # Sections
 
 For a high-level overview, read the [[System and Organization Overview|Privly-System-and-Organization-Overview]].
@@ -11,6 +9,7 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 * [[Information on Versioning and Priorities|Version-List]]
 * [[Information on Injectable Applications|Injectable-Applications]]
 * [[System Security Documentation|Security]]
+* [[Google Summer of Code|Privly-Google-Summer-of-Code]]
 
 # Development Statuses
 
@@ -24,7 +23,13 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 **[Safari](https://github.com/privly/privly-safari)**: [[Caged]] pre-Alpha with no maintainers.
 
-**[Internet Explorer](https://github.com/privly/privly-ie)**: The repository has no current maintainers.
+**[Internet Explorer](https://github.com/privly/privly-ie)**: The repository has no developers.
+
+## Mobile Apps
+
+**[iOS](https://github.com/privly/privly-ios)**: Under development as part of [[Google Summer of Code|Privly-Google-Summer-of-Code]].
+
+**[Android](https://github.com/privly/privly-android):** Under development as part of [[Google Summer of Code|Privly-Google-Summer-of-Code]].
 
 ## Content Servers
 
@@ -32,18 +37,14 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 ## Injectable Applications
 
-### Plain Post Injectable Application
+**PlainPosts** are currently integrated directly into the rails content server and the Chrome extension. The [Plain Post Threat Model](Plain-Posts-Threat-Model) is also under development.
 
-PlainPosts are currently integrated directly into the rails content server and the Chrome extension. The [Plain Post Threat Model](Plain-Posts-Threat-Model) is also under development.
+**[[ZeroBins|ZeroBin]]** needs a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the PlainPost model is completed.
 
-### ZeroBin Injectable Application
+A **[[PGP]]** application is being developed by a [contributor](https://github.com/mohit-gahlot/privly-applications).
 
-[[ZeroBins|ZeroBin]] need a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the PlainPost model is completed.
-
-### Group Encryption Injectable Application
-
-The [[Group Encryption]] specification is under development, but no code has been written.
+The **[[Group Encryption]]** specification is under development, but no code has been written.
 
 ## Cryptography Plugin
 
-The cryptography plugin will expose the operations of [Mozilla's NSS library](http://www.mozilla.org/projects/security/pki/nss/) to [permissioned JavaScript](Injectable Applications). The plugin is currently awaiting a complete specification and threat model for an [injectable application](Injectable Applications) using the library, most notably the [[Group Encryption]] application.
+Different platforms do not have cryptographically strong random number generation. On these platforms, a cryptography plugin is added to layer stronger security on top of the JavaScript environment.

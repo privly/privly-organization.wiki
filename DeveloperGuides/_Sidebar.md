@@ -12,3 +12,5 @@
 ### [[Injectable Applications|Injectable-Applications]]
 
 ### [[Security]]
+
+### [[Google Summer of Code|Privly-Google-Summer-of-Code]]
