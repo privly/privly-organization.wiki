@@ -2,7 +2,7 @@
 
 ## Summary
 
-The Alpha version of Privly 0.1.0 "[[Burrowing]]" was released on September 22nd. The current functionality includes:
+The Alpha version of Privly 0.1.0 "[[Burrowing]]" was released on September 22nd 2012. The current functionality includes:
 
 * The ability to encrypt the content so that decryption [requires access to the link](ZeroBin) shared on the web. The decryption key is never shared with the host server.
 * The ability to share content with specific emails, domains, and IP addresses
@@ -29,5 +29,3 @@ Anyone can download and host a Privly content server, but until we release [[Mas
 * localhost:3000
 
 Developers can add additional domains to their whitelist by following [this guide](Manually-Adding-Domains-to-the-Whitelist).
-
-The next phase of Privly development is to develop the compiled encryption library API for [[Injectable Applications]]. When the API is rolled out and tested, Privly will be released in Beta.
