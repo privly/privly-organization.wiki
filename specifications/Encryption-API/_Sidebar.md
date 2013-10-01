@@ -1,4 +1,5 @@
 ### [[Specifications|Specifications]]
+* [[Testing]]
 * [[Encryption API|Encryption-API]]
  * [[Compiled library API|Compiled-Library-API]]
  * [[Extension API|Injectable-Application-and-Extension-API]]
