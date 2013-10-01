@@ -41,7 +41,7 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 **[[ZeroBins|ZeroBin]]** needs a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the PlainPost model is completed.
 
-A **[[PGP]]** application is being developed by a [contributor](https://github.com/mohit-gahlot/privly-applications).
+Contributors are currently working on **[[OTR]]** and **[[PGP]]** applications, but these tasks are quite large and need more developers.
 
 The **[[Group Encryption]]** specification is under development, but no code has been written.
 
