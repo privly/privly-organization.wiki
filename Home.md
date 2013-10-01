@@ -19,7 +19,7 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 **[Firefox](https://github.com/privly/privly-firefox)**: [[Burrowing]] Alpha.
 
-**[Opera](https://github.com/privly/privly-opera)**: [[Burrowing]] pre-Alpha.
+**[Opera](https://github.com/privly/privly-opera)**: [[Burrowing]] pre-Alpha. This extension deprecated following Opera's adopting of WebKit. The [Opera branch](https://github.com/privly/privly-chrome/tree/opera) of the [privly-chrome repository](https://github.com/privly/privly-chrome) is currently being debugged for publishing on newer versions of Opera.
 
 **[Safari](https://github.com/privly/privly-safari)**: [[Caged]] pre-Alpha with no maintainers.
 
