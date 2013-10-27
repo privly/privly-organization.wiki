@@ -1,3 +1,5 @@
+Note: The version targets are currently out of date and will be updated in the coming month.
+
 Depending on developer and user preferences, the versions and functionality may shift in order. Please note that these versions not set in stone. Contributors are encouraged to experiment and discuss changes to this plan and the underlying specifications.
 
 Functionality is grouped into these versions so we can mark major milestones and track functionality across many different platforms. Each version links to common specifications which will carry across all the versions. If you are developing Privly software, the version pathway we have outlined here is a reasonable path to take at all times because they will maintain compliance with the developing standard. 
