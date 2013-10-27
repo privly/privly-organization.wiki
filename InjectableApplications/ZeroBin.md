@@ -4,8 +4,6 @@ ZeroBin encrypts the content in the browser using Javascript before sending it t
 
 We modified the ZeroBin application to work with the Privly [[URL Specification|URL-Specification]]. It now places the ciphertext URL onto the anchor with the decryption key. This change removed ZeroBin's dependence on server rendering.
 
-Once we finish refining the implementation via the [Privly-Web](https://github.com/privly/privly-web) content server, we will start packaging the application directly into the extensions.
-
 For more information, read [the original documentation of ZeroBin](http://sebsauvage.net/wiki/doku.php?id=php:zerobin)
 
 ***
