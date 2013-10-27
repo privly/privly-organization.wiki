@@ -6,10 +6,7 @@ We modified the ZeroBin application to work with the Privly [[URL Specification|
 
 Once we finish refining the implementation via the [Privly-Web](https://github.com/privly/privly-web) content server, we will start packaging the application directly into the extensions.
 
-For More Information:
-
-* [The Privly Fork of ZeroBin](https://github.com/privly/ZeroBin)
-* [The Original Documentation of ZeroBin](http://sebsauvage.net/wiki/doku.php?id=php:zerobin)
+For more information, read [the original documentation of ZeroBin](http://sebsauvage.net/wiki/doku.php?id=php:zerobin)
 
 ***
 
