@@ -1,4 +1,4 @@
-Note: The version targets are currently out of date and will be updated in the coming month.
+**Note:** The version targets are currently out of date and will be updated in the coming month.
 
 Depending on developer and user preferences, the versions and functionality may shift in order. Please note that these versions not set in stone. Contributors are encouraged to experiment and discuss changes to this plan and the underlying specifications.
 
