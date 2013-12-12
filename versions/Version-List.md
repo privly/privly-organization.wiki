@@ -16,11 +16,11 @@ Platforms only requiring a security audit:
 * Chrome
 * Opera
 
-Platforms requiring completion of (1) and (2):
+Platforms requiring completion of (2) and (3):
 
 * Firefox
 * Android
 * iOS
 
-All other platforms are at an early stage.
+All other platforms are not yet sophisticated enough.
 
