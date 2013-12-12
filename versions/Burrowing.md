@@ -1,3 +1,8 @@
+
+# Deprecated
+
+See [Version List](Version-List)
+
 "Burrow" focuses on the development of the [content server](https://github.com/privly/privly-web). Upon release, Burrow will allow permanent storage of content and provide paid hosting. Temporary posts, like those found in [[Caged]] and [[Barn]] will likely still be free.
 
 Philosophically, the content server has three purposes:

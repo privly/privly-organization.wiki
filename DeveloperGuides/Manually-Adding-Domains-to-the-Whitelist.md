@@ -6,7 +6,7 @@ Open the options window of the extension, and add CSV entries according to the d
 
 ## Firefox
 
-If you want to play with your own content server before we finish [[Masked]], this is the guide for you. Each of the extensions comes with a content script called privly.js. This Javascript file contains a regular expression: 
+If you want to play with your own content server to a platform before it has a UI to do so, this is the guide for you. Each of the extensions comes with a content script called privly.js. This Javascript file contains a regular expression: 
 
     privlyReferencesRegex: new RegExp(
       "\^(https?:\\/\\/){0,1}(" + //protocol

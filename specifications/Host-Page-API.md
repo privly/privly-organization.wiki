@@ -1,6 +1,6 @@
 Status: **testing**  
 
-Working Draft for Version 3, "[[Horned Owl|Horned]]," Host .
+Working Draft for Version 3, Host Page API.
 
 This specification details ways the host page can influence how the Privly extension parses the page. Future versions will provide for more robust host-page integration by adding APIs to individual [[injectable applications]].
 

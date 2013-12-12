@@ -1,29 +1,26 @@
-**Note:** The version targets are currently out of date and will be updated in the coming month.
+The development focus is to push towards a 1.0 Release across all browsers.
+This requires more development on some platforms, while others only require
+an outside audit of the security of the platform. This release target is
+independent of releasing individual Privly applications, which are released 
+across all platforms simultaneously. Since the platform is backend-agnostic,
+the release target also assumes no functionality implemented server-side.
 
-Depending on developer and user preferences, the versions and functionality may shift in order. Please note that these versions not set in stone. Contributors are encouraged to experiment and discuss changes to this plan and the underlying specifications.
+Minimum requirements include:
 
-Functionality is grouped into these versions so we can mark major milestones and track functionality across many different platforms. Each version links to common specifications which will carry across all the versions. If you are developing Privly software, the version pathway we have outlined here is a reasonable path to take at all times because they will maintain compliance with the developing standard. 
+* (1) Compatibility with the privly-applications bundle as served from the local extension.
+* (2) The ability to assign the users chosen content servers.
+* (3) The ability to whitelist domains for network requests.
 
-The current status of implementation for the relevant functionality is found [here](https://docs.google.com/a/seanbmcgregor.com/spreadsheet/ccc?key=0AvBKqKFYNf7mdHJONzRJX3Y5ajRuWEN4NU5sRHUxZUE#gid=0).
+Platforms only requiring a security audit:
 
-We are going with an Owl theme for the first 10 release names. 
+* Chrome
+* Opera
 
-* **Version 0** - [Caged Owl](Caged) - The functionality outlined in "Caged" is the bare minimum required to begin integration testing with the internet.
-* **Version 1** - [Barn Owl](Barn) - “Barn” provides basic encryption functionality on the client, as well as several user interface enhancements to make secure posting easier.
-* **Version 2** - [Burrowing Owl](Burrowing) - "Burrow" focuses on bringing the content server up to production quality.
-* **Version 3** - [Eagle Owl](Eagle) - "Eagle" marks the integration of a compiled encryption library.
-* **Version 4** - [Horned Owl](Horned) - “Horn” will focus on active applications running on the browser.
-* **Version 5** - [Masked Owl](Masked) - “Mask” will focus on enabling people to control which domains they trust to run in active mode.
-* **Version 6** - [Pygmy Owl](Pygmy) - “Pygmy” marks the return of developing the encryption capabilities of the extension, including the identity system.
-* **Version 7** - [Screech Owl](Screech) - “Screech” is primarily aimed at making content look good wherever it is displayed.
-* **Version 8** - [Snowy Owl](Snowy) - “Snowy” will focus on making the network more robust to shutdown.
-* **Version 9** - [Spotted Owl](Spotted) - “Spotted” will begin support for encrypted non-text content.
-* **Version 10** - [Tawny Owl](Tawny) - “Tawny” aims to enrich web applications with sandboxed personal information.
+Platforms requiring completion of (1) and (2):
 
-## Extension Statuses ##
+* Firefox
+* Android
+* iOS
 
-[Google Chrome](https://github.com/privly/privly-chrome) - [Horned Owl](Horned) is currently under development.  
-[Mozilla Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) was released in closed Alpha.  
-[Opera](https://github.com/privly/privly-opera) - [Horned Owl](Horned) is currently under development.   
+All other platforms are at an early stage.
 
-For more repositories, see the [repository list](https://github.com/privly).

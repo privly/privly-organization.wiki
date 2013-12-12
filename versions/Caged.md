@@ -1,3 +1,7 @@
+# Deprecated
+
+See [Version List](Version-List)
+
 The functionality outlined in "Caged" is the bare minimum required to begin integration testing with the internet. Caged will find Privly-type links on any web page, and replace them with the referenced, clear-text content. The lack of content encryption means Caged will never be "released," but it is enough to start testing Privly integration across the internet. Caged Functionality includes:
 
 * [[Read Unencrypted Content|posts]]: Pulling remote content into the current page is the core functionality of Privly. The format for unencrypted links needs to be finalized.

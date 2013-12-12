@@ -15,13 +15,13 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 ## Extensions
 
-**[Chrome](https://github.com/privly/privly-chrome)**: [[Horned]] Alpha.
+**[Chrome](https://github.com/privly/privly-chrome)**: 0.3 Alpha.
 
-**[Firefox](https://github.com/privly/privly-firefox)**: [[Burrowing]] Alpha.
+**[Firefox](https://github.com/privly/privly-firefox)**: 0.2 Alpha.
 
-**Opera**: [[Horned]] Alpha. The [Opera branch](https://github.com/privly/privly-chrome/tree/opera) of the [privly-chrome repository](https://github.com/privly/privly-chrome) has the Opera version of the extension.
+**Opera**: The [Opera branch](https://github.com/privly/privly-chrome/tree/opera) of the [privly-chrome repository](https://github.com/privly/privly-chrome) has the Opera version of the extension.
 
-**[Safari](https://github.com/privly/privly-safari)**: [[Caged]] pre-Alpha with no maintainers.
+**[Safari](https://github.com/privly/privly-safari)**: pre-Alpha with no maintainers.
 
 **[Internet Explorer](https://github.com/privly/privly-ie)**: The repository has no developers.
 
@@ -33,7 +33,7 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 ## Content Servers
 
-**[Ruby on Rails](https://github.com/privly/privly-web)**: [[Burrowing]] Alpha.
+**[Ruby on Rails](https://github.com/privly/privly-web)**: 0.3 Alpha.
 
 ## Injectable Applications
 
@@ -45,6 +45,3 @@ Contributors are currently working on **[[OTR]]** and **[[PGP]]** applications, 
 
 The **[[Group Encryption]]** specification is under development, but no code has been written.
 
-## Cryptography Plugin
-
-Different platforms do not have cryptographically strong random number generation. On these platforms, a cryptography plugin is added to layer stronger security on top of the JavaScript environment.

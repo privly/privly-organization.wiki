@@ -71,63 +71,20 @@ Several Privly packages are in Alpha. The Chrome version is the most functional 
 * **Message Interface to Compiled Code:** See the nacl branch of the repository.
 * **Testing Library:** The Jasmine testing library is integrated with the extension.
 
-### Technical Timeline
-
-We have a considerable amount of development remaining on several platforms. In order to test and release each feature in a timely manner, we have broken up the system into manageable pieces. Since Privly is a concept which has never been widely tested, we expect the staged rollout of Privly will be instructive for setting future priorities.
-
-We are using Owl Names for the first 10 versions of Privly. The first three versions of Privly are currently under development. Each extension can reach a release at different times, however, we will not begin development of [Eagle](Eagle) until all the extensions reach [Burrow](Burrowing). 
-
-**Version 0** - [Caged Owl](Caged)  
-Makes it easier for users to do integration testing
-
-**Version 1** - [Barn Owl](Barn)  
-Provides basic security through encrypted content based on the hyperlink
-
-**Version 2** - [Burrowing Owl](Burrowing)  
-Adds functionality to the reference implementation content server
-
-**Version 3** - [Eagle Owl](Eagle)  
-Integrates the compiled encryption library
-
-**Version 4** - [Horned Owl](Horned)  
-Focuses on [injectable application](Injectable-Applications) development
-
-**Version 5** - [Masked Owl](Masked)  
-Develops functionality for users to manage who they trust
-
-**Version 6** - [Pygmy Owl](Pygmy)  
-Focuses on developing more advanced uses of the compiled encryption library
-
-**Version 7** - [Screech Owl](Screech)  
-Makes Privly content look like the page surrounding it
-
-**Version 8** - [Snowy Owl](Snowy)  
-Adds technologies to distribute hosting
-
-**Version 9** - [Spotted Owl](Spotted)  
-Supports encrypted non-text content
-
-**Version 10** - [Tawny Owl](Tawny)  
-Adds an encrypted semantic datastore for users to grant and manage access on trusted websites
-
 **Version Status**
 
-* [Reference Implementation Content Server](https://github.com/privly/privly-web) - [Burrowing Owl](Burrowing) In Development - Alpha Released September
-* [Chrome](https://github.com/privly/privly-chrome) - Developing [[Horn]] - [Eagle Owl](Eagle) Alpha Released in April
-* [Firefox](https://github.com/privly/privly-firefox) - [Burrowing Owl](Burrowing) in Development - Alpha Released September
-* [Opera](https://github.com/privly/privly-opera) - Developing [Caged](Caged), [Barn](Barn), and [Burrowing](Burrowing) - No Release Target Yet
-* [Safari](https://github.com/privly/privly-safari) - Development stalled at [Caged](Caged) (no maintainer)
+* [Privly Applications](https://github.com/privly/privly-applications) - In development
+* [Chrome and Opera](https://github.com/privly/privly-chrome) - In development
+* [Firefox](https://github.com/privly/privly-firefox) - In development
+* [Safari](https://github.com/privly/privly-safari) - Development stalled (no maintainer)
 * [Internet Explorer](https://github.com/privly/privly-ie) - Not under development (no maintainer)
+* [Reference Implementation Content Server](https://github.com/privly/privly-web) - Not currently a focus of development since the Privly Applications repository houses most of the functionality client-side.
 
-The completed functionality for each platform will be maintained on [this spreadsheet](https://docs.google.com/a/seanbmcgregor.com/spreadsheet/ccc?key=0AvBKqKFYNf7mdHJONzRJX3Y5ajRuWEN4NU5sRHUxZUE#gid=0).
-
-Each Privly version will be released "when it's ready." The functionality associated with [[Caged]], [[Barn]], and [[Burrowing]] were released in Alpha for Firefox and Chrome in September. The first three versions will not be released in Beta. The first version eligible for Beta release will be [[Horned Owl|Horned]].
+Each Privly version will be released "when it's ready."
 
 ### Openness of the Protocol
 
-Privly already works with any content server's domain, however, if the domain is not trusted by the extension, it is not automatically injected into the page (it will inject after you click the link). All users will have full control of their list of trusted domains (see: [[Masked]]).
-
-Another concern with openness and security is which web applications will have full API access to user's cryptography keys. Starting with a [few basic applications](Injectable-Applications), Privly will accept applications to run directly from the extension. These reviewed applications will never execute remote code, and thus verifiably be worthy of access to the cryptography library.
+Privly already works with any content server's domain, however, if the domain is not trusted by the extension, it is not automatically injected into the page (it will inject after you click the link). All users will have full control of their list of trusted domains.
 
 ### Documentation
 
@@ -142,6 +99,8 @@ Privly has documentation in three different locations (we know, that's a lot, he
 1. [Github Wiki](https://github.com/privly/privly-organization/wiki)- The wiki permits anyone to contribute and improve content. Since anyone can change the wiki, you should regard its content with a higher level of skepticism than [www.privly.org](http://www.privly.org). The wiki contains:
  * Developer Information
  * Working Draft Specifications
+
+1. In application-specific repositories.
 
 ### Testing
 
@@ -165,13 +124,7 @@ At the start of August we rolled out the first round of testing for anyone joini
 
 Most new open source projects benefit from the experience of developers who worked on similar projects. While many projects cover components of Privly, few have approached Privly's use case. The absence of widely accepted and developed Privly-type systems means Privly needs significant concept communication before people can effectively contribute to the project. Privly is a relatively small development community, but the potential payoff of attracting new developers necessitates a greater focus on communication than development.
 
-The current Privly development community (people who have contributed code, graphics, organization, or system administration) are:
-
-***Maintainers:*** Sean McGregor (Firefox, Chrome, Content Server), Jen Davidson (Privly.org), Balaji Athreya (Firefox), Sanchit Karve (Opera), Jesse Hostetler (library)
-
-***Contributors:*** Hanno Wagner (System Administration), Tyler Dugoni (Graphics), Jared Howe (User Docs), Jesse Markowitz (Privly.org)
-
-***Past Contributors:*** Jesse Pollak (Commits to Safari and Privly-Web), Charles Martin (Commits to Firefox), Swetal Patel (Organization)
+The current Privly development community (people who have contributed code, graphics, organization, or system administration) are found on the [priv.ly website](https://priv.ly/pages/about.html)
 
 #### Communication
 
@@ -196,4 +149,5 @@ Privly has several locations for project related communications:
 
 ### Localization (Translating)
 
-None of the Privly software has reached "string freeze," which is the point in development where we have written all the final english text for the software. The first version of Privly to reach string freeze will likely be [[Burrowing]]. During the development of Burrowing, we can work on a plan for localization, so upon the release of Burrowing, we can start localization.
+None of the Privly software has reached "string freeze," which is the point in development where we have written all the final english text for the software. The first version of Privly to reach string freeze will likely be after version 1.0 is released.
+

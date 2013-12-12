@@ -1,7 +1,4 @@
 Status: **developing**  
-There is currently only a single hard-coded full-trust white list. We are adding support for the "some trust" list now.
-
-Whitelisting in Privly assigns a trust level to [[Privly-type links|URL-Specification]]. Given that user concern for tracking is dependent on the host site (users tracking users on Facebook is worse than on nytimes.com), how Privly runs will be dependent on both the Privly link's host, and the host site's domain.
 
 ## Trust Levels (For Privly-Type Content Hosts)
 
@@ -29,15 +26,13 @@ Untrusted domains are any domain not explicitly marked for "Some Trust" or "Full
 
 Every host site will be configurable according to these settings:
 
-1. Inject Full Trust links only, all others are placed into passive mode
-1. Inject Full Trust and Some Trust links, all others are placed in passive mode
-1. Inject none, put all links in [[Passive Mode|Link-Operation-Modes]]
+1. Inject Full Trust links only.
+1. Inject Full Trust and Some Trust links.
 1. Deactivate Privly
 
-Sites will all default to setting (2). Settings will be stored in the host site's cookie store, which will prevent the extension from storing a browsing history.
+Sites will all default to setting (2).
 
-The operation mode toggle button will switch between modes (2) and (4), and changes to this mode will be remembered in the cookie store. 
-
-Users will be able to manage their whitelists beginning in [[Masked Owl|Masked]]. 
+The operation mode toggle button will switch between modes (2) and (3), and changes to this mode will be remembered in the cookie store. 
 
 See Also: [Why the Privly Server?](http://www.privly.org/content/why-privly-server) and [[Link Operation Modes]]
+

@@ -1,12 +1,12 @@
 Status: **testing**  
 
-Working Draft for Version 4, "[[Horned Owl|Horned]]," URL format.
+Working Draft for Version 4 of URL format.
 
 ### Revision History
 
-* Working Draft for Version 4.1, "[[Horned Owl|Horned]]," Removes passive mode and passive messages
-* Working Draft for Version 4, "[[Horned Owl|Horned]]," Introduces Injectable Application Selection
-* Working Draft for Version 1, "[[Barn Owl|Barn]]," URL format: Basic URL format
+* Working Draft for Version 4.1, Removes passive mode and passive messages
+* Working Draft for Version 4, Introduces Injectable Application Selection
+* Working Draft for Version 1, URL format: Basic URL format
 
 ***
 
@@ -20,7 +20,7 @@ Developers can currently [[modify their whitelist|Manually-Adding-Domains-to-the
 
 ## Parameters
 
-The URL format for [[Horned]] places parameter strings in the URL anchor as well as the parameter string. Parameters in the anchor text are never sent to the remote server, whereas server parameters are. In cases where the parameter is specified in both the parameter string and the anchor text, the anchor parameter is ignored.
+This URL format places parameter strings in the URL anchor as well as the parameter string. Parameters in the anchor text are never sent to the remote server, whereas server parameters are. In cases where the parameter is specified in both the parameter string and the anchor text, the anchor parameter is ignored.
 
 There are three types of parameters, outlined below.
 
