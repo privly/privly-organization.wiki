@@ -22,5 +22,4 @@ Platforms requiring completion of (2) and (3):
 * Android
 * iOS
 
-All other platforms are not yet sophisticated enough.
-
+All other platforms are not near completion.
