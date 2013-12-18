@@ -18,7 +18,7 @@ Platforms only requiring a security audit:
 
 Platforms requiring completion of (2) and (3):
 
-* Firefox
+* Firefox (this functionality will be merged from a fork shortly)
 * Android
 * iOS
 
