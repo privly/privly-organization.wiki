@@ -1,6 +1,6 @@
 # Overview #
 
-(NOTE: this is a work in progress for a 2014 application. 2013's "ideas" can be found [here](Ideas 2013))
+(NOTE: this is a work in progress for a 2014 application. 2013's "ideas" can be found [here](Ideas-2013))
 
 The Privly foundation is building a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. For a demonstration of the stack's capabilities, try out the [Google Chrome Extension](https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol) or [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/privly/).
 
