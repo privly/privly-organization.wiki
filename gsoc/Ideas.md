@@ -147,7 +147,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 [Leslie]: http://hawthornlandings.org/about-2/ "Leslie Hawthorn"
 [Carlos]: http://eecs.oregonstate.edu/people/jensen "Carlos Jensen"
 [Hery]: https://github.com/hery "Hery Ratsimihah"
-[Shivam]: https://github.com/vshivam "Shivam Verma"
+[Shivam]: http://www.linkedin.com/in/shivamverma "Shivam Verma"
 
 [Chrome]: https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol "Chrome Extension Download"
 [Android]: https://github.com/privly/privly-android "Android Repository"
