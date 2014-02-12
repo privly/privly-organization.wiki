@@ -114,7 +114,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Brief description** | Drupal could be extended to act as a content server for advanced Privly injectable applications. The necessary ingredients are: 1. It must host [[injectable applications]] as fallbacks for when the user's browser does not have the extension, and 2. it must support a JSON endpoint for the injectable application's data. A good implementation plan will be incremental. First you should add support for the [[PlainPost|Posts]] app, then the [[ZeroBin]] app.
 **Skills needed** | Drupal module development experience.
 **Blueprints** | Task specific blueprint coming soon.
-**Other resources** | todo
+**Other resources** | 
 
 ### Add locally served injectable application support to the Safari Extension <a id="idea10"></a> ###
 
