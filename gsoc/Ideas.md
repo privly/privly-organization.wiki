@@ -1,18 +1,20 @@
 # Overview #
 
-(NOTE: this is a work in progress for a 2014 application. 2013's "ideas" can be found [here](Ideas-2013))
+The Privly Foundation is building a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. If you are new to the Privly Project, you should first watch the [non-technical overview video](https://vimeo.com/83073455) and the [technical overview video](https://vimeo.com/83258935).
 
-The Privly foundation is building a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. For a demonstration of the stack's capabilities, try out the [Google Chrome Extension](https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol) or [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/privly/).
+For a first-person demonstration of the stack's capabilities, try out the [Google Chrome Extension](https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol) or [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/privly/).
+
+Prospective students should note that successful GSoC applications are built on understanding the architecture and context of the system-- the best projects can be ones that the current community hasn't yet thought about. So don't be afraid to propose your own!
 
 Privly's core development areas can be broken into the following broad categories, but many ideas will be at the intersection of two or more of these development areas.
 
 **Infrastructure Developers:** People who work on infrastructure work on critical development needs. These can be wide ranging in nature. An example includes the ["Continuous Integration"](#idea11) idea.
 
-**Injectable Application Developers:** An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an OTR Injectable Application](#idea4), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8).
+**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an OTR Injectable Application](#idea4), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
 
 **Extension Developers:** Extension developers build Privly's User Interface and [[Communication Channel]] on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [Develop Mobile Version of Privly](#idea2), [Build Abstracted Message Library for Browser Extensions](#idea7), and [Add locally served injectable application support to the Safari Extension](#idea10).
 
-**Content Server Developers:** People who work on server side development primarily work on making it easier for any server technology to host for Injectable Applications. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced content server is the [reference implementation content server][Web]. An example idea is [Building a Drupal Module](#idea9).
+**Content Server Developers:** People who work on server side development primarily work on making it easier for any server technology to host for Injectable Applications. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced content server is the [reference implementation content server][Web]. An example idea is [Building a Drupal Module](#idea9). Server-side developers should note that the Privly Project does not build much dynamic functionality on the server side since an important element of the system is pushing content cryptography into the client. Keep this in mind if you want to develop on the server side.
 
 ## Mentors and Resources ##
 
@@ -21,7 +23,7 @@ We prefer you contact mentors on the [development mailing list][DevList] or on [
 **Mentors**  
 [Sean McGregor][Sean] is the lead developer of the Privly project. He is the person to go to for questions on the overall architecture, as well as the [Chrome][Chrome] and [Firefox][Firefox] extensions. smcgregor on irc.freenode.net and privly@privly.org by email.  
 [Sanchit Karve][Sanchit] develops the [Opera extension][Opera]. He is an excellent resource for systems security, and questions for the mobile use case.  
-[Jen Davidson][Jen] is Privly's community manager and is working to build out the testing infrastructure for the project. She is a great person to ask about testing, or to find out who you should talk to about a problem. jenerator on irc.freenode.net and community@privly.org by email.  
+[Jen Davidson][Jen] is Privly's community manager and is working to build out the community infrastructure for the project. She is a great person to ask about community resources, or to find out who you should talk to about a problem. jenerator on irc.freenode.net and community@privly.org by email.  
 [Hery Ratsimihah][Hery] maintains the [iOS][iOS] application and was one of Privly's 2013 GSoC students.  
 [Shivam Verma][Shivam] maintains the [Android][android] application and was one of Privly's 2013 GSoC students.  
 
@@ -29,6 +31,18 @@ We prefer you contact mentors on the [development mailing list][DevList] or on [
 Two of the Privly Foundation's board members will also be available for consultation during the summer.  
 [Leslie Hawthorn][Leslie]  
 [Carlos Jensen][Carlos]  
+
+### "Continuous Integration System" <a id="idea11"></a> ###
+
+ |  | 
+----|------|----
+**Platform** | Any
+**Mentors** | [Sean][Sean], [Sanchit][Sanchit]
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
+**Brief description** | Build the framework upon which we can monitor which test are passing or failing across platforms. A consistent testing framework that integrates tests from the [host page tests][Test], extension tests, and [content server][Web] would greatly speed development by preventing regressions.
+**Skills needed** | Javascript experience and ability to build testing environments.
+**Blueprints** | 
+**Other resources** | [Grunt](http://gruntjs.com/), [TravisCI](https://travis-ci.org/)
 
 ### Develop Mobile Version of Privly <a id="idea2"></a> ###
 
@@ -112,18 +126,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Brief description** | The Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Task specific blueprint coming soon.
-**Other resources** |
-
-### "Continuous Integration System" <a id="idea11"></a> ###
-
- |  | 
-----|------|----
-**Platform** | Any
-**Mentors** | [Sean][Sean], [Sanchit][Sanchit]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
-**Brief description** | Build the framework upon which we can monitor which test are passing or failing across platforms. A consistent testing framework that integrates tests from the [host page tests][Test], extension tests, and [content server][Web] would greatly speed development by preventing regressions.
-**Skills needed** | Experience integrating repositories and web applications.
-**Blueprints** | todo
 **Other resources** | 
 
 ## Template ##
