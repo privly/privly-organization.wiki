@@ -66,7 +66,7 @@ After a successful GSOC summer last year, we are excited to welcome new GSOCers 
 We are recruiting experienced Privly contributors - both developers and domain experts, to serve as mentors this year. We will assign two mentors to every project - a primary technical mentor (an experienced Privly developer) and a backup who may be a domain expert or another technical resource - which helps balance the time commitment required to be able to effectively contribute.
 
 #### What is your plan for dealing with disappearing students?
-We have been learning from Sahana, a previously successful GSOC mentoring organization. We share a board member with Sahana, and we hope that their insight will help Privly to be a successful mentoring organization. Since it is best not to invent new control procedures, we are using much or Sahana's Creative Commons licensed GSOC material. 
+We have been learning from Sahana, a previously successful GSOC mentoring organization. We share a board member with Sahana, and we their insight has helped Privly be a successful mentoring organization. Since it is best not to invent new control procedures, we are using much or Sahana's Creative Commons licensed GSOC material. 
 
 We will be sure to document the expectations for the students prior to their involvement in GSOC. We will require that students check in with us via IRC/email/mailing list at least once per week. Therefore, we should know early on if we are losing touch with them, or if they need more guidance and help. Our sincere goal is to prevent student disappearance by keeping contact with them regularly, and providing welcoming, helpful guidance to help students catch up with their work. 
 
@@ -94,4 +94,4 @@ We will continue to invite the students to our weekly Privly work-sessions. Also
 [confidential]
 
 #### If you chose "veteran" in the dropdown above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
-We had a 100% pass rate from last year. One student worked on an Android mobile application and one student worked on an iOS mobile application. They both did a great job, and we had a few minor issues that we resolved. They have continued to be maintainers for their 2013 summer projects. If accepted, we plan to have at least one of these students as a mentor for the upcoming GSOC 2014. 
+[confidential]
