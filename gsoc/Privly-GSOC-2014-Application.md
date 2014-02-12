@@ -12,7 +12,9 @@ The Privly Foundation
 The founding purpose of The Privly Foundation is to empower the Privly community to participate in and contribute to privacy software projects by fostering awareness of privacy issues and building a community of mutual support around Privly development. The Privly Foundation was founded following a successful crowdfunding round in 2012. You can find more details on Privly at the following locations:
 
 Privly Consumer Site: https://priv.ly/
+
 The Privly Foundation Community Site: http://privly.org
+
 Privly GitHub: https://github.com/privly/privly-organization/wiki
 
 #### Tags
