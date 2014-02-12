@@ -1,46 +1,68 @@
 (work in progress)
 
+## Organization Profile 
+
 ### Organization id
 privly
 
 ### Organization name
-Privly
+The Privly Foundation
 
 ### Organization description
+The founding purpose of The Privly Foundation is to empower the Privly community to participate in and contribute to privacy software projects by fostering awareness of privacy issues and building a community of mutual support around Privly development. The Privly Foundation was founded following a successful crowdfunding round in 2012. You can find more details on Privly at the following locations:
 
-The Privly Foundation is a US non-profit dedicated to empowering the Privly community to participate in and contribute to online privacy projects. Privly's core software began as research at Oregon State University and has since matured into a generalized approach to adding privacy and security to any website. The board of directors includes individuals from web security and open source research, as well as open source industry. The Privly Foundation's funding originates from an initial crowdfunding round completed in 2012. Privly's donors come from more than 20 countries, and technical contributors to the Privly project hail from the United States, Germany, India, and Australia. 
+Privly Consumer Site: https://priv.ly/
+The Privly Foundation Community Site: http://privly.org
+Privly GitHub: https://github.com/privly/privly-organization/wiki
 
-### Organization home page url
-http://privly.org
+### Tags
+privacy, security, cryptography, browser extensions, native client, javascript, c++, rails
 
 ### Main organization license
 MIT License
 
-### Veteran/New
-New
+### Logo URL
+https://github.com/privly/privly-organization/blob/master/graphics/logos/logo_large_bleed.png
+
+### Ideas list
+https://github.com/privly/privly-organization/wiki/Ideas
+
+### Mailing list
+http://groups.google.com/group/privly
+
+### Organization website
+http://privly.org
+
+### IRC Channel 
+irc://irc.freenode.net/privly
+
+### Feed URL 
+http://www.privly.org/rss.xml
+
+### Google+ URL
+https://plus.google.com/116408437159289879477/posts
+
+### Twitter URL
+https://twitter.com/privly
+
+### Blog page
+http://www.privly.org/blog
+
+### Facebook URL 
+https://www.facebook.com/shareprivately
+
+### Veteran organization
+Checked
 
 ### Backup Admin
 smcgregor
 
-### If you chose "veteran" in the dropbown above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
-N/A
+## Organization Questionnaire
 
-### If you chose "new" in the dropdown above, have you applied in the past? If so, for what year(s)?
-We have not applied in the past. 
+### Why is your organization applying to participate in the Google Summer of Code 2014? What do you hope to gain by participating? 
+After a successful GSOC summer last year, we are excited to welcome new GSOCers into the organization this year. We are applying to participate because the GSOC is a great way to increase Privly's developer base while providing newcomers with a welcoming project. We hope to further develop our mentoring skills, and gain more developers.
 
-### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
-We are applying to participate because the GSOC is a great way to increase Privly's developer base while providing newcomers with a welcoming project. We hope to further develop our mentoring skills, and gain more developers.
-
-### What is the URL for your Ideas list? 
-https://github.com/privly/privly-organization/wiki/Ideas
-
-### What is the main development mailing list for your organization?
-privly@googlegroups.com
-
-### What is the main IRC channel for your organization?
-irc.freenode.net #privly
-
-### What criteria did you use to select your mentors for this year's program? Please be as specific as possible. 
+### How many potential mentors do you have for this year's program? What criteria did you use to select them? 
 We are recruiting experienced Privly contributors - both developers and domain experts, to serve as mentors this year. We will assign two mentors to every project - a primary technical mentor (an experienced Privly developer) and a backup who may be a domain expert or another technical resource - which helps balance the time commitment required to be able to effectively contribute.
 
 ### What is your plan for dealing with disappearing students?
@@ -70,3 +92,6 @@ We will continue to invite the students to our weekly Privly work-sessions. Also
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 [confidential]
+
+### If you chose "veteran" in the dropdown above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+We had a 100% pass rate from last year. One student worked on an Android mobile application and one student worked on an iOS mobile application. They both did a great job, and we had a few minor issues that we resolved. They have continued to be maintainers for their 2013 summer projects. If accepted, we plan to have at least one of these students as a mentor for the upcoming GSOC 2014. 
