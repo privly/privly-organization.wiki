@@ -62,7 +62,7 @@ smcgregor
 ### Organization Questionnaire
 
 #### Why is your organization applying to participate in the Google Summer of Code 2014? What do you hope to gain by participating? 
-After a successful GSOC summer last year, we are excited to welcome new GSOCers into the organization this year. We are applying to participate because the GSOC is a great way to increase Privly's developer base while providing newcomers with a welcoming project. We hope to further develop our mentoring skills, and gain more developers.
+After a successful GSOC round last year, we are excited to welcome new students into the organization this year. We are applying to participate because the GSOC is a great way to increase Privly's developer base while providing newcomers with a welcoming project. We hope to further develop our mentoring skills, and gain more developers.
 
 #### How many potential mentors do you have for this year's program? What criteria did you use to select them? 
 We are recruiting experienced Privly contributors - both developers and domain experts, to serve as mentors this year. We will assign two mentors to every project - a primary technical mentor (an experienced Privly developer) and a backup who may be a domain expert or another technical resource - which helps balance the time commitment required to be able to effectively contribute.
