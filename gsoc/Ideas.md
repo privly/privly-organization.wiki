@@ -1,6 +1,6 @@
 # Overview #
 
-The Privly Foundation is building a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. If you are new to the Privly Project, you should first watch the [non-technical overview video](https://vimeo.com/83073455) and the [technical overview video](https://vimeo.com/83258935).
+The Privly Foundation builds a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. If you are new to the Privly Project, you should first watch the [non-technical overview video](https://vimeo.com/83073455) and the [technical overview video](https://vimeo.com/83258935).
 
 For a first-person demonstration of the stack's capabilities, try out the [Google Chrome Extension](https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol) or [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/privly/).
 
@@ -12,7 +12,7 @@ Privly's core development areas can be broken into the following broad categorie
 
 **Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an OTR Injectable Application](#idea4), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
 
-**Extension Developers:** Extension developers build Privly's User Interface and [[Communication Channel]] on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [Develop Mobile Version of Privly](#idea2), [Build Abstracted Message Library for Browser Extensions](#idea7), and [Add locally served injectable application support to the Safari Extension](#idea10).
+**Extension Developers:** Extension developers build Privly's User Interface and [[Communication Channel]] on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#idea14-1), [Develop Mobile Version of Privly](#idea2), [Build Abstracted Message Library for Browser Extensions](#idea7), and [Add locally served injectable application support to the Safari Extension](#idea10).
 
 **Content Server Developers:** People who work on server side development primarily work on making it easier for any server technology to host for Injectable Applications. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced content server is the [reference implementation content server][Web]. An example idea is [Building a Drupal Module](#idea9). Server-side developers should note that the Privly Project does not build much dynamic functionality on the server side since an important element of the system is pushing content cryptography into the client. Keep this in mind if you want to develop on the server side.
 
@@ -43,6 +43,23 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Skills needed** | Javascript experience and ability to build testing environments.
 **Blueprints** | 
 **Other resources** | [Grunt](http://gruntjs.com/), [TravisCI](https://travis-ci.org/)
+
+### User Experience Engineering <a id="idea14-1"></a> ###
+
+ |  | 
+----|------|----
+**Platform** | [Chrome][Chrome] or [Firefox][Firefox]
+**Mentors** | [Sean][Sean], [Sanchit][Sanchit], [Jen][Jen]
+**Preferred communication** | Email the [development mailing list][DevList] discuss.
+**Brief description** | The user experience of the Privly project is intended to be as seamless as possible, meaning you don't need to know when you are interacting with the Privly extension. This project aims to translate these ideals into reality. Only approach this project if you have an imagination for different ways of interacting with users on the extensible web. Challenging but fun!
+**Skills needed** | User experience engineering and Javascript experience.
+**Blueprints** | Coming soon
+**Other resources** | Compare Privly's current operation to [Mail Envelope](http://www.mailvelope.com/) and others and propose changes to the posting process.
+
+
+
+
+
 
 ### Develop Mobile Version of Privly <a id="idea2"></a> ###
 
