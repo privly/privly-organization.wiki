@@ -10,7 +10,7 @@ Privly's core development areas can be broken into the following broad categorie
 
 **Infrastructure Developers:** People who work on infrastructure work on critical development needs. These can be wide ranging in nature. An example includes the ["Continuous Integration"](#idea11) idea.
 
-**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an OTR Injectable Application](#idea4), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
+**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
 
 **Extension Developers:** Extension developers build Privly's User Interface and [[Communication Channel]] on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#idea14-1), [Develop Mobile Version of Privly](#idea2), [Build Abstracted Message Library for Browser Extensions](#idea7), and [Add locally served injectable application support to the Safari Extension](#idea10).
 
@@ -73,18 +73,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | 
 
-### Implement an OTR Injectable Application <a id="idea4"></a> ###
-
- |  | 
-----|------|----
-**Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
-**Brief description** | [OTR][OTR] is an encrypted chat specification that can be implemented as an [[injectable application|Injectable Applications]] on the Privly stack. In this project you will build a new cross-platform application based on existing JavaScript OTR libraries.
-**Skills needed** | Strong JavaScript experience. See the next idea if you don't know the pitfalls of improperly implemented cryptography.
-**Blueprints** | Task specific blueprint coming soon.
-**Other resources** | [CryptoCat](https://github.com/cryptocat/cryptocat)
-
 ### Implement a Chat Injectable Application <a id="idea6"></a> ###
 
  |  | 
@@ -92,10 +80,10 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
 **Mentors** | [Sean][Sean], [Jen][Jen]
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
-**Brief description** | IRC or another chat service can be implemented as an [[injectable application|injectable applications]] on the Privly stack. This is the "easier" version of the OTR application.
-**Skills needed** | JavaScript experience.
+**Brief description** | Privly's current injectable applications are oriented towards asynchronous communication, but the extensions work inside chat services like gchat and Facebook chat. Two approaches to adding synchronous communication to Privly are to implement an encrypted chat application using [OTR][OTR] or to build on top of old standards like IRC. If you build on IRC or WebRTC, then we expect most of the summer will focus on developing the user experience until it is as smooth as possible. If you build an [OTR][OTR] application, then we expect you to spend most of the time evaluating and documenting the security of the application.
+**Skills needed** | JavaScript experience. 
 **Blueprints** | Task specific blueprint coming soon.
-**Other resources** | [qwebirc](http://webchat.freenode.net/)
+**Other resources** | If you base the proposal on IRC, you should plan on porting something like [qwebirc](http://webchat.freenode.net/). If you base the plan on OTR, you should plan on porting something like [CryptoCat](https://github.com/cryptocat/cryptocat).
 
 ### Build Abstracted Message Library for Browser Extensions <a id="idea7"></a> ###
 
