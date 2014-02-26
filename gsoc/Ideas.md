@@ -67,11 +67,11 @@ Two of the Privly Foundation's board members will also be available for consulta
 ----|------|----
 **Platform** | [Android][Android] or [iOS][IOS]
 **Mentors** | [Sanchit][Sanchit], [Sean][Sean], [Hery][Hery], [Shivam][Shivam]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
+**Preferred communication** | See [existing discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/McY3tsR3DbA). Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly has two mobile versions developed in the 2013 GSoC. This project will focus on plugging additional data sources into the mobile applications and smoothing the UX.
 **Skills needed** | Experience with the relevant mobile platform.
 **Blueprints** | Task specific blueprint coming soon.
-**Other resources** | 
+**Other resources** | [existing discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/McY3tsR3DbA)
 
 ### Implement a Chat Injectable Application <a id="idea6"></a> ###
 
