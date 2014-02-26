@@ -38,11 +38,11 @@ Two of the Privly Foundation's board members will also be available for consulta
 ----|------|----
 **Platform** | Any
 **Mentors** | [Sean][Sean], [Sanchit][Sanchit]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
+**Preferred communication** | Email the [development mailing list][DevList] discuss. See [this thread](https://groups.google.com/forum/?fromgroups#!topic/privly/iimgyei_Sb8).
 **Brief description** | Build the framework upon which we can monitor which test are passing or failing across platforms. A consistent testing framework that integrates tests from the [host page tests][Test], extension tests, and [content server][Web] would greatly speed development by preventing regressions.
 **Skills needed** | Javascript experience and ability to build testing environments.
 **Blueprints** | 
-**Other resources** | [Grunt](http://gruntjs.com/), [TravisCI](https://travis-ci.org/)
+**Other resources** | [Discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/iimgyei_Sb8), [Grunt](http://gruntjs.com/), [TravisCI](https://travis-ci.org/)
 
 ### User Experience Engineering <a id="idea14-1"></a> ###
 
