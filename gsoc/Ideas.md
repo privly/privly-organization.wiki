@@ -82,7 +82,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly's current injectable applications are oriented towards asynchronous communication, but the extensions work inside chat services like gchat and Facebook chat. Two approaches to adding synchronous communication to Privly are to implement an encrypted chat application using [OTR][OTR] or to build on top of old standards like IRC. If you build on IRC or WebRTC, then we expect most of the summer will focus on developing the user experience until it is as smooth as possible. If you build an [OTR][OTR] application, then we expect you to spend most of the time evaluating and documenting the security of the application.
 **Skills needed** | JavaScript experience. 
-**Blueprints** | Task specific blueprint coming soon.
+**Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** | If you base the proposal on IRC, you should plan on porting something like [qwebirc](http://webchat.freenode.net/). If you base the plan on OTR, you should plan on porting something like [CryptoCat](https://github.com/cryptocat/cryptocat).
 
 ### Build Abstracted Message Library for Browser Extensions <a id="idea7"></a> ###
@@ -94,7 +94,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Developing standard applications across browser extensions is generally difficult due to the eccentricities of the extension frameworks. Only people experienced with cross-browser extension development should adopt this project.
 **Skills needed** | Browser extension development experience.
-**Blueprints** | Task specific blueprint coming soon.
+**Blueprints** | [see discussion regarding Privly application development](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** | 
 
 ### Develop Injectable App API for Host Pages (formatting, content length, etc) <a id="idea8"></a> ###
@@ -106,7 +106,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | An injectable application may expose a message-based API to the host page it is embedded into. This idea focuses on enabling the host page to appropriately influence the operation of the application.
 **Skills needed** | JavaScript and documentation
-**Blueprints** | Task specific blueprint coming soon.
+**Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** |
 
 ### Build Drupal Module <a id="idea9"></a> ###
