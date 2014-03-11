@@ -87,7 +87,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 
 
 
-### Make PGP Injectable App more robust ###
+### Make PGP Injectable App More Robust ###
  |  | 
 ----|------|----
 **Platform** | Chrome and Firefox
