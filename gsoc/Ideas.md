@@ -85,6 +85,21 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** | If you base the proposal on IRC, you should plan on porting something like [qwebirc](http://webchat.freenode.net/). If you base the plan on OTR, you should plan on porting something like [CryptoCat](https://github.com/cryptocat/cryptocat).
 
+
+
+### Make PGP Injectable App more robust ###
+ |  | 
+----|------|----
+**Platform** | Chrome and Firefox
+**Mentors** | Daniel, Sean
+**Preferred communication** | Ask irdan in #privly on IRC or send e-mail to the [privly](http://groups.google.com/group/privly) mailing list. 
+**Brief description** | The PGP Injectable App is currently in development. It has basic functionality but is far from feature rich.  The current progress of the app can be seen in the expirmental-pgp [branch](https://github.com/privly/privly-applications/tree/experimental-pgp).  Additional features that need to be added include importing and exporting of private/public keypairs, writing a key verifier that does not rely on remote resources, and user interface enrichment.
+**Skills needed** | Knowledge of cryptography, PGP and JavaScript are required. Familiarity with Mozilla Persona would be very helpful but not required.
+**Blueprints** | coming soon
+**Other resources** | [OpenPGP.js](https://github.com/openpgpjs/openpgpjs),[OpenPGP](https://tools.ietf.org/html/rfc4880), [Mozilla](https://github.com/mozilla/persona) [Persona](http://mozillapersona.info/)
+
+
+
 ### Build Abstracted Message Library for Browser Extensions <a id="idea7"></a> ###
 
  |  | 
