@@ -37,9 +37,9 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 ## Injectable Applications
 
-**PlainPosts** are currently integrated directly into the rails content server and the Chrome extension. The [Plain Post Threat Model](Plain-Posts-Threat-Model) is also under development.
+**[[PlainPosts|Posts]]** are currently integrated directly into the rails content server and the Chrome extension. The [[Plain Post Threat Model|Plain Posts Posting Threat Model]] is also under development.
 
-**[[ZeroBins|ZeroBin]]** needs a formal [[Threat Model|Security]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Security]], this threat model will not be a focus until the PlainPost model is completed.
+**[[ZeroBins|ZeroBin]]** needs a formal [[Threat Model|Security#threat-models]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Plain Posts Posting Threat Model]], this threat model will not be a focus until the PlainPost model is completed.
 
 Contributors are currently working on **[[OTR]]** and **[[PGP]]** applications, but these tasks are quite large and need more developers.
 
