@@ -4,7 +4,7 @@ When Privly injects content into a host page in place of a Privly-type hyperlink
 
 * [Plain Posts](Posts): Unencrypted posting
 * [[ZeroBin]]: Link-key encryption
-* [[PersonaPGP]]: PGP encrypted messages with public keys authenticated via Mozilla Persona
+* [[PGP]]: PGP encrypted messages with public keys authenticated via Mozilla Persona
 * [[Group Encryption]]: Strong-encryption for groups of users
 
 # Style Guide
