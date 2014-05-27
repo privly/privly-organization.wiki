@@ -38,6 +38,11 @@ Adding Javascript cryptography on top of the core system adds guarantees to the 
 * [[Posting Threat Model|ZeroBin Posting Threat Model]] - Development pending completion of the [[Plain Posts Posting Threat Model]]  
 * [[Reading Threat Model|ZeroBin Reading Threat Model]] - Development pending completion of the [[Plain Posts Reading Threat Model]]
 
+**PGP:**
+
+* [[Posting Threat Model|PGP Posting Threat Model]] - Development pending completion of the [[Plain Posts Posting Threat Model]]  
+* [[Reading Threat Model|PGP Reading Threat Model]] - Development pending completion of the [[Plain Posts Reading Threat Model]]
+
 ***
 
 ### Compiled Library Cryptography
