@@ -118,9 +118,9 @@ This section describes the trust boundaries, entry points, exit points, and data
 * Port 443 for HTTPS.  
 
 #### Data Flows:
-* User login. Users login to a content server using any form of authentication supported by the content server. The user then has an authentication cookie tied to the content server's domain and all requests can be authenticated from the injectable applications.
-* Typing content. Users type their content directly into the injectable application. User's trust the identity and security of the application because it is served locally from the extension and is not tied to a remote domain.
-* Posting content to the content server. When the user submits the injectable application, the content is transmitted to the content server over SSL.
+* User login. Users login to a content server using any form of authentication supported by the content server. The user then has an authentication cookie tied to the content server's domain and all requests can be authenticated from the PGP applications.
+* Typing content. Users type their content directly into the PGP application. User's trust the identity and security of the application because it is served locally from the extension and is not tied to a remote domain.
+* Posting content to the content server. When the user submits the PGP application, the content is encrypted and signed, then the ciphertext is transmitted to the content server over SSL.
 * Returning the content URL. The content server returns the URL for the content to the injectable application over SSL. The content url conforms to the [[URL Specification]], but additional parameters and tokens may be added depending on the authorization requirements for the content. Generally a content server will want to add a content access token to the URL so old links to the same content can easily be expired.
 
 ## 4. Threats
@@ -136,12 +136,12 @@ Attacks will be judged according to the **DREAD** model:
 
 Each category has a minimum score of 0 and a maximum score of 10. The final DREAD score is the average of the category scores: `(D + R + E + A + D) / 5`.  
 
-### Attack point A (User -> Injectable Application):
+### Attack point A (User -> PGP Application):
 #### Phishing Web Application Posing as Trusted Injectable Application  
-**Threat Description**: Users with little technical knowledge may be fooled by a phishing website or plugin posing as a legitimate Privly injectable application.
+**Threat Description**: Users with little technical knowledge may be fooled by a phishing website or plugin posing as the legitimate Privly PGP application.
 
 * **Damage**: A user could be compelled to use the phishing application to post their private content. **Score: 10**  
-* **Reproducibility**: Users with little technical expertise may be susceptible if they visit a website that mimics the behavior of a legitimate Privly extension. **Score: 6**  
+* **Reproducibility**: Users with little technical expertise may be susceptible if they visit a website that mimics the behavior of the legitimate Privly PGP application. **Score: 6**  
 * **Exploitability**: Exploitability depends on the user. The extensibility of the system provides avenues for providing users with false yet plausible information about "advances" in the system. This threat can be mitigated by effective user education and communication. **Score: 7**  
 * **Affected Users**: Users are affected individually; however, information they reveal to the phishing website may endanger others. **Score: 5**  
 * **Discoverability**: It's unknown how the notion of discoverability may be measured for this threat. **Score: N/A**  
@@ -163,41 +163,41 @@ Each category has a minimum score of 0 and a maximum score of 10. The final DREA
 
 ***
 
-### Attack Point B (Injectable Application -> Content Server):
+### Attack Point B (PGP Application -> Content Server):
 
 #### SSL Man-in-the-Middle
 **Threat Description**: The content server's SSL certificate, used for authentication, could be man-in-the-middled via a Certificate Authority compromise or other means.
 
-* **Damage**: The attacker would be able to intercept, read and modify the stream of encrypted communications sent to and from the client. **Score: 10**  
+* **Damage**: The attacker would be able to intercept, read and modify the stream of communications sent to and from the client.  Since message content is encrypted and signed locally before being sent to the server, the damage is limited to metadata.  **Score: 5**  
 * **Reproducibility**: Measures such as HSTS, responsible CA delegation and certificate pinning in browsers make this threat difficult to reproduce. **Score: 3**  
 * **Exploitability**: A highly considerable amount of time, effort and expertise is required for this threat to be pulled off remotely. **Score: 3**  
 * **Affected Users**: Depending on the malicious actor, a single user could be targeted (if the actor is a hacker connected to a LAN) or an entire nation (if the hacker is an ISP being controlled by a malicious government.) **Score: 5**  
 * **Discoverability**: Depending on the Certificate Authority's operational security, the ability to control the Certificate Authority to forge certificates may be extremely easy to very difficult. Cases such as DigiNotar and even VeriSign have made this a real threat, however, even with trusted Certificate Authorities. **Score: 6**
 
-#### DREAD Score: 5.4  
+#### DREAD Score: 4.4
 
 ***
 
 #### Content Server Compromise
-**Threat Description**: The content server storing the cleartext is compromised by a third party.
+**Threat Description**: The content server storing the ciphertext is compromised by a third party.
 
-* **Damage**: The attacker could copy, destroy, or modify all the user's posts. If the user continues to use the content server connection information could also be compromised **Score: 10**  
+* **Damage**: The attacker could delete all posts. If the user continues to use the content server connection information could also be compromised **Score: 8**  
 * **Reproducibility**: The possibility of a full remote compromise of a content server is unknown and ambiguous. **Score: 5**  
-* **Exploitability**: Breaking into a server requires significant knowledge and skill, including obtaining a security hole either in the server's software (SSHD, HTTPD, etc.) or in the human security factors governing the server. **Score: 3**  
-* **Affected Users**: Everyone connecting to the content server is under the realm of being possibly affected. **Score: 9**  
-* **Discoverability**: Threat requires extensive penetration testing in order to discover if it *potentially* exists. **Score: 2**  
+* **Exploitability**: Breaking into a server requires significant knowledge and skill, including obtaining a security hole either in the server's software (SSHD, HTTPD, etc.) or in the human security factors governing the server. **Score: 3**
+* **Affected Users**: Everyone connecting to the content server is under the realm of being possibly affected. **Score: 9**
+* **Discoverability**: Threat requires extensive penetration testing in order to discover if it *potentially* exists. **Score: 2**
 
-#### DREAD Score: 5.8
+#### DREAD Score: 5.4
 
 ***
 
-### Attack Point C (Content Server -> Injectable Application):
+### Attack Point C (Content Server -> PGP Application):
 
 Same as Point (B).
 
 ***
 
-### Attack Point D (Injectable Application -> Extension):
+### Attack Point D (PGP Application -> Extension):
 
 No known threats when the application is packaged with the extension.
 
@@ -221,19 +221,19 @@ No known threats when the application is packaged with the extension.
 #### Host Page Server Compromise
 **Threat Description**: The host page receiving the content (usually a social network or an email), could be compromised so an adversary would have access to all the links posted by the user.
 
-* **Damage**: If the content server uses the link for authorization, then the content could be compromised. **Score: 4**  
+* **Damage**: The content is encrypted locally, so no content is compromised. **Score: 0**  
 * **Reproducibility**: The possibility of a full remote compromise of a host page is unknown and ambiguous. **Score: 5**  
 * **Exploitability**: Breaking into a server requires significant knowledge and skill, including obtaining a security hole either in the server's software (SSHD, HTTPD, etc.) or in the human security factors governing the server. **Score: 3**  
 * **Affected Users**: Everyone posting content to the host page could possibly be affected, but users do not post to all host sites so fewer users are affected than the content server being compromised. **Score: 4**  
 * **Discoverability**: Threat requires extensive penetration testing in order to discover if it *potentially* exists. **Score: 2**  
 
-#### DREAD Score: 3.6
+#### DREAD Score: 2.8
 
 ***
 
 ### See Also
 
-[Plain Posts Reading Threat Model](Plain Posts Reading Threat Model)
+[PGP Reading Threat Model](PGP Reading Threat Model)
 
 ## 5. Vulnerabilities
 *No vulnerabilities have been formally identified. Please contribute to this section!*
