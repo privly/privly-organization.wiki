@@ -1,7 +1,9 @@
 # Status and Overview
 
 Status: **Under development**
+
 The files for this application are [here](https://github.com/privly/privly-applications/tree/master/PlainPost).
+
 Plain Posts are the [[injectable application|Injectable-Applications]] endpoint developed for the Proof-of-Concept of Privly. Plain Posts do not implement any content cryptography. The current effort for plain posts is to refactor it into an application we can eventually serve directly from the extension.
 
 Plain Posts were developed as a Ruby on Rails application. We need to refactor:
