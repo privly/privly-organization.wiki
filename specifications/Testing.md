@@ -1,3 +1,5 @@
+(todo: this document is in need of updating, contact smcgregor on IRC for details)
+
 The components comprising the Privly system often require different testing strategies, but they can effectively be divided into two groups: JavaScript and Not JavaScript.
 
 ## JavaScript Testing ##
