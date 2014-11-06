@@ -8,6 +8,6 @@
 
 ### [[Developer Guides|Developer-Guides]]
 
-### [[ Security Information |Security]]
+### [[ Security |Security]]
 
 ### [[Google Summer of Code|Privly-Google-Summer-of-Code]]
