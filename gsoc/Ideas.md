@@ -32,18 +32,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 [Leslie Hawthorn][Leslie]  
 [Carlos Jensen][Carlos]  
 
-### "Continuous Integration System" <a id="idea11"></a> ###
-
- |  | 
-----|------|----
-**Platform** | Any
-**Mentors** | [Sean][Sean], [Sanchit][Sanchit]
-**Preferred communication** | Email the [development mailing list][DevList] discuss. See [this thread](https://groups.google.com/forum/?fromgroups#!topic/privly/iimgyei_Sb8).
-**Brief description** | Build the framework upon which we can monitor which test are passing or failing across platforms. A consistent testing framework that integrates tests from the [host page tests][Test], extension tests, and [content server][Web] would greatly speed development by preventing regressions.
-**Skills needed** | Javascript experience and ability to build testing environments.
-**Blueprints** | [Discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/iimgyei_Sb8) and [documentation](https://github.com/privly/privly-organization/wiki/Testing)
-**Other resources** | [Grunt](http://gruntjs.com/), [TravisCI](https://travis-ci.org/)
-
 ### User Experience Engineering <a id="idea14-1"></a> ###
 
  |  | 
@@ -57,23 +45,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Other resources** | Compare Privly's current operation to [Mail Envelope](http://www.mailvelope.com/) and others and propose changes to the posting process.
 
 
-
-
-
-
-### Develop Mobile Version of Privly <a id="idea2"></a> ###
-
- |  | 
-----|------|----
-**Platform** | [Android][Android] or [iOS][IOS]
-**Mentors** | [Sanchit][Sanchit], [Sean][Sean], [Hery][Hery], [Shivam][Shivam]
-**Preferred communication** | See [existing discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/McY3tsR3DbA). Email the [development mailing list][DevList] discuss.
-**Brief description** | Privly has two mobile versions developed in the 2013 GSoC. This project will focus on plugging additional data sources into the mobile applications and smoothing the UX.
-**Skills needed** | Experience with the relevant mobile platform.
-**Blueprints** | Task specific blueprint coming soon.
-**Other resources** | [existing discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/McY3tsR3DbA)
-
-### Implement a Chat Injectable Application <a id="idea6"></a> ###
+### Implement a Chat Privly Application <a id="idea6"></a> ###
 
  |  | 
 ----|------|----
@@ -84,33 +56,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Skills needed** | JavaScript experience. 
 **Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** | If you base the proposal on IRC, you should plan on porting something like [qwebirc](http://webchat.freenode.net/). If you base the plan on OTR, you should plan on porting something like [CryptoCat](https://github.com/cryptocat/cryptocat).
-
-
-
-### Make PGP Injectable App More Robust ###
- |  | 
-----|------|----
-**Platform** | Chrome and Firefox
-**Mentors** | Daniel, Sean
-**Preferred communication** | Ask irdan in #privly on IRC or send e-mail to the [privly](http://groups.google.com/group/privly) mailing list. 
-**Brief description** | The PGP Injectable App is currently in development. It has basic functionality but is far from feature rich.  The current progress of the app can be seen in the expirmental-pgp [branch](https://github.com/privly/privly-applications/tree/experimental-pgp).  Additional features that need to be added include importing and exporting of private/public keypairs, writing a key verifier that does not rely on remote resources, and user interface enrichment.
-**Skills needed** | Knowledge of cryptography, PGP and JavaScript are required. Familiarity with Mozilla Persona would be very helpful but not required.
-**Blueprints** | coming soon
-**Other resources** | [OpenPGP.js](https://github.com/openpgpjs/openpgpjs),[OpenPGP](https://tools.ietf.org/html/rfc4880), [Mozilla](https://github.com/mozilla/persona) [Persona](http://mozillapersona.info/)
-
-
-
-### Build Abstracted Message Library for Browser Extensions <a id="idea7"></a> ###
-
- |  | 
-----|------|----
-**Platform** | [Chrome][Chrome] and [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
-**Brief description** | Developing standard applications across browser extensions is generally difficult due to the eccentricities of the extension frameworks. Only people experienced with cross-browser extension development should adopt this project.
-**Skills needed** | Browser extension development experience.
-**Blueprints** | [see discussion regarding Privly application development](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
-**Other resources** | 
 
 ### Develop Injectable App API for Host Pages (formatting, content length, etc) <a id="idea8"></a> ###
 
@@ -123,18 +68,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Skills needed** | JavaScript and documentation
 **Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** |
-
-### Build Drupal Module <a id="idea9"></a> ###
-
- |  | 
-----|------|----
-**Platform** | Drupal
-**Mentors** | [Sean][Sean], [Jen][Jen]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
-**Brief description** | Drupal could be extended to act as a content server for advanced Privly injectable applications. The necessary ingredients are: 1. It must host [[injectable applications]] as fallbacks for when the user's browser does not have the extension, and 2. it must support a JSON endpoint for the injectable application's data. A good implementation plan will be incremental. First you should add support for the [[PlainPost|Posts]] app, then the [[ZeroBin]] app.
-**Skills needed** | Drupal module development experience.
-**Blueprints** | Task specific blueprint coming soon.
-**Other resources** | 
 
 ### Add locally served injectable application support to the Safari Extension <a id="idea10"></a> ###
 
