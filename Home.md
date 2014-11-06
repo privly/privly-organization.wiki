@@ -43,5 +43,4 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 
 Contributors are currently working on **[[OTR]]** and **[[PGP]]** applications, but these tasks are quite large and need more developers.
 
-The **[[Group Encryption]]** specification is under development, but no code has been written.
 
