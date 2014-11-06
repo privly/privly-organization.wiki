@@ -14,11 +14,8 @@ Minimum requirements include:
 Platforms only requiring a security audit:
 
 * Chrome
-* Opera
-
-Platforms requiring completion of (2) and (3):
-
-* Firefox (this functionality will be merged from a fork shortly)
+* Firefox
+* Opera (when ported from Chromium extension)
 * Android
 * iOS
 
