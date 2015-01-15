@@ -75,11 +75,23 @@ Two of the Privly Foundation's board members will also be available for consulta
 ----|------|----
 **Platform** | [Safari][Safari]
 **Mentors** | [Sanchit][Sanchit], [Sean][Sean]
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
+**Preferred communication** | Email the [development mailing list][DevList] to discuss.
 **Brief description** | The Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | 
+
+### Add locally served injectable application support to the Safari Extension <a id="idea11"></a> ###
+
+ |  | 
+----|------|----
+**Platform** | [Firefox][Firefox]
+**Mentors** | [Sean][Sean]
+**Preferred communication** | Email the [development mailing list][DevList] to discuss.
+**Brief description** | The Firefox extension is built on top of Mozilla's Xul-type extensions but over the last 4 years Mozilla has been increasing support for a different type of extension while not building out their old Xul infrastructure. This means old Xul-style extensions are less secure and not fully-featured. Your task with this GSoC idea is to build a Firefox extension on top of Mozilla's JetPack instead of the old Xul style. This project *requires* prior experience with JavaScript because there will be no time to figure out both JavaScript and extension frameworks.
+**Skills needed** | Strong in JavaScript
+**Blueprints** | See the [Firefox][Firefox] extension for the reference implementation. You will begin with rewriting the content scripts before implementing the new UI on JetPack.
+**Other resources** | See the [issue](https://github.com/privly/privly-firefox/issues/38) on GitHub and the [migration guide](https://developer.mozilla.org/en-US/Add-ons/SDK/Guides/XUL_Migration_Guide) from Mozilla.
 
 ## Template ##
 
