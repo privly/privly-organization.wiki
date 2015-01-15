@@ -81,7 +81,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Blueprints** | Task specific blueprint coming soon.
 **Other resources** | 
 
-### Add locally served injectable application support to the Safari Extension <a id="idea11"></a> ###
+### Port Firefox Extension to JetPack <a id="idea11"></a> ###
 
  |  | 
 ----|------|----
