@@ -1,4 +1,6 @@
-Current development guides include: [Building an Injectable Application](Building-an-Injectable-Application) and [Making a Privly Content Server](Making-A-Privly-Content-Server).
+Developer guides are being consolidated into [Priv.ly's development page](https://priv.ly/pages/develop). 
+
+Non-migrated development guides include: [Building an Injectable Application](Building-an-Injectable-Application) and [Making a Privly Content Server](Making-A-Privly-Content-Server).
 
 Privly has several kinds of developers:
 
