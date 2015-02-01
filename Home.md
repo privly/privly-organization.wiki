@@ -11,36 +11,5 @@ For a high-level overview, read the [[System and Organization Overview|Privly-Sy
 * [[System Security Documentation|Security]]
 * [[Google Summer of Code|Privly-Google-Summer-of-Code]]
 
-# Development Statuses
-
-## Extensions
-
-**[Chrome](https://github.com/privly/privly-chrome)**: 0.3 Alpha.
-
-**[Firefox](https://github.com/privly/privly-firefox)**: 0.2 Alpha.
-
-**Opera**: The [Opera branch](https://github.com/privly/privly-chrome/tree/opera) of the [privly-chrome repository](https://github.com/privly/privly-chrome) has the Opera version of the extension.
-
-**[Safari](https://github.com/privly/privly-safari)**: pre-Alpha with no maintainers.
-
-**[Internet Explorer](https://github.com/privly/privly-ie)**: The repository has no developers.
-
-## Mobile Apps
-
-**[iOS](https://github.com/privly/privly-ios)**: Under development as part of [[Google Summer of Code|Privly-Google-Summer-of-Code]].
-
-**[Android](https://github.com/privly/privly-android):** Under development as part of [[Google Summer of Code|Privly-Google-Summer-of-Code]].
-
-## Content Servers
-
-**[Ruby on Rails](https://github.com/privly/privly-web)**: 0.3 Alpha.
-
-## Injectable Applications
-
-**[[PlainPosts|Posts]]** are currently integrated directly into the rails content server and the Chrome extension. The [[Plain Post Threat Model|Plain Posts Posting Threat Model]] is also under development.
-
-**[[ZeroBins|ZeroBin]]** needs a formal [[Threat Model|Security#threat-models]], but since it layers JavaScript Cryptography on top of the [[Plain Post Threat Model|Plain Posts Posting Threat Model]], this threat model will not be a focus until the PlainPost model is completed.
-
-Contributors are currently working on **[[OTR]]** and **[[PGP]]** applications, but these tasks are quite large and need more developers.
 
 
