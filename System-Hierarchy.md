@@ -71,10 +71,7 @@ This process is for injecting content directly into host pages.
 This process is for generating a new Privly-type link directly from the extension.
 
 1. The user initiates the posting process and types content into the injectable application.
-1. The injectable application [makes cryptographic requests][Communications-Channel] to the extension.
-1. The extension passes the cryptographic request onto the compiled library.
-1. The compiled library returns the ciphertext to the extension.
-1. The extension [passes the ciphertext][Communications-Channel] to the injectable application.
+1. The injectable application performs any required cryptographic operations.
 1. The injectable application sends the ciphertext to the content server.
 1. The content server returns the content URL to the injectable application.
 1. The injectable application passes the [content URL][URL-Specification] [onto the extension][Communications-Channel].
@@ -82,14 +79,14 @@ This process is for generating a new Privly-type link directly from the extensio
 
 <center>
 <pre>
- ____________                       ____________________________________________                       ___________
-|            |                      |                                          | >--- Plaintext ----> |          |
-|  Host Page |                      |                Extension                 |                      | Compiled |
-|            |  &lt;---Content URL---&lt; |                                          | &lt;-- Ciphertext ----&lt; | Library  |
-|____________|                      |__________________________________________|                      |__________|
-                                       /\                |            /\                                          
-                                    Plaintext      Ciphertext        Content URL                                  
-                                        |               \/            |                                           
+ ____________                       ____________________________________________                                  
+|            |                      |                                          |                                  
+|  Host Page |                      |                Extension                 |                                  
+|            |  &lt;---Content URL---&lt; |                                          |                                  
+|____________|                      |__________________________________________|                                  
+                                                                      /\                                          
+                                                                     Content URL                                  
+                                                                      |                                           
  ____________                       ____________________________________________                                  
 |            |                      |                                           |                                 
 |   User     |  >---Plaintext-----> |              Injectable App               |                                 
