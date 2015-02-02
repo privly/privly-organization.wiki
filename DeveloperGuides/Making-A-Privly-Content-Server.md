@@ -16,7 +16,3 @@ Todo: Add more information.
 ## Add More Functionality
 
 Todo: Information on link parameters, etc
-
-## See Also
-
-* [Making Jekyll Bootstrap host Privly content](http://seanbmcgregor.com/privly/2012/12/21/Setting-Jekyll-Up-For-Privly/)
