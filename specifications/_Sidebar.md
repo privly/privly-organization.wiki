@@ -1,6 +1,5 @@
 ### [[Specifications|Specifications]]
 * [[Testing]]
-* [[Encryption API|Encryption-API]]
 * [[URL Specification|URL-Specification]]
 * [[Host Page API]]
 * [[Posting Applications|Posting-Application]]
