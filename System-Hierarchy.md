@@ -79,7 +79,7 @@ This process is for generating a new Privly-type link directly from the extensio
 
 <center>
 <pre>
- ____________                       ____________________________________________                                  
+ ____________                       ____________________________________________
 |            |                      |                                          |
 |  Host Page |                      |                Extension                 |
 |            |  &lt;---Content URL---&lt; |                                          |
