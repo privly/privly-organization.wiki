@@ -6,7 +6,6 @@ These specifications discuss and outline the integration points between differen
 
 * [[Posting Applications|Posting-Application]]: Generating new links directly from the extensions
 * [[Communication Channel|Communication-Channel]]: The communication channel between the [[injected applications|Injectable-Applications]] and privileged code.
-* [[Encryption API|Encryption-API]]: Injectable apps can make use of native (non-JavaScript) code for stronger cryptography.
 
 **Reading Existing Content**
 
