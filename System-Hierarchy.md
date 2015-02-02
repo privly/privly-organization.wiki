@@ -1,5 +1,7 @@
 # System Hierarchy
 
+[(Additional details are covered on Priv.ly)](http://priv.ly/pages/develop.html#SystemOverviewHeading)
+
 Building secure applications on top of web browsers requires significant "separation of concerns." Privly is working with several layers of permissions in building the system. The ordering of "trust," from lowest to highest is:
 
 1. Host pages, like Gmail and Facebook. We modify host pages through [Content Scripts](https://addons.mozilla.org/en-US/developers/docs/sdk/1.12/dev-guide/guides/content-scripts/index.html), which are assumed to be as trustworthy as the pages in which they run.
@@ -113,4 +115,3 @@ This process is for generating a new Privly-type link directly from the extensio
 [Posting-Application]: Posting-Application "Generating a new Privly URL"
 [URL-Specification]: URL-Specification "The Privly format URL"
 [Whitelist]: Whitelist "Which domains are recognized by Privly"
-
