@@ -48,21 +48,21 @@ This process is for injecting content directly into host pages.
 <center>
 <pre>
 
-      ________________________ Inject Content Script ______________________         
-     \/                                                                   |         
- ____________                     ___________                       ______|____     
-|            |  >--Inject App --> |         |                      |           |    
-|  Host Page |                    | Inj.App |                      | Extension |    
-|            |  &lt;--iframe size--&lt; |         |                      |           |    
-|____________|                    |_________|                      |___________|    
-                                    |     /\                                        
-                          Content Req.    Ciphertext                                
-                                   \/      |                                        
-                                  ____________                                      
-                                 |            |                                     
-                                 |  Content   |                                     
-                                 |  Server    |                                     
-                                 |____________|                                     
+      ________________________ Inject Content Script ______________________
+     \/                                                                   |
+ ____________                     ___________                       ______|____
+|            |  >--Inject App --> |         |                      |           |
+|  Host Page |                    | Inj.App |                      | Extension |
+|            |  &lt;--iframe size--&lt; |         |                      |           |
+|____________|                    |_________|                      |___________|
+                                    |     /\                                    
+                          Content Req.    Ciphertext                            
+                                   \/      |                                    
+                                  ____________                                  
+                                 |            |                                 
+                                 |  Content   |                                 
+                                 |  Server    |                                 
+                                 |____________|                                 
 </pre>
 </center>
 
