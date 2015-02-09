@@ -21,8 +21,7 @@ Privly's core development areas can be broken into the following broad categorie
 We prefer you contact mentors on the [development mailing list][DevList] or on [IRC][IRC]. Please only contact people's personal email if there is a good reason why it can't be discussed openly. Non-mentor contributors to the project will want to know what you are working on so they can contribute from time to time.
 
 **Mentors**  
-[Sean McGregor][Sean] is the lead developer of the Privly project. He is the person to go to for questions on the overall architecture, as well as the [Chrome][Chrome] and [Firefox][Firefox] extensions. smcgregor on irc.freenode.net and privly@privly.org by email.  
-[Sanchit Karve][Sanchit] develops the [Opera extension][Opera]. He is an excellent resource for systems security, and questions for the mobile use case.  
+[Sean McGregor][Sean] is the lead developer of the Privly project. He is the person to go to for questions on the overall architecture, as well as the [Chrome][Chrome] and [Firefox][Firefox] extensions. smcgregor on irc.freenode.net and privly@privly.org by email.   
 [Jen Davidson][Jen] is Privly's community manager and is working to build out the community infrastructure for the project. She is a great person to ask about community resources, or to find out who you should talk to about a problem. jenerator on irc.freenode.net and community@privly.org by email.  
 [Hery Ratsimihah][Hery] maintains the [iOS][iOS] application and was one of Privly's 2013 GSoC students.  
 [Shivam Verma][Shivam] maintains the [Android][android] application and was one of Privly's 2013 GSoC students.  
@@ -32,17 +31,29 @@ Two of the Privly Foundation's board members will also be available for consulta
 [Leslie Hawthorn][Leslie]  
 [Carlos Jensen][Carlos]  
 
+### Extensible Web Annotation System <a id="idea12"></a> ###
+
+ |  | 
+----|------|----
+**Platform** | [Firefox][Firefox], [Chrome][Chrome]
+**Mentors** | [Sean][Sean]
+**Preferred communication** | Email the [development mailing list][DevList] to discuss.
+**Brief description** | Browser extensions that modify web pages either look for a fixed string to modify (Privly) or they pre-store an [xpath](http://en.wikipedia.org/wiki/XPath) to the modified contents of their application (Mailvelope, ShadowCrypt, etc). Your task in this project is to build a shared database that accepts xpath expressions for including and excluding regions for extension operations. A stronger proposal will include tactics on combating [sybil attacks](http://en.wikipedia.org/wiki/Sybil_attack) and preventing the storage of private information in extension-contributed xpath expressions.
+**Skills needed** | Strong in JavaScript
+**Blueprints** | Coming soon.
+**Other resources** | todo
+
 ### User Experience Engineering <a id="idea14-1"></a> ###
 
  |  | 
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Sanchit][Sanchit], [Jen][Jen]
+**Mentors** | [Sean][Sean], [Jen][Jen]
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | The user experience of the Privly project is intended to be as seamless as possible, meaning you don't need to know when you are interacting with the Privly extension. This project aims to translate these ideals into reality. Only approach this project if you have an imagination for different ways of interacting with users on the extensible web. Challenging but fun!
 **Skills needed** | User experience engineering and Javascript experience.
 **Blueprints** | Coming soon
-**Other resources** | Compare Privly's current operation to [Mail Envelope](http://www.mailvelope.com/) and others and propose changes to the posting process.
+**Other resources** | [Here](https://github.com/privly/privly-chrome/issues/70) is an example UX issue. Compare Privly's current operation to [Mail Envelope](http://www.mailvelope.com/) and others and propose changes to the posting process.
 
 
 ### Implement a Chat Privly Application <a id="idea6"></a> ###
@@ -50,7 +61,7 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Jen][Jen]
+**Mentors** | [Sean][Sean]
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly's current injectable applications are oriented towards asynchronous communication, but the extensions work inside chat services like gchat and Facebook chat. Two approaches to adding synchronous communication to Privly are to implement an encrypted chat application using [OTR][OTR] or to build on top of old standards like IRC. If you build on IRC or WebRTC, then we expect most of the summer will focus on developing the user experience until it is as smooth as possible. If you build an [OTR][OTR] application, then we expect you to spend most of the time evaluating and documenting the security of the application.
 **Skills needed** | JavaScript experience. 
@@ -74,7 +85,7 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Safari][Safari]
-**Mentors** | [Sanchit][Sanchit], [Sean][Sean]
+**Mentors** | [Sean][Sean]
 **Preferred communication** | Email the [development mailing list][DevList] to discuss.
 **Brief description** | The Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
 **Skills needed** | Strong in JavaScript
@@ -86,7 +97,7 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Firefox][Firefox]
-**Mentors** | [Sean][Sean]
+**Mentors** | [Sean][Sean], [Daniel][Daniel]
 **Preferred communication** | Email the [development mailing list][DevList] to discuss.
 **Brief description** | The Firefox extension is built on top of Mozilla's Xul-type extensions but over the last 4 years Mozilla has been increasing support for a different type of extension while not building out their old Xul infrastructure. This means old Xul-style extensions are less secure and not fully-featured. Your task with this GSoC idea is to build a Firefox extension on top of Mozilla's JetPack instead of the old Xul style. This project *requires* prior experience with JavaScript because there will be no time to figure out both JavaScript and extension frameworks.
 **Skills needed** | Strong in JavaScript
@@ -110,11 +121,11 @@ Two of the Privly Foundation's board members will also be available for consulta
 
 [Sean]: http://www.linkedin.com/in/seanbmcgregor "Sean McGregor"
 [Jen]: http://www.linkedin.com/profile/view?id=51003889 "Jen Davidson"
-[Sanchit]: http://www.linkedin.com/profile/view?id=42046530 "Sanchit Karve"
 [Leslie]: http://hawthornlandings.org/about-2/ "Leslie Hawthorn"
 [Carlos]: http://eecs.oregonstate.edu/people/jensen "Carlos Jensen"
 [Hery]: https://github.com/hery "Hery Ratsimihah"
 [Shivam]: http://www.linkedin.com/in/shivamverma "Shivam Verma"
+[Daniel]: www.linkedin.com/pub/daniel-reichert/65/444/987 "Daniel Reichert"
 
 [Chrome]: https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol "Chrome Extension Download"
 [Android]: https://github.com/privly/privly-android "Android Repository"
