@@ -1,1 +1,1 @@
-The documentation for this app can be found [here](https://github.com/privly/privly-applications/blob/master/ZeroBin/docs/ZeroBin.md).
+The documentation for this app can be found [here](https://github.com/privly/privly-applications/blob/master/Message/docs/ZeroBin.md).
