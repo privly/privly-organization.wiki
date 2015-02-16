@@ -8,9 +8,9 @@ Prospective students should note that successful GSoC applications are built on 
 
 Privly's core development areas can be broken into the following broad categories, but many ideas will be at the intersection of two or more of these development areas.
 
-**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an Encrypted Rich Media Privly Application](#idea16), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
+**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an Encrypted Rich Media Privly Application](#user-content-implement-an-encrypted-rich-media-privly-application-), [Implement a Chat Injectable Application](#user-content-implement-a-chat-privly-application-), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#user-content-develop-injectable-app-api-for-host-pages-formatting-content-length-etc-). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
 
-**Extension Developers:** Extension developers build Privly's User Interface on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#idea14-1), [Developing Mobile](#idea2), and [Add locally served injectable application support to the Safari Extension](#idea10).
+**Extension Developers:** Extension developers build Privly's User Interface on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#user-content-user-experience-engineering-), [Porting the Firefox Extension to Jetpack](#user-content-port-firefox-extension-to-jetpack-), [Developing Mobile](#idea2), [Add locally served injectable application support to the Safari Extension](#user-content-add-locally-served-injectable-application-support-to-the-safari-extension-), and building a [User Content Extensible Web Annotation System](#user-content-extensible-web-annotation-system-).
 
 **Content Server Developers:** People who work on server side development primarily work on making it easier for any server technology to host for Injectable Applications. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced content server is the [reference implementation content server][Web]. Server-side developers should note that the Privly Project does not build much dynamic functionality on the server side since an important element of the system is pushing content cryptography into the client. Keep this in mind if you want to develop on the server side.
 
@@ -115,6 +115,18 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Coming soon.
 **Other resources** | todo
+
+### Advance Android Application <a id="idea15"></a> ###
+
+ |  | 
+----|------|----
+**Platform** | [Android][Android]
+**Mentors** | [Shivam][Shivam]
+**Preferred communication** | Email the [development mailing list][DevList] to discuss.
+**Brief description** | The Android version of Privly has been developed considerable functionality since it was first introduced in the 2013 Google Summer of Code, but these developments have been largely targeted at mirroring the functionality found on the Privly desktop clients. For this GSoC, we would like to encourage applicants to think beyond mirroring functionality to begin leveraging the mobile nature of the platform. In particular, we are interested in seeing proposals that facilitate secure exchange and verification of key sets among mobile users.
+**Skills needed** | Android Development and Some Javascript.
+**Blueprints** |  
+**Other resources** |  
 
 ## Template ##
 
