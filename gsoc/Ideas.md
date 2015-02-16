@@ -167,7 +167,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 [Library-Gem]: https://github.com/privly/privly-library-gem "Library Repository"
 
 [DevList]: http://groups.google.com/group/privly "Development Mailing List"
-[IRC]: http://www.privly.org/content/irc "IRC information"
+[IRC]: https://priv.ly/pages/develop.html#Communication "IRC information"
 
 [OTR]: http://www.cypherpunks.ca/otr/ "Off-the-Record"
 [PGP]: http://en.wikipedia.org/wiki/Pretty_Good_Privacy "Pretty Good Privacy"
