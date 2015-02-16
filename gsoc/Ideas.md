@@ -8,7 +8,7 @@ Prospective students should note that successful GSoC applications are built on 
 
 Privly's core development areas can be broken into the following broad categories, but many ideas will be at the intersection of two or more of these development areas.
 
-**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
+**Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an Encrypted Rich Media Privly Application](#idea16), [Implement a Chat Injectable Application](#idea6), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#idea8). Read about injectable applications on [O'Reilly's Programming Blog](programming.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
 
 **Extension Developers:** Extension developers build Privly's User Interface on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#idea14-1), [Developing Mobile](#idea2), and [Add locally served injectable application support to the Safari Extension](#idea10).
 
@@ -27,7 +27,7 @@ We prefer you contact mentors on the [development mailing list][DevList] or on [
 Two of the Privly Foundation's board members will also be available for consultation during the summer.  
 [Leslie Hawthorn][Leslie]  
 [Carlos Jensen][Carlos]  
-[Jen Davidson][Jen]    
+[Jen Davidson][Jen] (community manager, emeritus)    
 
 
 
