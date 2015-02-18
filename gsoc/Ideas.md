@@ -55,6 +55,17 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Blueprints** | [see the blog post](https://www.privly.org/content/new-experimental-application-splitimage)
 **Other resources** | You should read about [Data URIs](http://en.wikipedia.org/wiki/Data_URI_scheme) since these are how we render images that are decrypted client-side.
 
+### Advance Android Application <a id="idea15"></a> ###
+
+ |  | 
+----|------|----
+**Platform** | [Android][Android]
+**Mentors** | [Shivam][Shivam], [Sean][Sean]  
+**Preferred communication** | Email the [development mailing list][DevList] to discuss.
+**Brief description** | The Android version of Privly has been developed considerable functionality since it was first introduced in the 2013 Google Summer of Code, but these developments have been largely targeted at mirroring the functionality found on the Privly desktop clients. For this GSoC, we would like to encourage applicants to think beyond mirroring functionality to begin leveraging the mobile nature of the platform.
+**Skills needed** | Android Development and Some Javascript.
+**Blueprints** |  Coming Soon. In particular, we are interested in seeing proposals that facilitate secure exchange and verification of key sets among mobile users. While people are generally unskilled in exchanging and signing keys, people understand the implications of sharing contacts via phones. Your task here is to build the sharing facility via NFC and/or QR codes and to make this trusted database shareable with other platforms.
+**Other resources** |  [Why Johnny Can't Encrypt](http://www.cs.berkeley.edu/~tygar/papers/Why_Johnny_Cant_Encrypt/OReilly.pdf)
 
 ### Implement a Chat Privly Application <a id="idea6"></a> ###
 
@@ -115,18 +126,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Coming soon.
 **Other resources** | todo
-
-### Advance Android Application <a id="idea15"></a> ###
-
- |  | 
-----|------|----
-**Platform** | [Android][Android]
-**Mentors** | [Shivam][Shivam], [Sean][Sean]  
-**Preferred communication** | Email the [development mailing list][DevList] to discuss.
-**Brief description** | The Android version of Privly has been developed considerable functionality since it was first introduced in the 2013 Google Summer of Code, but these developments have been largely targeted at mirroring the functionality found on the Privly desktop clients. For this GSoC, we would like to encourage applicants to think beyond mirroring functionality to begin leveraging the mobile nature of the platform.
-**Skills needed** | Android Development and Some Javascript.
-**Blueprints** |  Coming Soon. In particular, we are interested in seeing proposals that facilitate secure exchange and verification of key sets among mobile users. While people are generally unskilled in exchanging and signing keys, people understand the implications of sharing contacts via phones. Your task here is to build the sharing facility via NFC and/or QR codes and to make this trusted database shareable with other platforms.
-**Other resources** |  [Why Johnny Can't Encrypt](http://www.cs.berkeley.edu/~tygar/papers/Why_Johnny_Cant_Encrypt/OReilly.pdf)
 
 ## Template ##
 
