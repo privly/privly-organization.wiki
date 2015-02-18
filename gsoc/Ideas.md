@@ -35,8 +35,8 @@ Two of the Privly Foundation's board members will also be available for consulta
 
  |  | 
 ----|------|----
-**Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean]
+**Platform** | [Chrome][Chrome] or [Firefox][Firefox]  
+**Mentors** | [Sean][Sean], [Daniel][Daniel]  
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | The user experience of the Privly project is intended to be as seamless as possible, meaning you don't need to know when you are interacting with the Privly extension. This project aims to translate these ideals into reality. Only approach this project if you have an imagination for different ways of interacting with users on the extensible web. Challenging but fun!
 **Skills needed** | Javascript experience is a requirement, but we can work with you to develop the UX skills for Cognitive Walkthroughs, Think-Alouds, and more. Proposals to this idea would benefit from including a link to a blog post of a think-aloud of the applicants first-use of a Privly system.
@@ -47,8 +47,8 @@ Two of the Privly Foundation's board members will also be available for consulta
 
  |  | 
 ----|------|----
-**Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Daniel][Daniel]
+**Platform** | [Chrome][Chrome] or [Firefox][Firefox]  
+**Mentors** | [Daniel][Daniel], [Sean][Sean]  
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Have you ever shared encrypted rich media? It is so difficult to do that very few people have. We have a [proof of concept](https://www.privly.org/content/new-experimental-application-splitimage) encrypted image sharing application built on Privly that drastically improves the UX of encrypted media sharing, but we need someone to develop the proof of concept into something ready for production. This project puts you into the center of developing a full application from design to production.
 **Skills needed** | JavaScript experience. 
@@ -60,8 +60,8 @@ Two of the Privly Foundation's board members will also be available for consulta
 
  |  | 
 ----|------|----
-**Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Daniel][Daniel]
+**Platform** | [Chrome][Chrome] or [Firefox][Firefox]  
+**Mentors** | [Daniel][Daniel], [Sean][Sean]  
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly's current injectable applications are oriented towards asynchronous communication, but the extensions work inside chat services like gchat and Facebook chat. Two approaches to adding synchronous communication to Privly are to implement an encrypted chat application using [OTR][OTR] or to build on top of old standards like IRC. If you build on IRC or WebRTC, then we expect most of the summer will focus on developing the user experience until it is as smooth as possible. If you build an [OTR][OTR] application, then we expect you to spend most of the time evaluating and documenting the security of the application.
 **Skills needed** | JavaScript experience. 
@@ -73,7 +73,7 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]
-**Mentors** | [Sean][Sean]
+**Mentors** | [Sean][Sean], [Daniel][Daniel]  
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | An injectable application may expose a message-based API to the host page it is embedded into. This idea focuses on enabling the host page to appropriately influence the operation of the application.
 **Skills needed** | JavaScript and documentation
@@ -85,7 +85,7 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Safari][Safari]
-**Mentors** | [Sean][Sean]
+**Mentors** | [Sean][Sean], [Daniel][Daniel]  
 **Preferred communication** | Email the [development mailing list][DevList] to discuss.
 **Brief description** | The Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
 **Skills needed** | Strong in JavaScript
@@ -96,8 +96,8 @@ Two of the Privly Foundation's board members will also be available for consulta
 
  |  | 
 ----|------|----
-**Platform** | [Firefox][Firefox]
-**Mentors** | [Sean][Sean], [Daniel][Daniel]
+**Platform** | [Firefox][Firefox]  
+**Mentors** | [Daniel][Daniel], [Sean][Sean]  
 **Preferred communication** | Email the [development mailing list][DevList] to discuss.
 **Brief description** | The Firefox extension is built on top of Mozilla's Xul-type extensions but over the last 4 years Mozilla has been increasing support for a different type of extension while not building out their old Xul infrastructure. This means old Xul-style extensions are less secure and not fully-featured. Your task with this GSoC idea is to build a Firefox extension on top of Mozilla's JetPack instead of the old Xul style. This project *requires* prior experience with JavaScript because there will be no time to figure out both JavaScript and extension frameworks.
 **Skills needed** | Strong in JavaScript, experience with Firefox Extensions is desirable.
@@ -109,9 +109,9 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Firefox][Firefox], [Chrome][Chrome]
-**Mentors** | [Sean][Sean]
+**Mentors** | [Sean][Sean], [Daniel][Daniel]
 **Preferred communication** | Email the [development mailing list][DevList] to discuss.
-**Brief description** | Browser extensions that modify web pages either look for a fixed string to modify (Privly) or they pre-store an [xpath](http://en.wikipedia.org/wiki/XPath) to the modified contents of their application (Mailvelope, ShadowCrypt, etc). Your task in this project is to build a shared database that accepts xpath expressions for including and excluding regions for extension operations. A stronger proposal will include tactics on combating [sybil attacks](http://en.wikipedia.org/wiki/Sybil_attack) and preventing the storage of private information in extension-contributed xpath expressions.
+**Brief description** | Browser extensions that modify web pages either look for a fixed string to modify (Privly) or they pre-store an [xpath](http://en.wikipedia.org/wiki/XPath) to the modified contents of their application (Mailvelope, ShadowCrypt, etc). Your task in this project is to build a shared database for all extensions that accepts xpath expressions for including and excluding regions for extension operations. A stronger proposal will include tactics on combating [sybil attacks](http://en.wikipedia.org/wiki/Sybil_attack) and preventing the storage of private information in extension-contributed xpath expressions.
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Coming soon.
 **Other resources** | todo
@@ -121,12 +121,12 @@ Two of the Privly Foundation's board members will also be available for consulta
  |  | 
 ----|------|----
 **Platform** | [Android][Android]
-**Mentors** | [Shivam][Shivam]
+**Mentors** | [Shivam][Shivam], [Sean][Sean]  
 **Preferred communication** | Email the [development mailing list][DevList] to discuss.
-**Brief description** | The Android version of Privly has been developed considerable functionality since it was first introduced in the 2013 Google Summer of Code, but these developments have been largely targeted at mirroring the functionality found on the Privly desktop clients. For this GSoC, we would like to encourage applicants to think beyond mirroring functionality to begin leveraging the mobile nature of the platform. In particular, we are interested in seeing proposals that facilitate secure exchange and verification of key sets among mobile users.
+**Brief description** | The Android version of Privly has been developed considerable functionality since it was first introduced in the 2013 Google Summer of Code, but these developments have been largely targeted at mirroring the functionality found on the Privly desktop clients. For this GSoC, we would like to encourage applicants to think beyond mirroring functionality to begin leveraging the mobile nature of the platform.
 **Skills needed** | Android Development and Some Javascript.
-**Blueprints** |  
-**Other resources** |  
+**Blueprints** |  Coming Soon. In particular, we are interested in seeing proposals that facilitate secure exchange and verification of key sets among mobile users. While people are generally unskilled in exchanging and signing keys, people understand the implications of sharing contacts via phones. Your task here is to build the sharing facility via NFC and/or QR codes and to make this trusted database shareable with other platforms.
+**Other resources** |  [Why Johnny Can't Encrypt](http://www.cs.berkeley.edu/~tygar/papers/Why_Johnny_Cant_Encrypt/OReilly.pdf)
 
 ## Template ##
 
