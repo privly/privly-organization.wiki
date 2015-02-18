@@ -45,9 +45,9 @@ The emphasis of Privly's GSOC [[ideas|Ideas]] are to build the Chrome extension 
 
 **How to connect with the Privly community**
 
-The best way to reach our community and designated mentors for support and questions is through our IRC channel, #privly on irc.freenode.net. For those without a chat client, freenode has a web-based chat page. Please send any questions you may have and please identify yourself as a GSOC particpant and you will be warmly received (if not, please let us know). We invite all students to please subscribe to our [main development mailing list][DevelopmentMailingList].
+The best way to reach our community and designated mentors for support and questions is through our IRC channel, #privly on irc.freenode.net. For those without a chat client, freenode has a web-based chat page. Please send any questions you may have and please identify yourself as a GSOC particpant and you will be warmly received (if not, please let us know). We require all students to subscribe to our [main development mailing list][DevelopmentMailingList].
 
-Our wiki will contain all updated information about the Privly Foundation's GSOC program here on our main Privly Google Summer of Code page, as well as general information about Privly and our work. All announcements will be made on the wiki, through our discussion list, and/or on the [Privly Foundation website][PrivlyOrg].
+We have a new [development guide](https://priv.ly/pages/develop) on the priv.ly site. All announcements will be made through our discussion list and/or on the [Privly Foundation website][PrivlyOrg].
 
 For more information: Contact Privly's Google Summer of Code Program Administrators at community at privly dot org
 
