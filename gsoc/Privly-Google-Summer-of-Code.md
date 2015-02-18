@@ -8,7 +8,7 @@ We are in the application process for GSoC 2015. You can get involved in the pro
 
 **How to participate in the Google Summer of Code**
 
-Instructions on how to participate in the [Google Summer of Code][GSOCCentral] are available from the main [GSOC site][GSOC2013] which is used for managing the program. The [FAQs][GSOCFAQ] provides a lot of useful information about the program and how it works. Interested students should subscribe to the [GSOC discussion list][GSOCList]. Finally, there is a [Student Guide][GSOCStudent] that should be essential reading for any student interested in participating in the Google Summer of Code.
+Instructions on how to participate in the [Google Summer of Code][GSOCCentral] are available from the main [GSOC site][GSOC2015] which is used for managing the program. The [FAQs][GSOCFAQ] provides a lot of useful information about the program and how it works. Interested students should subscribe to the [GSOC discussion list][GSOCList]. Finally, there is a [Student Guide][GSOCStudent] that should be essential reading for any student interested in participating in the Google Summer of Code.
 
 **Why Privly for the Google Summer of Code?**
 
@@ -31,7 +31,8 @@ Privly has 3 founding board members:
 
 [Sean McGregor][Sean] is the creator and lead developer for the Privly project. A native of the United States, McGregor is a PhD student in computer science at Oregon State University. In 2008, McGregor earned a Bachelor of Arts from Claremont McKenna College, with studies in computer science, environmental policy, government, and economics.
 
-[Leslie Hawthorn][Leslie] has over 10 years experience in high tech project management, marketing and public relations. In March 2012 she joined Red Hat, Inc., where she is responsible for Community Action & Impact on the company’s Open Source and Standards team. Prior to Red Hat, she served as Outreach Manager at Oregon State University’s Open Source Lab and as a Program Manager for Google’s Open Source Team, where she managed the Google Summer of Code Program, created the contest now known as Google Code In and launched the company’s Open Source Developer Blog.
+[Leslie Hawthorn][Leslie] is an internationally known community manager, speaker and author, [Leslie Hawthorn](https://twitter.com/lhawthorn) has spent the past decade creating, cultivating and enabling open source communities. She created the [world’s first initiative](https://developers.google.com/open-source/gci/) to involve pre-university students in open source software development, launched Google’s [#2 Developer Blog,](http://google-opensource.blogspot.com/) received an [O’Reilly Open Source Award](http://www.oscon.com/oscon2010/public/content/2010/07/20-os-awards) in 2010 and gave [a few great talks](http://hawthornlandings.org/appearances/) on many things open source. In August 2013, she joined [Elasticsearch](http://elasticsearch.com/) as Community Manager, where she leads community relations efforts.
+
 
 [Carlos Jensen][Carlos] is an Associate Professor in the School of Electrical Engineering and Computer Science (EECS) at Oregon State University (OSU). He received his B.S. degree in Computer Science from the State University of New York (SUNY) Brockport, and a Ph.D. in Computer Science from the Georgia Institute of Technology in 2005, where he was a member of the Graphics, Visualization and Usability Center (GVU). His research includes work on Usable Privacy and Security (HCISec), with a particular focus on making online decisions about privacy and security understandable and meaningful to users. He also does research related to open source communities.
 
@@ -75,7 +76,8 @@ See Privly's GSOC [[Mentor Responsibilities]] for more information.
 [cc]: http://creativecommons.org/licenses/by-nc-sa/3.0/  "CC Attribution-Noncommercial-Share Alike 3.0 Unported"
 [GSOCCentral]: http://code.google.com/soc/ "Central GSOC website"
 [GSOC2013]: http://www.google-melange.com/gsoc/homepage/google/gsoc2013 "2013 GSOC website"
-[GSOCFAQ]: http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page "GSOC FAQ"
+[GSOC2015]: http://www.google-melange.com/gsoc/homepage/google/gsoc2015 "2015 GSOC website"
+[GSOCFAQ]: http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page "GSOC FAQ"
 [GSOCList]: http://groups.google.com/group/google-summer-of-code-discuss "GSOC Mailing List"
 [GSOCStudent]: http://en.flossmanuals.net/GSoCStudentGuide/ "GSOC Student Guide"
 [Sahana]: http://sahanafoundation.org/ "Sahana website"
