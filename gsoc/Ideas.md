@@ -49,7 +49,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 ----|------|----
 **Platform** | [Chrome][Chrome] or [Firefox][Firefox]  
 **Mentors** | [Daniel][Daniel], [Sean][Sean]  
-**Preferred communication** | Email the [development mailing list][DevList] discuss.
+**Preferred communication** | You can either comment on the [GitHub issue](https://github.com/privly/privly-applications/issues/160) or Email the [development mailing list][DevList] discuss.
 **Brief description** | Have you ever shared encrypted rich media? It is so difficult to do that very few people have. We have a [proof of concept](https://www.privly.org/content/new-experimental-application-splitimage) encrypted image sharing application built on Privly that drastically improves the UX of encrypted media sharing, but we need someone to develop the proof of concept into something ready for production. This project puts you into the center of developing a full application from design to production.
 **Skills needed** | JavaScript experience. 
 **Blueprints** | [see the blog post](https://www.privly.org/content/new-experimental-application-splitimage)
@@ -76,7 +76,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | Privly's current injectable applications are oriented towards asynchronous communication, but the extensions work inside chat services like gchat and Facebook chat. Two approaches to adding synchronous communication to Privly are to implement an encrypted chat application using [OTR][OTR] or to build on top of old standards like IRC. If you build on IRC or WebRTC, then we expect most of the summer will focus on developing the user experience until it is as smooth as possible. If you build an [OTR][OTR] application, then we expect you to spend most of the time evaluating and documenting the security of the application.
 **Skills needed** | JavaScript experience. 
-**Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
+**Blueprints** | [A related UX issue can be found on GitHub](https://github.com/privly/privly-applications/issues/161), [see discussion from last year](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
 **Other resources** | If you base the proposal on IRC, you should plan on porting something like [qwebirc](http://webchat.freenode.net/). If you base the plan on OTR, you should plan on porting something like [CryptoCat](https://github.com/cryptocat/cryptocat).
 
 ### Develop Injectable App API for Host Pages (formatting, content length, etc) <a id="idea8"></a> ###
@@ -87,9 +87,9 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Mentors** | [Sean][Sean], [Daniel][Daniel]  
 **Preferred communication** | Email the [development mailing list][DevList] discuss.
 **Brief description** | An injectable application may expose a message-based API to the host page it is embedded into. This idea focuses on enabling the host page to appropriately influence the operation of the application.
-**Skills needed** | JavaScript and documentation
-**Blueprints** | [see discussion](https://groups.google.com/forum/?fromgroups#!topic/privly/0EwlEzZ9Zss)
-**Other resources** |
+**Skills needed** | JavaScript
+**Blueprints** | Coming Soon
+**Other resources** | See the [issue on GitHub](https://github.com/privly/privly-applications/issues/162)
 
 ### Add locally served injectable application support to the Safari Extension <a id="idea10"></a> ###
 
@@ -101,7 +101,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Brief description** | The Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Task specific blueprint coming soon.
-**Other resources** | 
+**Other resources** | This extension currently [does not have a maintainer](https://github.com/privly/privly-safari/issues/5), which is why it only provides basic support for a remotely-delivered Privly application. If you want to adopt this project you should first prove your Safari development competency by demonstrating injection of a locally-served privly-application.
 
 ### Port Firefox Extension to JetPack <a id="idea11"></a> ###
 
@@ -125,7 +125,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Brief description** | Browser extensions that modify web pages either look for a fixed string to modify (Privly) or they pre-store an [xpath](http://en.wikipedia.org/wiki/XPath) to the modified contents of their application (Mailvelope, ShadowCrypt, etc). Your task in this project is to build a shared database for all extensions that accepts xpath expressions for including and excluding regions for extension operations. A stronger proposal will include tactics on combating [sybil attacks](http://en.wikipedia.org/wiki/Sybil_attack) and preventing the storage of private information in extension-contributed xpath expressions.
 **Skills needed** | Strong in JavaScript
 **Blueprints** | Coming soon.
-**Other resources** | todo
+**Other resources** |[A short video showing how you can get an xPath on Chrome](https://www.youtube.com/watch?v=vCNLPHP3E_U).
 
 ## Template ##
 
