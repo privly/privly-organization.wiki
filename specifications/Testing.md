@@ -1,6 +1,6 @@
 (todo: this document is in need of updating, contact smcgregor on IRC for details)
 
-## Privly Testing 101
+### Privly Testing 101
 
 Before jumping to Privly Testing architecture lets get some basics in order. Consider a car analogy. A car is a big system made up of smaller components. Before that car is manufactured each component of the car like engine, fuel tank, exhaust, steering wheel, gear, etc is tested. Each component is tested in isolation. After all the components are used to manufacture the car you would want to test that the car works by testing whether pressing the accelerator makes it move forward, turning the steering wheel turns the car, ignition turns the car engine on, etc.
 
