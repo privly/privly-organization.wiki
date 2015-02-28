@@ -4,12 +4,12 @@
 
 Before jumping to Privly Testing architecture lets get some basics in order. Consider a car analogy. A car is a big system made up of smaller components. Before that car is manufactured each component of the car like engine, fuel tank, exhaust, steering wheel, gear, etc is tested. Each component is tested in isolation. After all the components are used to manufacture the car you would want to test that the car works by testing whether pressing the accelerator makes it move forward, turning the steering wheel turns the car, ignition turns the car engine on, etc.
 
-Privly like a car is a multi-component system. We want to make sure that each component works correctly and also make sure Privly works as a whole. In Privly we have a content server that the application interacts with. So the 2 broad category of components that make up Privly:
+Privly like a car is a multi-component system. We want to make sure that each component works correctly and also make sure Privly works as a whole. In Privly we have a content server that the application interacts with. So the 2 broad category of components that make up Privly are:
 
 * The content-server
 * Individual Applications
 
-Now remember the engine, fuel-tank, etc in that car being tested. Each of these components is further made up of smaller components. E.g. The material used to manufacture the fuel tank, the shafts, etc used to make the engine. Those smaller components might have also been tested at some stage in the manufacturing process. Similarly, in Privly we need to look deeper and identify subcomponents. The smallest component that deserves testing is called a unit. In the case of Privly, units are usually javascript functions. Unit tests are code that test these units. Overall keep in mind that, Tests are nothing but code. Just say this line 5 times to yourself: “Test code tests source code"
+Now remember the engine, fuel-tank, etc in that car being tested. Each of these components is further made up of smaller components. E.g. The material used to manufacture the fuel tank, the shafts, etc used to make the engine. Those smaller components might have also been tested at some stage in the manufacturing process. Similarly, in Privly we need to look deeper and identify subcomponents. The smallest component that deserves testing is called a unit. In the case of Privly, units are usually javascript functions. Unit tests are code that test these units. Overall keep in mind that, Tests are nothing but code. Just say this line 5 times to yourself: “Test code tests source code".
 
 ### Types of Tests
 
