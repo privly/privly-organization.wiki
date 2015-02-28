@@ -29,5 +29,5 @@ Jasmine (Tool): A behavior-driven development framework for testing JavaScript c
 
 Sauce Labs (Service): [TODO]
 
-
-**Last Modified**: by [pramttl](https://github.com/pramttl), Feb 28, 2015 1:28am
+<hr></hr>
+Last Modified: by [pramttl](https://github.com/pramttl), Feb 28, 2015 1:28am
