@@ -30,4 +30,4 @@ Application tests: Make sure each application is working correctly.
 - Sauce Labs (Service): [TODO]
 
 <hr></hr>
-Last Modified: by [pramttl](https://github.com/pramttl), Feb 28, 2015 1:28am
+Last Modified: by [pramttl](https://github.com/pramttl), Feb 28, 2015 1:28am PST
