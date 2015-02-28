@@ -27,4 +27,4 @@ Karma (Tool): It is a Test runner It does so by spawning a web server that execu
 
 Jasmine (Tool): A behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. It simplifies the way you wrote your javascript tests.
 
-Sauce Labs (Service): <Todo>
+Sauce Labs (Service): [TODO]
