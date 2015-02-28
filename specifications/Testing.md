@@ -23,11 +23,11 @@ Application tests: Make sure each application is working correctly.
 
 ### Testing tools and services used by Privly
 
-Karma (Tool): It is a Test runner It does so by spawning a web server that executes source Javascript code against test Javascript code for each of the browsers connected to it. The karma web server watches for changes in all files to be tested (specified in the configuration) and if any change happens triggers the tests for that file to be run.
+- Karma (Tool): It is a Test runner It does so by spawning a web server that executes source Javascript code against test Javascript code for each of the browsers connected to it. The karma web server watches for changes in all files to be tested (specified in the configuration) and if any change happens triggers the tests for that file to be run.
 
-Jasmine (Tool): A behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. It simplifies the way you wrote your javascript tests.
+- Jasmine (Tool): A behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. It simplifies the way you wrote your javascript tests.
 
-Sauce Labs (Service): [TODO]
+- Sauce Labs (Service): [TODO]
 
 <hr></hr>
 Last Modified: by [pramttl](https://github.com/pramttl), Feb 28, 2015 1:28am
