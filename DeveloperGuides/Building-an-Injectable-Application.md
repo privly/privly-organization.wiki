@@ -4,15 +4,7 @@ A link is injected into the host page when the extension creates an iframe in pl
 
 ## Injectable Applications
 
-The injected iframe, like all HTML iframes, is a complete application. It has its own scripting environment and data access restrictions. There will be two kinds of applications injectable into the web page.
-
-### Remotely Served Application
-
-Remotely served applications are iframes whose source is served from a remote web server. They will not have as many permissions as locally served applications. For more information, see: [Injectable Applications|Injectable-Applications]
-
-### Locally Served Application
-
-Locally served applications are ones packaged into the distribution of each extension. Future versions will support downloadable applications independent of the Privly extension distribution. They will have full access to the cryptography API. For more information, see: [Injectable Applications](Injectable-Applications)
+The injected iframe, like all HTML iframes, is a complete application. These applications are packaged into the distribution of each extension. For more information, see: [Injectable Applications](Injectable-Applications)
 
 ## Posting from the Extension
 
