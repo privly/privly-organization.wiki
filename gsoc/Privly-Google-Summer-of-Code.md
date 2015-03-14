@@ -1,9 +1,5 @@
 The Privly Foundation would like to welcome everyone to the Privly Google Summer of Code 2015.
 
-## GSoC 2014 Has Ended ##
-
-We are in the application process for GSoC 2015. You can get involved in the project now, but all the GSoC orgs are awaiting acceptance.
-
 ## Information for Students ##
 
 **How to participate in the Google Summer of Code**
