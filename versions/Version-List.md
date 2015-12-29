@@ -16,7 +16,7 @@ Platforms only requiring a security audit:
 * Chrome
 * Firefox
 * Opera (when ported from Chromium extension)
+* Safari
 * Android
-* iOS
 
 All other platforms are not near completion.
