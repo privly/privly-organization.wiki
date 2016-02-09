@@ -8,7 +8,11 @@ Interaction with the host page is handled completely by a [content script](https
 
 The content script handles resizing of an iframe by checking a posted message for a string containing an iframe name and the height of the referenced iframe, for example "iframeName,200" represents a message from an iframe named "iframeName" with contents 200 pixels vertically. The current implementation of the function can be found in [privly.js](https://github.com/privly/privly-firefox/blob/master/chrome/content/privly.js), but as of this writing it is:
 
-//check the format of the message
+  
+   
+   
+   
+        //check the format of the message
     if (typeof(message.origin) !== "string" ||
         typeof(message.data) !== "string" ||
         message.data.indexOf(',') < 1) {
@@ -41,7 +45,7 @@ The content script handles resizing of an iframe by checking a posted message fo
     {
       iframe.style.height = data[1]+'px';
     }
-  },
+    },
 
 The script has several integrity checks for the posted message. First, the script will only resize iframe if it has a custom attribute, "acceptresize", set to "true". Second, it ensures that the origin of the message matches the domain of the indicated iframe element.
 
