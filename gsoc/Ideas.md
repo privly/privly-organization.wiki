@@ -1,3 +1,7 @@
+# Warning #
+
+We are in the process of updating the ideas list for 2016. This is the 2015 list.
+
 # Overview #
 
 The Privly Foundation builds a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. If you are new to the Privly Project, you should first watch the [non-technical overview video](https://vimeo.com/83073455) and the [technical overview video](https://vimeo.com/83258935).
