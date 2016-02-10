@@ -14,7 +14,7 @@ Privly's core development areas can be broken into the following broad categorie
 
 **Injectable Application Developers:** This is the biggest area where you can express your creativity as a developer. An injectable application is a Javascript application that is displayed inside an iframe on a potentially unsafe webpage. Injectable application developers work primarily in Javascript and HTML. Example ideas include: [Implement an Encrypted Rich Media Privly Application](#user-content-implement-an-encrypted-rich-media-privly-application-), [Implement a Chat Injectable Application](#user-content-implement-a-chat-privly-application-), [Develop Injectable App API for Host Pages (formatting, content length, etc)](#user-content-develop-injectable-app-api-for-host-pages-formatting-content-length-etc-). Read about injectable applications on [O'Reilly's Programming Blog](http://radar.oreilly.com/2013/07/securing-user-content-in-the-javascriptable-web.html).
 
-**Extension Developers:** Extension developers build Privly's User Interface on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#user-content-user-experience-engineering-), [Porting the Firefox Extension to Jetpack](#user-content-port-firefox-extension-to-jetpack-), [Developing Mobile](#user-content-advance-android-application-), [Add locally served injectable application support to the Safari Extension](#user-content-add-locally-served-injectable-application-support-to-the-safari-extension-), and building a [User Content Extensible Web Annotation System](#user-content-extensible-web-annotation-system-).
+**Extension Developers:** Extension developers build Privly's User Interface on top of web browsers. Extension developers work primarily in Javascript. Example ideas include [UX Development](#user-content-user-experience-engineering-), [Developing Mobile](#user-content-advance-android-application-), and building a [User Content Extensible Web Annotation System](#user-content-extensible-web-annotation-system-).
 
 **Content Server Developers:** People who work on server side development primarily work on making it easier for any server technology to host for Injectable Applications. The applications viewable on web pages are Javascript applications making JSON requests to content servers for their referenced content. Content server developers can work with any server backend, but the most advanced content server is the [reference implementation content server][Web]. Server-side developers should note that the Privly Project does not build much dynamic functionality on the server side since an important element of the system is pushing content cryptography into the client. Keep this in mind if you want to develop on the server side.
 
@@ -95,30 +95,6 @@ Two of the Privly Foundation's board members will also be available for consulta
 **Skills needed** | JavaScript
 **Blueprints** | Coming Soon
 **Other resources** | See the [issue on GitHub](https://github.com/privly/privly-applications/issues/162)
-
-### Add locally served injectable application support to the Safari Extension <a id="idea10"></a> ###
-
- |  | 
-----|------|----
-**Platform** | [Safari][Safari]
-**Mentors** | [Sean][Sean], [Daniel][Daniel]  
-**Preferred communication** | Email the [development mailing list][DevList] to discuss.
-**Brief description** | The Safari extension currently inject remotely-served applications into the context of the host page. This prevents the opening of the extension to non-privly content servers due to security concerns. For this project you will add the [[PlainPost|Posts]] and [[ZeroBin]] injectable applications to the extensions so they don't have to execute remote code.
-**Skills needed** | Strong in JavaScript
-**Blueprints** | Task specific blueprint coming soon.
-**Other resources** | This extension currently [does not have a maintainer](https://github.com/privly/privly-safari/issues/5), which is why it only provides basic support for a remotely-delivered Privly application. If you want to adopt this project you should first prove your Safari development competency by demonstrating injection of a locally-served privly-application.
-
-### Port Firefox Extension to JetPack <a id="idea11"></a> ###
-
- |  | 
-----|------|----
-**Platform** | [Firefox][Firefox]  
-**Mentors** | [Daniel][Daniel], [Sean][Sean]  
-**Preferred communication** | Email the [development mailing list][DevList] to discuss.
-**Brief description** | The Firefox extension is built on top of Mozilla's Xul-type extensions but over the last 4 years Mozilla has been increasing support for a different type of extension while not building out their old Xul infrastructure. This means old Xul-style extensions are less secure and not fully-featured. Your task with this GSoC idea is to build a Firefox extension on top of Mozilla's JetPack instead of the old Xul style. This project *requires* prior experience with JavaScript because there will be no time to figure out both JavaScript and extension frameworks.
-**Skills needed** | Strong in JavaScript, experience with Firefox Extensions is desirable.
-**Blueprints** | See the [Firefox][Firefox] extension for the reference implementation. You will begin with rewriting the content scripts before implementing the new UI on JetPack.
-**Other resources** | See the [issue](https://github.com/privly/privly-firefox/issues/38) on GitHub and the [migration guide](https://developer.mozilla.org/en-US/Add-ons/SDK/Guides/XUL_Migration_Guide) from Mozilla.
 
 ### Extensible Web Annotation System <a id="idea12"></a> ###
 
