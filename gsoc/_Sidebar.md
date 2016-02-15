@@ -1,10 +1,8 @@
 ## [[Privly GSoC Home|Privly-Google-Summer-of-Code]]
 
-## [[Privly GSoC 2015 Mentoring Organization Application|Privly-GSoC-2015-Application]]
-
 ## [[Ideas Page|Ideas]]
 
-## [[Guidelines for Students Participating in GSoC 2015|Guidelines for Students Participating in GSoC 2015 for Privly]]
+## [[Guidelines for Students Participating in GSoC 2016|Guidelines for Students Participating in GSoC 2016 for Privly]]
 
 ## [[Mentor Responsibilities]]
 
