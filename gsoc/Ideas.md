@@ -1,12 +1,8 @@
-# Warning #
-
-We are in the process of updating the ideas list for 2016. This is the 2015 list.
-
 # Overview #
 
 The Privly Foundation builds a first-of-its-kind [[privacy application stack|System-Hierarchy]] for the web. If you are new to the Privly Project, you should first watch the [non-technical overview video](https://vimeo.com/83073455) and the [technical overview video](https://vimeo.com/83258935).
 
-For a first-person demonstration of the stack's capabilities, try out the [Google Chrome Extension](https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol) or [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/privly/). You will need an account on either privlyalpha.org (invite only) or dev.privly.org (open for developers).
+For a first-person demonstration of the stack's capabilities, try out the [Google Chrome Extension](https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol) or [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/privly/). You will need an account on either privlyalpha.org or dev.privly.org.
 
 Prospective students should note that successful GSoC applications are built on understanding the architecture and context of the system-- the best projects can be ones that the current community hasn't yet thought about. So don't be afraid to propose your own!
 
@@ -25,7 +21,7 @@ We prefer you contact mentors on the [development mailing list][DevList] or on [
 **Mentors**  
 [Sean McGregor][Sean] is the lead developer of the Privly project. He is the person to go to for questions on the overall architecture, as well as the [Chrome][Chrome] and [Firefox][Firefox] extensions. smcgregor on irc.freenode.net and privly@privly.org by email.  
 [Shivam Verma][Shivam] maintains the [Android][android] application and was one of Privly's 2013 GSoC students before becoming a mentor in the 2014 GSoC.  
-[Daniel Reichert][Daniel] develops privly-applications outside his work at the Oregon State University Open Source Lab.  
+[Daniel Reichert][Daniel] develops for the Priv.ly project outside his work at LinkedIn. He formerly worked at the Oregon State University Open Source Lab, which is another great organization that mentors students.  
 
 **Resources**  
 Two of the Privly Foundation's board members will also be available for consultation during the summer.  
