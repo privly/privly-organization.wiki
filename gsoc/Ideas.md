@@ -125,7 +125,7 @@ Two of the Privly Foundation's board members will also be available for consulta
 [Carlos]: http://eecs.oregonstate.edu/people/jensen "Carlos Jensen"
 [Hery]: https://github.com/hery "Hery Ratsimihah"
 [Shivam]: http://www.linkedin.com/in/shivamverma "Shivam Verma"
-[Daniel]: www.linkedin.com/pub/daniel-reichert/65/444/987 "Daniel Reichert"
+[Daniel]: https://www.linkedin.com/in/reichertdaniel "Daniel Reichert"
 
 [Chrome]: https://chrome.google.com/webstore/detail/privly-content-extension/pkokikcdapfpkkkjpdaamjanniaempol "Chrome Extension Download"
 [Android]: https://github.com/privly/privly-android "Android Repository"
